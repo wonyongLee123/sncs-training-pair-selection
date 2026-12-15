@@ -1,0 +1,15 @@
+{
+ "started": "2026-10-13T06:53:09+00:00",
+ "spec": "rho_sweep_analysis_spec.md",
+ "spec_sha256": "2a9b09ee0815221d38585d4e9c1ad4cff5721db7d238a9f265750d422bed6fe8",
+ "script": "scripts\\exploratory_rho_sweep.py",
+ "script_sha256": "656eb69372b282f9329e4d25a6909cfd7839d1c7b95929009ac7fba10c7de9fe",
+ "eval_split": "pilot",
+ "classification": "exploratory",
+ "ci_level": 0.95,
+ "n_boot": 5000,
+ "finished": "2026-10-13T06:55:25+00:00",
+ "elapsed_s": 135.7,
+ "n_probe_rows": 165,
+ "n_new_fits": 90
+}

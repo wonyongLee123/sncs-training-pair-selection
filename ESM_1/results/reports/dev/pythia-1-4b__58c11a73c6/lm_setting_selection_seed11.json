@@ -1,0 +1,156 @@
+{
+  "lm_seed": 11,
+  "rule": "M≥5%, G≥5%, O≤30%, at least one MM, GG and switching pair. Search by epoch then ratio in ascending order.",
+  "candidates": [
+    {
+      "epoch": 1,
+      "ratio": 0.1,
+      "status": "ok",
+      "M": 0.00325,
+      "G": 0.9955,
+      "O": 0.00125,
+      "pair_types": {
+        "GG": 1983,
+        "MG": 6,
+        "GM": 5,
+        "OG": 3,
+        "GO": 2,
+        "MM": 1
+      },
+      "feasible": false
+    },
+    {
+      "epoch": 1,
+      "ratio": 0.3,
+      "status": "ok",
+      "M": 0.0905,
+      "G": 0.9085,
+      "O": 0.001,
+      "pair_types": {
+        "GG": 1741,
+        "MM": 107,
+        "MG": 81,
+        "GM": 67,
+        "OG": 3,
+        "GO": 1
+      },
+      "feasible": true
+    },
+    {
+      "epoch": 1,
+      "ratio": 0.5,
+      "status": "ok",
+      "M": 0.49475,
+      "G": 0.50425,
+      "O": 0.001,
+      "pair_types": {
+        "GG": 795,
+        "MM": 776,
+        "MG": 220,
+        "GM": 205,
+        "OM": 2,
+        "OG": 2
+      },
+      "feasible": true
+    },
+    {
+      "epoch": 3,
+      "ratio": 0.1,
+      "status": "ok",
+      "M": 0.00325,
+      "G": 0.99625,
+      "O": 0.0005,
+      "pair_types": {
+        "GG": 1988,
+        "GM": 5,
+        "MM": 3,
+        "MG": 2,
+        "GO": 2
+      },
+      "feasible": false
+    },
+    {
+      "epoch": 3,
+      "ratio": 0.3,
+      "status": "ok",
+      "M": 0.14875,
+      "G": 0.851,
+      "O": 0.00025,
+      "pair_types": {
+        "GG": 1548,
+        "GM": 156,
+        "MG": 152,
+        "MM": 143,
+        "MO": 1
+      },
+      "feasible": true
+    },
+    {
+      "epoch": 3,
+      "ratio": 0.5,
+      "status": "ok",
+      "M": 0.40025,
+      "G": 0.59975,
+      "O": 0.0,
+      "pair_types": {
+        "GG": 958,
+        "MM": 559,
+        "MG": 248,
+        "GM": 235
+      },
+      "feasible": true
+    },
+    {
+      "epoch": 5,
+      "ratio": 0.1,
+      "status": "ok",
+      "M": 0.00875,
+      "G": 0.9905,
+      "O": 0.00075,
+      "pair_types": {
+        "GG": 1965,
+        "MG": 17,
+        "GM": 12,
+        "MM": 3,
+        "GO": 3
+      },
+      "feasible": false
+    },
+    {
+      "epoch": 5,
+      "ratio": 0.3,
+      "status": "ok",
+      "M": 0.1305,
+      "G": 0.8695,
+      "O": 0.0,
+      "pair_types": {
+        "GG": 1594,
+        "GM": 162,
+        "MG": 128,
+        "MM": 116
+      },
+      "feasible": true
+    },
+    {
+      "epoch": 5,
+      "ratio": 0.5,
+      "status": "ok",
+      "M": 0.4865,
+      "G": 0.51325,
+      "O": 0.00025,
+      "pair_types": {
+        "GG": 738,
+        "MM": 685,
+        "GM": 294,
+        "MG": 282,
+        "OG": 1
+      },
+      "feasible": true
+    }
+  ],
+  "recommended": {
+    "selected_memory_target_ratio": 0.3,
+    "selected_epoch": 1
+  },
+  "note": "lm_dev was used for selection. Exclude it from final performance evidence. Report setup failure if no setting qualifies."
+}

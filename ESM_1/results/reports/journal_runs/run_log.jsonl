@@ -1,0 +1,45 @@
+{"ts": "2026-10-18T20:48:35+00:00", "event": "runner_started", "a1_configs": ["configs/journal_olmo2.yaml"], "skip_a4": false, "stop_before_test": false, "no_prereg": false}
+{"ts": "2026-10-18T20:48:35+00:00", "event": "step_started", "step": "A4:collect", "attempt": 1, "args": ["a4_collect.py", "--config", "configs/confirmatory.yaml"]}
+{"ts": "2026-10-18T21:03:01+00:00", "event": "runner_started", "a1_configs": ["configs/journal_olmo2.yaml"], "skip_a4": false, "stop_before_test": false, "no_prereg": false}
+{"ts": "2026-10-18T21:03:01+00:00", "event": "step_started", "step": "A4:collect", "attempt": 1, "args": ["a4_collect.py", "--config", "configs/confirmatory.yaml"]}
+{"ts": "2026-10-18T21:37:27+00:00", "event": "step_finished", "step": "A4:collect", "attempt": 1, "returncode": 0, "elapsed_s": 2066.1}
+{"ts": "2026-10-18T21:37:27+00:00", "event": "step_started", "step": "A4:count", "attempt": 1, "args": ["a4_evaluate.py", "--config", "configs/confirmatory.yaml", "--count-only"]}
+{"ts": "2026-10-18T21:37:30+00:00", "event": "step_finished", "step": "A4:count", "attempt": 1, "returncode": 0, "elapsed_s": 2.8}
+{"ts": "2026-10-18T21:37:30+00:00", "event": "step_started", "step": "A4:evaluate", "attempt": 1, "args": ["a4_evaluate.py", "--config", "configs/confirmatory.yaml"]}
+{"ts": "2026-10-18T21:43:56+00:00", "event": "step_finished", "step": "A4:evaluate", "attempt": 1, "returncode": 0, "elapsed_s": 385.6}
+{"ts": "2026-10-18T21:43:56+00:00", "event": "step_started", "step": "journal_olmo2:select", "attempt": 1, "args": ["a1_train_select.py", "--config", "configs/journal_olmo2.yaml", "--mode", "select"]}
+{"ts": "2026-10-19T00:19:46+00:00", "event": "step_finished", "step": "journal_olmo2:select", "attempt": 1, "returncode": 0, "elapsed_s": 9349.9}
+{"ts": "2026-10-19T00:19:46+00:00", "event": "config_filled", "config": "configs/journal_olmo2.yaml", "selected_memory_target_ratio": 0.3, "selected_epoch": 1}
+{"ts": "2026-10-19T00:19:46+00:00", "event": "step_started", "step": "journal_olmo2:train-selected", "attempt": 1, "args": ["a1_train_select.py", "--config", "configs/journal_olmo2.yaml", "--mode", "train-selected"]}
+{"ts": "2026-10-19T02:45:34+00:00", "event": "step_finished", "step": "journal_olmo2:train-selected", "attempt": 1, "returncode": 0, "elapsed_s": 8747.8}
+{"ts": "2026-10-19T02:45:34+00:00", "event": "step_started", "step": "journal_olmo2:collect", "attempt": 1, "args": ["a1_train_select.py", "--config", "configs/journal_olmo2.yaml", "--mode", "collect"]}
+{"ts": "2026-10-19T04:59:34+00:00", "event": "step_finished", "step": "journal_olmo2:collect", "attempt": 1, "returncode": 0, "elapsed_s": 8040.6}
+{"ts": "2026-10-19T04:59:34+00:00", "event": "step_started", "step": "journal_olmo2:pool-check", "attempt": 1, "args": ["a1_pool_check.py", "--config", "configs/journal_olmo2.yaml"]}
+{"ts": "2026-10-19T04:59:39+00:00", "event": "step_finished", "step": "journal_olmo2:pool-check", "attempt": 1, "returncode": 0, "elapsed_s": 4.5}
+{"ts": "2026-10-19T04:59:39+00:00", "event": "step_started", "step": "journal_olmo2:prepare", "attempt": 1, "args": ["a1_evaluate.py", "--config", "configs/journal_olmo2.yaml", "--prepare-only"]}
+{"ts": "2026-10-19T06:01:20+00:00", "event": "step_finished", "step": "journal_olmo2:prepare", "attempt": 1, "returncode": 0, "elapsed_s": 3701.7}
+{"ts": "2026-10-19T06:01:20+00:00", "event": "step_started", "step": "journal_olmo2:test", "attempt": 1, "args": ["a1_evaluate.py", "--config", "configs/journal_olmo2.yaml", "--reason", "Initial registered A1 evaluation"]}
+{"ts": "2026-10-19T06:06:49+00:00", "event": "step_finished", "step": "journal_olmo2:test", "attempt": 1, "returncode": 0, "elapsed_s": 328.9}
+{"ts": "2026-10-19T06:06:49+00:00", "event": "step_started", "step": "journal_olmo2:nested-cv", "attempt": 1, "args": ["a2_nested_cv.py", "--config", "configs/journal_olmo2.yaml", "--experiment", "A1"]}
+{"ts": "2026-10-19T06:09:42+00:00", "event": "step_finished", "step": "journal_olmo2:nested-cv", "attempt": 1, "returncode": 0, "elapsed_s": 172.7}
+{"ts": "2026-10-19T06:09:42+00:00", "event": "runner_finished"}
+{"ts": "2026-10-19T07:44:19+00:00", "event": "runner_started", "a1_configs": ["configs/journal_pythia410m.yaml"], "skip_a4": false, "stop_before_test": false, "no_prereg": false}
+{"ts": "2026-10-19T07:44:20+00:00", "event": "step_started", "step": "journal_pythia410m:select", "attempt": 1, "args": ["a1_train_select.py", "--config", "configs/journal_pythia410m.yaml", "--mode", "select"]}
+{"ts": "2026-10-19T08:50:19+00:00", "event": "runner_interrupted"}
+{"ts": "2026-10-19T15:12:29+00:00", "event": "runner_started", "a1_configs": ["configs/journal_pythia410m.yaml"], "skip_a4": false, "stop_before_test": false, "no_prereg": false}
+{"ts": "2026-10-19T15:12:29+00:00", "event": "step_started", "step": "journal_pythia410m:select", "attempt": 1, "args": ["a1_train_select.py", "--config", "configs/journal_pythia410m.yaml", "--mode", "select"]}
+{"ts": "2026-10-19T16:05:02+00:00", "event": "step_finished", "step": "journal_pythia410m:select", "attempt": 1, "returncode": 0, "elapsed_s": 3152.5}
+{"ts": "2026-10-19T16:05:02+00:00", "event": "config_filled", "config": "configs/journal_pythia410m.yaml", "selected_memory_target_ratio": 0.3, "selected_epoch": 1}
+{"ts": "2026-10-19T16:05:02+00:00", "event": "step_started", "step": "journal_pythia410m:train-selected", "attempt": 1, "args": ["a1_train_select.py", "--config", "configs/journal_pythia410m.yaml", "--mode", "train-selected"]}
+{"ts": "2026-10-19T17:38:45+00:00", "event": "step_finished", "step": "journal_pythia410m:train-selected", "attempt": 1, "returncode": 0, "elapsed_s": 5623.1}
+{"ts": "2026-10-19T17:38:45+00:00", "event": "step_started", "step": "journal_pythia410m:collect", "attempt": 1, "args": ["a1_train_select.py", "--config", "configs/journal_pythia410m.yaml", "--mode", "collect"]}
+{"ts": "2026-10-19T19:15:05+00:00", "event": "step_finished", "step": "journal_pythia410m:collect", "attempt": 1, "returncode": 0, "elapsed_s": 5780.4}
+{"ts": "2026-10-19T19:15:05+00:00", "event": "step_started", "step": "journal_pythia410m:pool-check", "attempt": 1, "args": ["a1_pool_check.py", "--config", "configs/journal_pythia410m.yaml"]}
+{"ts": "2026-10-19T19:15:09+00:00", "event": "step_finished", "step": "journal_pythia410m:pool-check", "attempt": 1, "returncode": 0, "elapsed_s": 4.0}
+{"ts": "2026-10-19T19:15:09+00:00", "event": "step_started", "step": "journal_pythia410m:prepare", "attempt": 1, "args": ["a1_evaluate.py", "--config", "configs/journal_pythia410m.yaml", "--prepare-only"]}
+{"ts": "2026-10-19T19:48:41+00:00", "event": "step_finished", "step": "journal_pythia410m:prepare", "attempt": 1, "returncode": 0, "elapsed_s": 2011.6}
+{"ts": "2026-10-19T19:48:41+00:00", "event": "step_started", "step": "journal_pythia410m:test", "attempt": 1, "args": ["a1_evaluate.py", "--config", "configs/journal_pythia410m.yaml", "--reason", "Initial registered A1 evaluation"]}
+{"ts": "2026-10-19T19:51:41+00:00", "event": "step_finished", "step": "journal_pythia410m:test", "attempt": 1, "returncode": 0, "elapsed_s": 180.2}
+{"ts": "2026-10-19T19:51:41+00:00", "event": "step_started", "step": "journal_pythia410m:nested-cv", "attempt": 1, "args": ["a2_nested_cv.py", "--config", "configs/journal_pythia410m.yaml", "--experiment", "A1"]}
+{"ts": "2026-10-19T19:53:25+00:00", "event": "step_finished", "step": "journal_pythia410m:nested-cv", "attempt": 1, "returncode": 0, "elapsed_s": 104.1}
+{"ts": "2026-10-19T19:53:25+00:00", "event": "runner_finished"}

@@ -1,0 +1,58 @@
+{
+  "status": "independent arithmetic matches saved A/C/C-A",
+  "new_test_access": false,
+  "inputs": "fixed pool/tune activations and existing probes only",
+  "results": [
+    {
+      "contrast": "A",
+      "estimate": 0.03250821039731074,
+      "ci_low": 0.01971167017654698,
+      "ci_high": 0.03372494600720044,
+      "bootstrap_mean": 0.02754513756483815,
+      "bootstrap_mean_minus_estimate": -0.004963072832472593,
+      "valid_fraction": 1.0
+    },
+    {
+      "contrast": "C",
+      "estimate": 0.12067702347871077,
+      "ci_low": 0.08517403972535244,
+      "ci_high": 0.1153011408642387,
+      "bootstrap_mean": 0.10208725259846824,
+      "bootstrap_mean_minus_estimate": -0.018589770880242537,
+      "valid_fraction": 1.0
+    },
+    {
+      "contrast": "C-A",
+      "estimate": 0.08816881308140002,
+      "ci_low": 0.05827455557685512,
+      "ci_high": 0.08667786922672072,
+      "bootstrap_mean": 0.07454211503363009,
+      "bootstrap_mean_minus_estimate": -0.013626698047769933,
+      "valid_fraction": 1.0
+    }
+  ],
+  "direction_diagnostics": {
+    "11": {
+      "MM_tune_pairs": 15,
+      "GG_tune_pairs": 456,
+      "tune_groups": 10,
+      "point_direction_norm": 16.453053972282536,
+      "bootstrap_mean_direction_norm": 21.04899407835236
+    },
+    "23": {
+      "MM_tune_pairs": 72,
+      "GG_tune_pairs": 361,
+      "tune_groups": 10,
+      "point_direction_norm": 11.20018614109395,
+      "bootstrap_mean_direction_norm": 12.89617910905903
+    },
+    "47": {
+      "MM_tune_pairs": 36,
+      "GG_tune_pairs": 417,
+      "tune_groups": 10,
+      "point_direction_norm": 14.632828131464539,
+      "bootstrap_mean_direction_norm": 17.124416186877507
+    }
+  },
+  "interpretation": "Percentile distribution is shifted below the full-sample cosine; preserve frozen results and treat H3 as an auxiliary diagnostic. This audit does not establish interval coverage or causality."
+}

@@ -1,0 +1,830 @@
+{
+  "created": "2026-10-09T10:24:08+00:00",
+  "run_name": "confirmatory_v1",
+  "model_profile": "pythia-1.4b",
+  "model_key": "pythia-1-4b__58c11a73c6",
+  "config_sha256": "496a813add068575cdbf3af3ee2b7f78df372a94e3d2236a0e2ce6e4e2113a6c",
+  "split_manifest_sha256": "e36fdee56e685a4bb3bbdbb4a3a8398b6e9a21536145c8bd6ea3c984da9b4a66",
+  "environment_lock_sha256": "d6d4a50e0cb1282686f70889b4bc10442dbe2f736cae287817f861fdbf4d39e9",
+  "frozen_items": [
+    "Model/tokenizer revision, adapter settings, training budget and checkpoint selection",
+    "Environment lock, precision, hook, token position and generation configuration",
+    "vocabulary·mapping·generator·family/near-duplicate policy·split hashes",
+    "N, pool size, primary conditions, stable fractions, seeds and B sampling policy",
+    "Probe architecture, C grid, tie rules and scaler fitting scope",
+    "Tuning/calibration separation, FPR target and threshold ties",
+    "Primary and secondary metrics, effect and FPR margins, bootstrap and multiplicity",
+    "Failure, NA, low yield and test reuse policies",
+    "Planned optional experiments (later additions are exploratory)",
+    "Formula overrides and source hashes"
+  ],
+  "config": {
+    "schema_version": "1.0",
+    "project": "memprobe",
+    "phase": "confirmatory",
+    "run_name": "confirmatory_v1",
+    "workspace": "C:\\research\\memprobe",
+    "run_root": "runs",
+    "active_model": "pythia-1.4b",
+    "model_profiles": {
+      "pythia-410m": {
+        "id": "EleutherAI/pythia-410m",
+        "source": "huggingface",
+        "revision": null,
+        "tokenizer_revision": null,
+        "dtype": "bfloat16",
+        "trust_remote_code": false,
+        "max_sequence_length": 256,
+        "architecture": "gpt_neox",
+        "lora_target_modules": [
+          "query_key_value"
+        ],
+        "extraction": {
+          "layer": "last",
+          "stage": "block_output_pre_final_norm",
+          "token_policy": "last_nonpad_prompt_token",
+          "storage_dtype": "float32",
+          "batch_size": 1,
+          "padding_side": "left",
+          "extra_layers": [],
+          "shard_rows": 512
+        },
+        "tiny": null,
+        "simulation": null
+      },
+      "pythia-1.4b": {
+        "id": "EleutherAI/pythia-1.4b",
+        "source": "huggingface",
+        "revision": "fedc38a16eea3bd36a96b906d78d11d2ce18ed79",
+        "tokenizer_revision": "fedc38a16eea3bd36a96b906d78d11d2ce18ed79",
+        "dtype": "bfloat16",
+        "trust_remote_code": false,
+        "max_sequence_length": 256,
+        "architecture": "gpt_neox",
+        "lora_target_modules": [
+          "query_key_value"
+        ],
+        "extraction": {
+          "layer": "last",
+          "stage": "block_output_pre_final_norm",
+          "token_policy": "last_nonpad_prompt_token",
+          "storage_dtype": "float32",
+          "batch_size": 1,
+          "padding_side": "left",
+          "extra_layers": [],
+          "shard_rows": 512
+        },
+        "tiny": null,
+        "simulation": null
+      },
+      "pythia-1.4b-fp16": {
+        "id": "EleutherAI/pythia-1.4b",
+        "source": "huggingface",
+        "revision": null,
+        "tokenizer_revision": null,
+        "dtype": "float16",
+        "trust_remote_code": false,
+        "max_sequence_length": 256,
+        "architecture": "gpt_neox",
+        "lora_target_modules": [
+          "query_key_value"
+        ],
+        "extraction": {
+          "layer": "last",
+          "stage": "block_output_pre_final_norm",
+          "token_policy": "last_nonpad_prompt_token",
+          "storage_dtype": "float32",
+          "batch_size": 1,
+          "padding_side": "left",
+          "extra_layers": [],
+          "shard_rows": 512
+        },
+        "tiny": null,
+        "simulation": null
+      },
+      "sim-failure": {
+        "id": "simulated-failure",
+        "source": "simulated",
+        "revision": null,
+        "tokenizer_revision": null,
+        "dtype": "float32",
+        "trust_remote_code": false,
+        "max_sequence_length": 256,
+        "architecture": "auto",
+        "lora_target_modules": [
+          "query_key_value"
+        ],
+        "extraction": {
+          "layer": "last",
+          "stage": "block_output_pre_final_norm",
+          "token_policy": "last_nonpad_prompt_token",
+          "storage_dtype": "float32",
+          "batch_size": 1,
+          "padding_side": "left",
+          "extra_layers": [],
+          "shard_rows": 512
+        },
+        "tiny": null,
+        "simulation": {
+          "hidden_dim": 64,
+          "condition": "failure",
+          "noise": 0.3
+        }
+      },
+      "sim-success": {
+        "id": "simulated-success",
+        "source": "simulated",
+        "revision": null,
+        "tokenizer_revision": null,
+        "dtype": "float32",
+        "trust_remote_code": false,
+        "max_sequence_length": 256,
+        "architecture": "auto",
+        "lora_target_modules": [
+          "query_key_value"
+        ],
+        "extraction": {
+          "layer": "last",
+          "stage": "block_output_pre_final_norm",
+          "token_policy": "last_nonpad_prompt_token",
+          "storage_dtype": "float32",
+          "batch_size": 1,
+          "padding_side": "left",
+          "extra_layers": [],
+          "shard_rows": 512
+        },
+        "tiny": null,
+        "simulation": {
+          "hidden_dim": 64,
+          "condition": "success",
+          "noise": 0.3
+        }
+      }
+    },
+    "lora": {
+      "rank": 8,
+      "alpha": 32,
+      "dropout": 0.1
+    },
+    "training": {
+      "learning_rate": 5e-05,
+      "weight_decay": 0.01,
+      "micro_batch_size": 1,
+      "gradient_accumulation_steps": 16,
+      "gradient_checkpointing": false,
+      "grad_clip_norm": 1.0,
+      "warmup_ratio": 0.05,
+      "epoch_candidates": [
+        1,
+        3,
+        5
+      ],
+      "memory_target_ratio_candidates": [
+        0.1,
+        0.3,
+        0.5
+      ],
+      "answer_only_loss": true,
+      "selected_memory_target_ratio": 0.3,
+      "selected_epoch": 1,
+      "save_state_every_steps": 200,
+      "num_workers": 0
+    },
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 16,
+      "batch_size": 1,
+      "stop_at_newline": true
+    },
+    "data": {
+      "language": "en",
+      "task": "context",
+      "variants_per_pair": 2,
+      "fact_count_range": [
+        5,
+        9
+      ],
+      "group_policy_version": "1.0",
+      "generator_version": "1.0",
+      "presence_pairs": true,
+      "min_order_diff_fraction": 0.5,
+      "group_fractions": {
+        "lm_train": 0.3,
+        "lm_dev": 0.08,
+        "pilot": 0.08,
+        "probe_pool": 0.24,
+        "probe_tune": 0.08,
+        "probe_calibration": 0.08,
+        "probe_test": 0.14
+      },
+      "not_applicable_fraction": null,
+      "max_prompt_chars": 600,
+      "sizes": {
+        "lm_train_prompts": 50000,
+        "lm_dev_pairs": 2000,
+        "pilot_pairs": 2000,
+        "probe_pool_pairs": 10000,
+        "probe_tune_pairs": 500,
+        "probe_calibration_pairs": 500,
+        "probe_test_pairs": 2000
+      }
+    },
+    "selection": {
+      "n_pairs": 512,
+      "conditions": [
+        "A",
+        "B",
+        "C_0.125",
+        "C_0.25",
+        "C"
+      ],
+      "c_fractions": {
+        "transition": 0.5,
+        "MM": 0.25,
+        "GG": 0.25
+      },
+      "b_policy": "uniform_balanced_subsets",
+      "allow_presence_twins_in_same_condition": true
+    },
+    "probe": {
+      "type": "logistic_l2",
+      "solver": "lbfgs",
+      "c_grid": [
+        0.01,
+        0.1,
+        1.0,
+        10.0
+      ],
+      "standardize": true,
+      "scaler_fit_scope": "selected_train_only",
+      "fit_intercept": true,
+      "class_weight": null,
+      "max_iter": 5000,
+      "retry_max_iter": 10000,
+      "tol": 1e-06,
+      "dtype": "float64",
+      "tune_metric": "auroc_m_vs_non_m",
+      "tie_tolerance": 1e-08
+    },
+    "calibration": {
+      "target_fpr": 0.05,
+      "negative_labels": [
+        "G",
+        "O"
+      ],
+      "decision_operator": "greater_equal",
+      "tie_policy": "nextafter_unique_negative_score",
+      "min_negatives_warning": 200
+    },
+    "evaluation": {
+      "primary_metric": "mm_variant_recall",
+      "primary_contrast": "C_minus_A",
+      "practical_delta": 0.05,
+      "equivalence_margin": 0.05,
+      "independent_model_scope": "future_work",
+      "fpr_increase_margin": 0.02,
+      "bootstrap_replicates": 5000,
+      "bootstrap_unit": "group_id",
+      "interval": "percentile_97_5",
+      "hypothesis_scheme": "retained_2026_10_04",
+      "min_valid_bootstrap_fraction": 0.95,
+      "ap_implementation": "average_precision_score",
+      "exploratory_eval_split": "pilot"
+    },
+    "controls": {
+      "output_logit_baseline": true,
+      "label_permutations": 20,
+      "surface_baseline": true,
+      "surface_levels": [
+        "prompt_only",
+        "prompt_plus_mapping",
+        "generator_info"
+      ],
+      "toy": true
+    },
+    "seeds": {
+      "data": 20260920,
+      "split": 20260921,
+      "lm": [
+        11,
+        23,
+        47
+      ],
+      "selection": [
+        101,
+        202,
+        303,
+        404,
+        505
+      ],
+      "bootstrap": 9001,
+      "control": 7001
+    },
+    "formulas": {
+      "overrides": {},
+      "record_results": true
+    },
+    "extensions": {
+      "retention_sweep": {
+        "enabled": false,
+        "params": {
+          "retained_fractions": [
+            0.0,
+            0.125,
+            0.25,
+            0.5
+          ]
+        }
+      },
+      "mlp_probe": {
+        "enabled": false,
+        "params": {
+          "hidden_layer_sizes": [
+            64
+          ],
+          "alpha_grid": [
+            0.0001,
+            0.001,
+            0.01
+          ],
+          "max_iter": 2000
+        }
+      },
+      "common_scaler": {
+        "enabled": true,
+        "params": {}
+      },
+      "affine_calibration": {
+        "enabled": true,
+        "params": {}
+      },
+      "layer_sweep": {
+        "enabled": false,
+        "params": {}
+      },
+      "activation_decomposition": {
+        "enabled": false,
+        "params": {}
+      },
+      "cross_model_summary": {
+        "enabled": false,
+        "params": {}
+      }
+    }
+  },
+  "formulas": [
+    {
+      "name": "fit_scaler",
+      "eq_0922": "(2)",
+      "eq_0921": "4.1",
+      "srs": "§5.1, §12.1",
+      "origin": "default",
+      "source_sha256": "2a1158233d436806798b845294217bce96074d76a60ebd41726351775e115f54",
+      "summary": "Estimate feature means μ and SDs σ on training data alone. Set σ=1 for zero variance."
+    },
+    {
+      "name": "standardize",
+      "eq_0922": "(2)",
+      "eq_0921": "4.1 h~",
+      "srs": "§5.1",
+      "origin": "default",
+      "source_sha256": "5127861616a8bc40cc1f9caeb369d96ad2cf770c954c6aae5afbff2cf9c1c797",
+      "summary": "h~ = (h − μ) / σ"
+    },
+    {
+      "name": "probe_score",
+      "eq_0922": "(3)",
+      "eq_0921": "(1)",
+      "srs": "§5.1",
+      "origin": "default",
+      "source_sha256": "856054a4a5314f88f0ae646007941e56c5b5372affa651d09669f6f6993d953a",
+      "summary": "z = wᵀ h~ + β (logit before sigmoid)"
+    },
+    {
+      "name": "probability",
+      "eq_0922": "(3)",
+      "eq_0921": "(1)",
+      "srs": "§5.1",
+      "origin": "default",
+      "source_sha256": "3391872159c68aa01b5473a25ce5c73b25c6ecc1c338b7c903fc5cd2f4c80af2",
+      "summary": "p = σ(z) = 1 / (1 + e^(−z))"
+    },
+    {
+      "name": "logistic_loss",
+      "eq_0922": "(4),(4a)",
+      "eq_0921": "(2)",
+      "srs": "§5.4",
+      "origin": "default",
+      "source_sha256": "7d8f422effe0f7ce18883b1cd017b7a81b8d003151169d6a13b62813a42f9fe3",
+      "summary": "ℓ(y,z) = log(1 + e^(−y z)), y ∈ {+1(M), −1(G)}. Use stable softplus."
+    },
+    {
+      "name": "logistic_loss_grad_z",
+      "eq_0922": "Derivative of (4)",
+      "eq_0921": "A.4",
+      "srs": "-",
+      "origin": "default",
+      "source_sha256": "47ff4e6018d87c706ced88d7b182f6343b0892cdee7e24df5d32da7595cf2f2c",
+      "summary": "∂ℓ/∂z = −y σ(−y z). Used in logistic_formula training and gradient checks."
+    },
+    {
+      "name": "objective",
+      "eq_0922": "(5)",
+      "eq_0921": "4.1",
+      "srs": "§12.1",
+      "origin": "default",
+      "source_sha256": "0c91c598bd3ee4e5af993b33d65c0e30449065fa03fb5b03d51678e1fc647065",
+      "summary": "J(w,β) = Σ_i Σ_v ℓ(y_iv, z_iv) + ‖w‖² / (2 C_reg). The intercept β is unpenalized."
+    },
+    {
+      "name": "regularization_grad",
+      "eq_0922": "Derivative of (5)",
+      "eq_0921": "A.4",
+      "srs": "-",
+      "origin": "default",
+      "source_sha256": "9fe02a434cd26007253d1e6f3a74ae5410a0c8cbfa5db37056cf0e530e18bea2",
+      "summary": "∂/∂w [‖w‖²/(2C)] = w / C"
+    },
+    {
+      "name": "center_halfdiff",
+      "eq_0922": "(6)",
+      "eq_0921": "A.4 c,d",
+      "srs": "§5.3",
+      "origin": "default",
+      "source_sha256": "10a210127eae623a9b4acf349726aab8fc54e891e126868b205d3c45aa5e66b7",
+      "summary": "c = (h~0 + h~1)/2, d = (h~0 − h~1)/2 in shared standardized coordinates"
+    },
+    {
+      "name": "reconstruct_from_center",
+      "eq_0922": "(7)",
+      "eq_0921": "-",
+      "srs": "§5.3",
+      "origin": "default",
+      "source_sha256": "7f5fac2f7943416a970b80cf4706a1e62258996032f7928d33f4a0957d40f149",
+      "summary": "h~0 = c + d, h~1 = c − d (lossless inverse)"
+    },
+    {
+      "name": "label_mean_halfdiff",
+      "eq_0922": "(8)",
+      "eq_0921": "(4)",
+      "srs": "§5.4",
+      "origin": "default",
+      "source_sha256": "44eefcc32b216072c85e611bd9ea73d3671c5ee2f41050fbd1dea22223f5372e",
+      "summary": "u = (y0 + y1)/2,  v = (y0 − y1)/2.  MM:(1,0) GG:(−1,0) MG:(0,1) GM:(0,−1)"
+    },
+    {
+      "name": "mean_activation_difference",
+      "eq_0922": "(9),(10)",
+      "eq_0921": "-",
+      "srs": "-",
+      "origin": "default",
+      "source_sha256": "66799365660a1e6738d4fd5be4707e93f825fe80fc5496d349373b2a619bc933",
+      "summary": "h̄_M − h̄_G = (2/N) Σ_i (u_i c_i + v_i d_i) for equal M and G counts only"
+    },
+    {
+      "name": "mean_activation_difference_direct",
+      "eq_0922": "(10a)",
+      "eq_0921": "-",
+      "srs": "-",
+      "origin": "default",
+      "source_sha256": "f70b6e3e022add887e83c91e09d6610695c0943a4f7166d2fc794162f553460d",
+      "summary": "Compute h̄_M − h̄_G directly over inputs for verification"
+    },
+    {
+      "name": "score_mean_halfdiff",
+      "eq_0922": "(11),(12)",
+      "eq_0921": "(3)",
+      "srs": "§5.2",
+      "origin": "default",
+      "source_sha256": "8795b323f6805b657657d884fefde4f2e698a5397ec78ed401034f9817c25be0",
+      "summary": "a = (z0 + z1)/2 (score_mean),  b = (z0 − z1)/2 (score_halfdiff)"
+    },
+    {
+      "name": "scores_from_mean_halfdiff",
+      "eq_0922": "(12)",
+      "eq_0921": "(3)",
+      "srs": "§5.2",
+      "origin": "default",
+      "source_sha256": "62995eed9b0ccf87d8afe4ce2558ab17ad07840a6fa41f461ae461d539eafe2b",
+      "summary": "z0 = a + b, z1 = a − b (reconstruction TEST-11)"
+    },
+    {
+      "name": "score_from_center",
+      "eq_0922": "(11)",
+      "eq_0921": "4.5",
+      "srs": "§5.3",
+      "origin": "default",
+      "source_sha256": "fc268cb0c8d9b262314c38635e6684689e75cbeaca389ddfed79568633531a64",
+      "summary": "a = wᵀc + β, b = wᵀd (exact for linear scores)"
+    },
+    {
+      "name": "pair_loss_direct",
+      "eq_0922": "(13)",
+      "eq_0921": "Left side of (5)",
+      "srs": "§5.4",
+      "origin": "default",
+      "source_sha256": "1de8bd2d4e73cffb25ddbca6e523dd032b87d122582070a9a9a4d4238fd6e27c",
+      "summary": "L_i = ℓ(y0, a+b) + ℓ(y1, a−b) (sum of two losses)"
+    },
+    {
+      "name": "pair_loss_pq",
+      "eq_0922": "(14),(14a)-(14d)",
+      "eq_0921": "A.1-A.2",
+      "srs": "-",
+      "origin": "default",
+      "source_sha256": "cc8c28cec76b89a2acdd97fee4175785b0056cb6d230b642a56394fcb39d5906",
+      "summary": "Move labels outside the log via ℓ(y,z) = log(1+e^z) − (1+y)/2·z to get L = P − Q, P = log(1+e^(a+b)) + log(1+e^(a−b)),  Q = (1+u)a + v b"
+    },
+    {
+      "name": "pair_loss_decomposed",
+      "eq_0922": "(15)",
+      "eq_0921": "(5)",
+      "srs": "§5.4",
+      "origin": "default",
+      "source_sha256": "dfa11bab7c74a8fa0e408a783b89b25dc7b30666fe8eb4ff24ef8bdadd03e242",
+      "summary": "L = log(e^a + e^−a + e^b + e^−b) − u a − v b  = log[2(cosh a + cosh b)] − ua − vb. using log-sum-exp to prevent overflow."
+    },
+    {
+      "name": "pair_loss_grad_ab",
+      "eq_0922": "(16),(17),(17a)",
+      "eq_0921": "A.3 (A.4)",
+      "srs": "-",
+      "origin": "default",
+      "source_sha256": "f3cddfa9ca0e9e341919771526a7d3ac035dd748d4b0207478defce9f1c8ec7d",
+      "summary": "g_a = sinh a/(cosh a + cosh b) − u,  g_b = sinh b/(cosh a + cosh b) − v. Stable evaluation: sinh a/(cosh a+cosh b) = (e^a − e^−a)/(e^a+e^−a+e^b+e^−b)."
+    },
+    {
+      "name": "pair_loss_grad_w",
+      "eq_0922": "(17b)",
+      "eq_0921": "(6)",
+      "srs": "-",
+      "origin": "default",
+      "source_sha256": "60594e5dc52993562c1c7ec7be0fcd037477a5af46e05c1a1ab8471a909ee028",
+      "summary": "∇_w Σ L_i = Σ (g_a,i c_i + g_b,i d_i), ∂/∂β = Σ g_a,i (add w/C separately)"
+    },
+    {
+      "name": "pair_margins",
+      "eq_0922": "(21),(22)",
+      "eq_0921": "4.2, A.5",
+      "srs": "§5.5, §14.1",
+      "origin": "default",
+      "source_sha256": "9fbc37389406b83036028f8a5cf7168918dbc5237ce447025a9e253b10fa5dec",
+      "summary": "min_margin = a − |b| − t, max_margin = a + |b| − t. Both detected ⇔ a−|b| ≥ t, both negative ⇔ a+|b| < t. This restates the decision rule without establishing causation."
+    },
+    {
+      "name": "normalized_scores",
+      "eq_0922": "-",
+      "eq_0921": "H3, Section 6 table",
+      "srs": "§5.6",
+      "origin": "default",
+      "source_sha256": "8fecf63a4314cf05ad133de91ab877a8bdcb5d7e53a0e064327a00defe26c16c",
+      "summary": "(a − t)/s, b/s. Use the positive calibration non-M score SD s. Return NA for s=0."
+    },
+    {
+      "name": "score_spread",
+      "eq_0922": "-",
+      "eq_0921": "H3 s",
+      "srs": "§5.6",
+      "origin": "default",
+      "source_sha256": "cd691e1235c22d3622306c311238fa827b251003d58a7819ff513f0361f509ac",
+      "summary": "s = std(calibration non-M scores, ddof=1). Return NA (None) for fewer than two scores or zero SD."
+    },
+    {
+      "name": "balanced_subset_log_weight",
+      "eq_0922": "(23)",
+      "eq_0921": "(7), A.6",
+      "srs": "§11.1",
+      "origin": "default",
+      "source_sha256": "cd527ccd36fe42fea63143e66c0ab3c360975274768d2f882b7bde49c5208a09",
+      "summary": "log W(k) = log C(nMM,k) + log C(nGG,k) + log C(nT, N−2k).  P(k) ∝ W(k). Infeasible k gives −inf."
+    },
+    {
+      "name": "fpr_at_threshold",
+      "eq_0922": "(24)",
+      "eq_0921": "Right side of (9)",
+      "srs": "§12.3",
+      "origin": "default",
+      "source_sha256": "af331e68de453b51d486064aea5a014afd52559be91ef9c39f6e3d4e40d1f6bc",
+      "summary": "FPR_cal(t) = (1/n−) Σ_{non-M} 1[z_j ≥ t]"
+    },
+    {
+      "name": "threshold_at_fpr",
+      "eq_0922": "(24)",
+      "eq_0921": "(9)",
+      "srs": "§12.3",
+      "origin": "default",
+      "source_sha256": "4bf94487182a8a45443ec315d544cf91030a7da7893d2e4dbb74f9885c18d346",
+      "summary": "t = min{ s ∈ {nextafter(z_j,+∞)} ∪ {+∞} : FPR_cal(s) ≤ target }. Include or exclude all tied scores together. Positive if z ≥ t."
+    },
+    {
+      "name": "decide_positive",
+      "eq_0922": "-",
+      "eq_0921": "Decision under (1)",
+      "srs": "§2 threshold_logit",
+      "origin": "default",
+      "source_sha256": "b6a7d474aa3462b57d3f3e77d5d01ac2a17b704fb489f2772a6aa9c2387e08c4",
+      "summary": "predicted_M = z ≥ t (all negative when t=+∞)"
+    },
+    {
+      "name": "mm_recall",
+      "eq_0922": "(25)",
+      "eq_0921": "(8)",
+      "srs": "§13.1",
+      "origin": "default",
+      "source_sha256": "fe34697922cc7a027871f3b0c53e7472a8f5f748bafb820102782f7ffab6e14c",
+      "summary": "Recall_MM = (1/|P_MM|) Σ_i (1[z_i0≥t] + 1[z_i1≥t])/2 with equal pair weights. Use a weighted mean when bootstrap weights are provided."
+    },
+    {
+      "name": "transition_m_recall",
+      "eq_0922": "2026-10-04 H1",
+      "eq_0921": "-",
+      "srs": "2026-10-04 retained design",
+      "origin": "default",
+      "source_sha256": "8ceb3e1a6cfb33ee59e8cd293c8a46184287be17cf29c9dd0cc0772273538c19",
+      "summary": "Recall_T = weighted recall of the M input in MG/GM transition pairs."
+    },
+    {
+      "name": "generalization_gap",
+      "eq_0922": "2026-10-04 H1",
+      "eq_0921": "-",
+      "srs": "2026-10-04 retained design",
+      "origin": "default",
+      "source_sha256": "cc4fd4dee3b7590a07283584bf92ddc5c9b68b1613d021577ad99a35ea640045",
+      "summary": "G_A = Recall_MM(A) - Recall_T(A), using the same calibrated threshold."
+    },
+    {
+      "name": "primary_contrast",
+      "eq_0922": "(26)",
+      "eq_0921": "Section 6 Δ",
+      "srs": "§3.1",
+      "origin": "default",
+      "source_sha256": "99174c18d71e6ca94cce095789e8573e0a75a0fb2826c2e291a2a39f9aaf9c0a",
+      "summary": "Δ_R = Recall_MM(C) − Recall_MM(A),  Δ_F = FPR_test(C) − FPR_test(A)"
+    },
+    {
+      "name": "aggregate_delta",
+      "eq_0922": "(27)",
+      "eq_0921": "(10)",
+      "srs": "§13.2",
+      "origin": "default",
+      "source_sha256": "8d3acd65b07063764ee243b6e1fdc83230e380a120ae3a47e5046ae914872b21",
+      "summary": "Δ̂ = (1/R) Σ_r (1/S) Σ_s Δ(r,s). Average selections first and weight LM seeds equally."
+    },
+    {
+      "name": "destandardize_weights",
+      "eq_0922": "Section 12.4 (unnumbered)",
+      "eq_0921": "-",
+      "srs": "§5.6",
+      "origin": "default",
+      "source_sha256": "86d17eb7273bd836b6ce13d822165401284a1897ded32c986ef057af0da6174f",
+      "summary": "z = Σ (w_j/σ_j) h_j + (β − Σ w_j μ_j/σ_j): weights and intercept in original coordinates"
+    },
+    {
+      "name": "toy_transition_pair",
+      "eq_0922": "(18)",
+      "eq_0921": "Example 7, SRS §15.1",
+      "srs": "§15.1",
+      "origin": "default",
+      "source_sha256": "0acca8b3ca772689ccebe685b50dd36ca70ca497e4391ca1960748f9f025247c",
+      "summary": "Switching pairs: c=(q,0), d=(0,r), labels (r,−r). q,r ∈ {±1}."
+    },
+    {
+      "name": "toy_retained_pair",
+      "eq_0922": "(19),(20)",
+      "eq_0921": "Example 7",
+      "srs": "§15.1",
+      "origin": "default",
+      "source_sha256": "c05386cc8f17a9dad035e31683e068be2b3afacafe35829c0f28e54f270d543b",
+      "summary": "Stable pairs: c=(u,0) under failure or c=(0,u) under success, d=0, labels (u,u)."
+    }
+  ],
+  "planned_extensions": [
+    "common_scaler",
+    "affine_calibration"
+  ],
+  "hypotheses": {
+    "H1": "G_A=MM recall(A)-transition M recall(A), upper 97.5% bound < 0",
+    "H2": "MM recall(C)-MM recall(A) lower 97.5% bound > 0 and upper FPR difference bound ≤ margin",
+    "H3": "Alignment of probe direction and tuning MM-GG activation difference under a common scaler (secondary)",
+    "H4": "Future work: independent replication outside this registration"
+  },
+  "implementation": {
+    "src/memprobe/__init__.py": "719a35a4005a2c17cafd184a340f5185a30fad4a25e16cfb1fcca49b23bcac63",
+    "src/memprobe/__main__.py": "92411c28f532706d0d6ce9afd375ad27aca3a20456dfbdc21db49fe4a367bf37",
+    "src/memprobe/alignment.py": "a1e2a9b777d9939fe6320843ba7573100b14f0868d5963b357125d64793b91d3",
+    "src/memprobe/bootstrap.py": "cced984f4077a78fbd8a2c9eaf06067ad5430614eed7d3e0b8e9a1aa250f025f",
+    "src/memprobe/calibration.py": "af9e87e73669abceb8fe8722d5f9c408fe9ece2e8fdf78f246d7a71e9dc77b37",
+    "src/memprobe/cli.py": "9a180b58305a9a8e8b05ea82704e33f27a61d0c8b0b630cab8f8afd4b3b1a95b",
+    "src/memprobe/config.py": "70a36f5b55f3d4778f76b8702954eff9019e88c0cc693a17d09a0c26565890ca",
+    "src/memprobe/data/__init__.py": "aba458b356d330c5c99525378e53e7dfad9950f7aad4035b70f0dc3f981a4764",
+    "src/memprobe/data/splits.py": "fa3a35eaa917c11526511906b1b1cf277f24b877c306ae0b4603db5bd316fec2",
+    "src/memprobe/dataset.py": "8fd9f4c586c2d96b3da3e05de6952d39f530d0b66bc4269b7234438a3a87fd18",
+    "src/memprobe/environment.py": "c26e022bcf50b27bdb28f00b7d11238757e2db1b4757879ab62ac0b16f26ac2c",
+    "src/memprobe/experiments/__init__.py": "38242a615c1dbdf9e15ab58250beeff8b9aee7de9990fa010a38745b33876e58",
+    "src/memprobe/formulas/__init__.py": "305f18865877fea8beee63294cff818f2b38faf3a9091e7bebf5c9b93b310b2d",
+    "src/memprobe/formulas/checks.py": "cdd27deeeb23bc5fdf622c0c50cdfe17cd478c18a2ee87809dbd493d9c82acac",
+    "src/memprobe/formulas/core.py": "1ba93551b5c43d30bcda13e95469785d344b7af4dd16d68913ddcf8b23724d71",
+    "src/memprobe/formulas/custom.py": "acf8cd68b37251f7ce2e78d778e9b08b86b5b7af7162780b5b1bbd01b00f8b32",
+    "src/memprobe/formulas/recorder.py": "6cb014ccfaac4c1ee96bc289dab33de692286e2735a7765f7bcef9c33a7ebdbb",
+    "src/memprobe/formulas/registry.py": "740eb978e8697663a162a3552f49078f09e79828cb6731807aa6322e866ba5e7",
+    "src/memprobe/governance.py": "786404387d516bd0d3bd7cd0cf0ac14b4064eae03f154f24807fc8ef4bb3faa3",
+    "src/memprobe/labels.py": "eb02e73102524f1c2952ab02dc6e33d9263bd23c66fd29d88dd6dd89fc66fed1",
+    "src/memprobe/lm/__init__.py": "66f9ae147b6b4248b16fe8b9909e5bbe7c4544601f06913cb59e12cd4f92f562",
+    "src/memprobe/lm/collect.py": "25fd7df06ad479956e80a6e64ab84c47025a402440b5a19d37930c0948013dab",
+    "src/memprobe/lm/models.py": "5377a1a42a82cef4274ebdf017b1414d0c856b1bfd7e347b9ceabbbcaefe2b94",
+    "src/memprobe/lm/simulate.py": "0f8e683e8324ae32d2067a1b80f6a410da6f7d6782825b8608a11d5a90bc0d3b",
+    "src/memprobe/lm/train.py": "d4f44e62bcd97ad78ae2c60ab52759b1112d03f4a45fa408be428bae3cc5dd47",
+    "src/memprobe/manifest.py": "164d5189a6cac9f65756b858ea3c8b9bec0ae644f6ae889b9c26669a68512cb0",
+    "src/memprobe/metrics.py": "f16029f835893341ca9bdef1954fe2bf3cc265c29f86936400304c7f8fca123f",
+    "src/memprobe/output_logits.py": "5f7e3c178ee72f16dd0ba42e41bbce4aa3745d939fdf26909d2b834d99ea08b1",
+    "src/memprobe/paths.py": "9b13ad31d6efc483fb630d8dce879898027fcfe0c5c3ab0b0659b1e0c4263cec",
+    "src/memprobe/pipeline.py": "68c9c20f461b85d886523183dff64c5d8cc6f3a4a70c34bc66129184b4404a7f",
+    "src/memprobe/probe.py": "916d3f24cc2ce253367a52ac63d6518a297377f9507310ea058f6c0300fb0927",
+    "src/memprobe/records.py": "e9642c100f976de0fb9db9c7b6ba29f555a97220564c1d35bd2e2abb7c9e0ca0",
+    "src/memprobe/report.py": "f94eb317a87b3e04b689df5dc2dab41191148fc1063418c7c7a1ed178584d5d4",
+    "src/memprobe/runctx.py": "132bca8788feeefacef3df0ec2c42883a56cb2667a8421e95524441ddbe6d152",
+    "src/memprobe/score_pairs.py": "c51132d7b50460b88eac347c08b9a2594fd06ec0da40ac10467933d09dd810ba",
+    "src/memprobe/selection.py": "78c43365d17e784976ff78c9fa6d740a7c3423d85c24184453611b03caf165fd",
+    "src/memprobe/tasks/__init__.py": "0240084de725d5658a71ced27c1827009c4f2cf919edec9f0c2716b37e13562d",
+    "src/memprobe/tasks/addition.py": "85ae10406d351d42b3b2f9a3d21d554da762efd22216be46c0055481c4c0c512",
+    "src/memprobe/tasks/base.py": "6696189ee0202b48323592194b2101a191ff9a3dfcd92054687b72a360fec031",
+    "src/memprobe/tasks/context.py": "0ff0d68c4680673ab1cd7a3c5baf7295e846d6b2c386e52a1d234c7beb3aef08",
+    "src/memprobe/toy.py": "22a56dddb4ceda78acedd72e36148b09157a25cfc42b519c1a7ec2be6923e281"
+  },
+  "analysis_protocol": {
+    "H3_scope": "Secondary alignment diagnostic with tuning group 95% CI. No causal inference.",
+    "H4_scope": "future_work",
+    "practical_delta": 0.05,
+    "equivalence_margin": 0.05,
+    "H1_practical": "Upper bound < -practical_delta and all LM seed mean gaps < 0",
+    "H1_equivalence": "Entire 97.5% CI inside ±equivalence_margin. No guarantee of absolute MM performance or applicability.",
+    "H2_practical": "Lower bound > practical_delta, FPR difference upper bound ≤ margin, mean C-A > 0 for every LM seed",
+    "seed_unit": "Average over selection seeds then equally over LM seeds. Report signs by LM seed.",
+    "uncertainty": "Paired group_id cluster bootstrap. Intervals condition on training and calibration.",
+    "failure_policy": {
+      "pool": "Stop for INSUFFICIENT_POOL. No N reduction, replacement sampling or test borrowing.",
+      "denominator": "Use NA for zero MM/GG/switching/negative denominators.",
+      "minimum_count": "Require ≥1 relevant pair or negative. Counts alone cannot guarantee precision.",
+      "bootstrap": "Indeterminate if the valid replicate fraction is below 0.95",
+      "calibration": "Warn and report limitations below 200 negatives",
+      "precision": "Defer judgment for wide intervals. Keep samples, margins and criteria fixed after test access.",
+      "test_reuse": "Only the first analysis is confirmatory. Log reopening and label changed analyses exploratory."
+    },
+    "output_logit_baseline": {
+      "version": "1.0",
+      "score": "logit(first token of ' '+memorized_answer) - logit(first token of ' '+context_answer)",
+      "multi_token": "Keep all inputs; use the first token, and report answer/row token counts.",
+      "same_first_token": "Keep inputs with score zero; report their frequency.",
+      "O": "Negative in calibration and evaluation; no claim of detecting formatting failure.",
+      "threshold": "Calibration G+O only, same FPR target and tie rule as the probes.",
+      "selection": "No fitting or tuning; one baseline per LM seed, not per selection condition.",
+      "audit_tolerance": {
+        "float32": 0.0001,
+        "float16": 0.03125,
+        "bfloat16": 0.25
+      },
+      "head_batch_size": 64
+    },
+    "supporting_documents": {
+      "experiment_characteristics_2026-10-09.md": "9e4506e2232082ccb9774b3779d08ae537920c5b4729dd80915ed127fe5cc606",
+      "related_work_comparison_2026-10-09.md": "4cbed7a8a2e5b0603b80e8a4cb8ef6402bee9b11050db963d458a79d0442502b",
+      "literature_evidence_2026-10-09.json": "3251cd33bcf7f2be2c1678d404e81b1b01bda8aa0e88ce83a44d0994f78f214f"
+    }
+  },
+  "novelty_matrix": {
+    "status": "present",
+    "rows": 21,
+    "sha256": "1861526c8e4407ee2d607c2f59a6bbf79a53aa3cce7014ecac6dffa39f91925d",
+    "not_checked_rows": 0,
+    "status_counts": {
+      "paper_checked": 16,
+      "paper_checked_code_partial": 4,
+      "partial_primary_access": 1
+    },
+    "unresolved": [
+      {
+        "paper_id": "Huang2025",
+        "status": "paper_checked_code_partial"
+      },
+      {
+        "paper_id": "Tang2025",
+        "status": "paper_checked_code_partial"
+      },
+      {
+        "paper_id": "Burns2023",
+        "status": "paper_checked_code_partial"
+      },
+      {
+        "paper_id": "Mirtaheri2026",
+        "status": "paper_checked_code_partial"
+      },
+      {
+        "paper_id": "NovelProbeAnonymous",
+        "status": "partial_primary_access"
+      }
+    ],
+    "review_complete": false,
+    "claim_scope": "Compare selection composition and MM transfer at fixed N and M/G balance in synthetic order pairs without claiming priority"
+  }
+}

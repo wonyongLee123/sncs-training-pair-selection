@@ -1,0 +1,40 @@
+{
+  "created": "2026-10-09T10:22:21+00:00",
+  "python": "3.11.16",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "machine": "AMD64",
+  "executable": "<redacted>/envs/memprobe/python.exe",
+  "cwd_ascii": true,
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.1",
+    "pyarrow": "25.0.1",
+    "yaml": "6.0.3",
+    "pydantic": "2.13.5",
+    "matplotlib": "3.11.2",
+    "torch": "2.14.0+cu132",
+    "transformers": "5.17.0",
+    "peft": "0.21.0",
+    "safetensors": "0.8.0",
+    "tokenizers": "0.23.2"
+  },
+  "gpu": {
+    "cuda_available": true,
+    "torch_cuda": "13.2",
+    "cudnn": 92400,
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "bf16_supported": true,
+    "total_vram_gb": 8.59,
+    "nvidia_smi": "NVIDIA GeForce RTX 4060 Laptop GPU, 617.42, 8188 MiB"
+  },
+  "notes": [],
+  "disk_free_gb": 107.7,
+  "ram_gb": 25.6,
+  "model_profile": "pythia-1.4b",
+  "model_dtype": "bfloat16",
+  "pythonhashseed": null,
+  "platform_release": "10",
+  "requirements_lock_sha256": "d6d4a50e0cb1282686f70889b4bc10442dbe2f736cae287817f861fdbf4d39e9"
+}

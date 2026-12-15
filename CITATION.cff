@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the authors and title of this research software when using these materials."
+type: software
+title: "Training-Pair Selection Shapes Probe Recall in a Controlled Knowledge-Conflict Task"
+authors:
+  - given-names: "Won-Yong"
+    family-names: "Lee"
+    orcid: "https://orcid.org/0009-0002-2516-2199"
+  - given-names: "Geon"
+    family-names: "Park"
+    orcid: "https://orcid.org/0009-0003-0417-1704"
+  - given-names: "Yejin"
+    family-names: "Kim"
+    orcid: "https://orcid.org/0000-0002-4209-4266"
+  - given-names: "Hye-Young"
+    family-names: "Kim"
+    orcid: "https://orcid.org/0000-0001-7013-7510"

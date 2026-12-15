@@ -1,0 +1,271 @@
+{
+  "created": "2026-10-19T04:59:39+00:00",
+  "spec": "§A1-5",
+  "model_key": "olmo2-1b__7c187bc2f5",
+  "configured_n_pairs": 512,
+  "pool_counts": {
+    "11": {
+      "T": 625,
+      "MM": 264,
+      "GG": 9090,
+      "O_excluded_pairs": 21
+    },
+    "23": {
+      "T": 1593,
+      "MM": 1637,
+      "GG": 6761,
+      "O_excluded_pairs": 9
+    },
+    "47": {
+      "T": 886,
+      "MM": 353,
+      "GG": 8749,
+      "O_excluded_pairs": 12
+    }
+  },
+  "requirements_at_512": {
+    "A": [
+      512,
+      0,
+      0
+    ],
+    "C_0.125": [
+      448,
+      32,
+      32
+    ],
+    "C_0.25": [
+      384,
+      64,
+      64
+    ],
+    "C": [
+      256,
+      128,
+      128
+    ]
+  },
+  "feasibility": {
+    "512": {
+      "11": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      },
+      "23": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      },
+      "47": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      }
+    },
+    "448": {
+      "11": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      },
+      "23": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      },
+      "47": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      }
+    },
+    "384": {
+      "11": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      },
+      "23": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      },
+      "47": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      }
+    },
+    "320": {
+      "11": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      },
+      "23": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      },
+      "47": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      }
+    },
+    "256": {
+      "11": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      },
+      "23": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      },
+      "47": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      }
+    },
+    "192": {
+      "11": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      },
+      "23": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      },
+      "47": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      }
+    },
+    "128": {
+      "11": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      },
+      "23": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      },
+      "47": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      }
+    },
+    "64": {
+      "11": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      },
+      "23": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      },
+      "47": {
+        "A": true,
+        "C_0.125": true,
+        "C_0.25": true,
+        "C": true,
+        "B": true
+      }
+    }
+  },
+  "decided_N": 512,
+  "algorithm1_grid_feasible_at_N": {
+    "11": {
+      "rho_0.000": true,
+      "rho_0.125": true,
+      "rho_0.250": true,
+      "rho_0.375": true,
+      "rho_0.500": true,
+      "rho_0.625": true,
+      "rho_0.750": true,
+      "rho_0.875": true,
+      "rho_1.000": true
+    },
+    "23": {
+      "rho_0.000": true,
+      "rho_0.125": true,
+      "rho_0.250": true,
+      "rho_0.375": true,
+      "rho_0.500": true,
+      "rho_0.625": true,
+      "rho_0.750": true,
+      "rho_0.875": true,
+      "rho_1.000": true
+    },
+    "47": {
+      "rho_0.000": true,
+      "rho_0.125": true,
+      "rho_0.250": true,
+      "rho_0.375": true,
+      "rho_0.500": true,
+      "rho_0.625": true,
+      "rho_0.750": true,
+      "rho_0.875": true,
+      "rho_1.000": true
+    }
+  },
+  "note": "Based only on pair counts before probe fitting."
+}

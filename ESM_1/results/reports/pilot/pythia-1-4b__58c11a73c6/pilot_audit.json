@@ -1,0 +1,191 @@
+{
+  "created": "2026-10-07T05:23:30+00:00",
+  "model_key": "pythia-1-4b__58c11a73c6",
+  "seeds": {
+    "11": {
+      "rates": {
+        "n_inputs": 4000,
+        "M": 0.07675,
+        "G": 0.92325,
+        "O": 0.0,
+        "o_reasons": {}
+      },
+      "pair_type_fraction": {
+        "GG": 0.8885,
+        "MM": 0.042,
+        "MG": 0.0365,
+        "GM": 0.033
+      },
+      "n_pairs": 2000,
+      "n_groups": 10,
+      "group_size": {
+        "min": 158,
+        "max": 298
+      },
+      "projected_pool_counts": {
+        "T": 695.0000000000001,
+        "MM": 420.0,
+        "GG": 8885.0
+      },
+      "requirements": {
+        "A_T": 256,
+        "C_T": 128,
+        "C_MM": 64,
+        "C_GG": 64
+      },
+      "candidate_n": {
+        "256": {
+          "A_and_C_feasible": true,
+          "need_T": 256,
+          "need_MM": 64,
+          "need_GG": 64
+        },
+        "512": {
+          "A_and_C_feasible": true,
+          "need_T": 512,
+          "need_MM": 128,
+          "need_GG": 128
+        },
+        "1024": {
+          "A_and_C_feasible": false,
+          "need_T": 1024,
+          "need_MM": 256,
+          "need_GG": 256
+        }
+      },
+      "abc_feasible": true,
+      "projected_calibration_negatives": 923.25,
+      "calibration_negative_gate": "OK",
+      "projected_test_MM_pairs": 84.0,
+      "mm_fraction_se_cluster": 0.004362365980412323,
+      "mm_fraction_se_iid": 0.004485309353879618,
+      "design_effect": 0.9459308553066297,
+      "recall_halfwidth_iid_worstcase": 0.07560864148142503,
+      "note": "Approximate half-width omits pairing, clustering and training variation (SRS §8.3)"
+    },
+    "23": {
+      "rates": {
+        "n_inputs": 4000,
+        "M": 0.16275,
+        "G": 0.83725,
+        "O": 0.0,
+        "o_reasons": {}
+      },
+      "pair_type_fraction": {
+        "GG": 0.775,
+        "MM": 0.1005,
+        "MG": 0.0665,
+        "GM": 0.058
+      },
+      "n_pairs": 2000,
+      "n_groups": 10,
+      "group_size": {
+        "min": 158,
+        "max": 298
+      },
+      "projected_pool_counts": {
+        "T": 1245.0,
+        "MM": 1005.0000000000001,
+        "GG": 7750.0
+      },
+      "requirements": {
+        "A_T": 256,
+        "C_T": 128,
+        "C_MM": 64,
+        "C_GG": 64
+      },
+      "candidate_n": {
+        "256": {
+          "A_and_C_feasible": true,
+          "need_T": 256,
+          "need_MM": 64,
+          "need_GG": 64
+        },
+        "512": {
+          "A_and_C_feasible": true,
+          "need_T": 512,
+          "need_MM": 128,
+          "need_GG": 128
+        },
+        "1024": {
+          "A_and_C_feasible": true,
+          "need_T": 1024,
+          "need_MM": 256,
+          "need_GG": 256
+        }
+      },
+      "abc_feasible": true,
+      "projected_calibration_negatives": 837.25,
+      "calibration_negative_gate": "OK",
+      "projected_test_MM_pairs": 201.0,
+      "mm_fraction_se_cluster": 0.010064222698678358,
+      "mm_fraction_se_iid": 0.006723085229267884,
+      "design_effect": 2.240903952247494,
+      "recall_halfwidth_iid_worstcase": 0.04887795746927401,
+      "note": "Approximate half-width omits pairing, clustering and training variation (SRS §8.3)"
+    },
+    "47": {
+      "rates": {
+        "n_inputs": 4000,
+        "M": 0.14175,
+        "G": 0.85825,
+        "O": 0.0,
+        "o_reasons": {}
+      },
+      "pair_type_fraction": {
+        "GG": 0.7965,
+        "MM": 0.08,
+        "GM": 0.063,
+        "MG": 0.0605
+      },
+      "n_pairs": 2000,
+      "n_groups": 10,
+      "group_size": {
+        "min": 158,
+        "max": 298
+      },
+      "projected_pool_counts": {
+        "T": 1235.0,
+        "MM": 800.0,
+        "GG": 7965.0
+      },
+      "requirements": {
+        "A_T": 256,
+        "C_T": 128,
+        "C_MM": 64,
+        "C_GG": 64
+      },
+      "candidate_n": {
+        "256": {
+          "A_and_C_feasible": true,
+          "need_T": 256,
+          "need_MM": 64,
+          "need_GG": 64
+        },
+        "512": {
+          "A_and_C_feasible": true,
+          "need_T": 512,
+          "need_MM": 128,
+          "need_GG": 128
+        },
+        "1024": {
+          "A_and_C_feasible": true,
+          "need_T": 1024,
+          "need_MM": 256,
+          "need_GG": 256
+        }
+      },
+      "abc_feasible": true,
+      "projected_calibration_negatives": 858.25,
+      "calibration_negative_gate": "OK",
+      "projected_test_MM_pairs": 160.0,
+      "mm_fraction_se_cluster": 0.008107693284865793,
+      "mm_fraction_se_iid": 0.00606630035524124,
+      "design_effect": 1.7862687609091814,
+      "recall_halfwidth_iid_worstcase": 0.05478366544874484,
+      "note": "Approximate half-width omits pairing, clustering and training variation (SRS §8.3)"
+    }
+  },
+  "recommended_n_from_projected_yields": 512,
+  "recommended_n_note": "Projected from pilot yields. Check actual pool availability separately."
+}

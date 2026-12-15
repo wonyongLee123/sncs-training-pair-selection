@@ -1,0 +1,137 @@
+{
+ "purpose": "read-only post hoc breakdown of stored test predictions; no rescoring, refitting, or threshold change",
+ "plan": "presence_breakdown_plan.md",
+ "plan_sha256": "85965943d9a66f33f91bbf68d5bb9af1c8345e742c5417d54e41ec91fa759ca8",
+ "files": [
+  {
+   "model": "Pythia-1.4B",
+   "path": "runs/confirmatory_v1/pythia-1-4b__58c11a73c6/r0.3_e1/eval_probe_test/activation/predictions.parquet",
+   "sha256": "ec0154ac3a768bbcb8c475fa82d32293bda46d38cb786a47784956eef5c618df"
+  },
+  {
+   "model": "Pythia-1.4B",
+   "path": "runs/confirmatory_v1/pythia-1-4b__58c11a73c6/r0.3_e1/eval_probe_test/activation/pair_scores.parquet",
+   "sha256": "cc57377a3db4f7542c58676f778c49697a37aac964e2eda89d752df99abd374b"
+  },
+  {
+   "model": "Pythia-1.4B",
+   "path": "runs/confirmatory_v1/pythia-1-4b__58c11a73c6/r0.3_e1/eval_probe_test/activation/bootstrap.csv",
+   "sha256": "74c747c32f683e825fe0112b075a37c0cfc653496a625fc109f4677a9859d0fb"
+  },
+  {
+   "model": "OLMo-2",
+   "path": "reports/A1_olmo/eval_probe_test/activation/predictions.parquet",
+   "sha256": "65aaf6c1248e86eec202774260213cd1c4896c78ce02e547e0e73ccffe0f67f6"
+  },
+  {
+   "model": "OLMo-2",
+   "path": "reports/A1_olmo/eval_probe_test/activation/pair_scores.parquet",
+   "sha256": "b93d125ca15865e6348019c3121800e02f2f1ce59ad22ccaa504a7d3b1f57698"
+  },
+  {
+   "model": "OLMo-2",
+   "path": "reports/A1_olmo/eval_probe_test/activation/bootstrap.csv",
+   "sha256": "d9936e7eca0460579ef77f50abadfbce0cab8b6c43250364e8a9241da033b173"
+  },
+  {
+   "model": "Pythia-410M",
+   "path": "reports/A1b_pythia410m/eval_probe_test/activation/predictions.parquet",
+   "sha256": "102ded6affb2cb177657ede3f0241030d789f53402dc5d250daf196eff1be11f"
+  },
+  {
+   "model": "Pythia-410M",
+   "path": "reports/A1b_pythia410m/eval_probe_test/activation/pair_scores.parquet",
+   "sha256": "0ec59bd230a5b9f41c3b7084e54225cba1b37114f30c6f89f002a33c6c3ab180"
+  },
+  {
+   "model": "Pythia-410M",
+   "path": "reports/A1b_pythia410m/eval_probe_test/activation/bootstrap.csv",
+   "sha256": "e2c8f81d59301d0b3969bb1dd29c64dc61990870c4b950bd934a6847add6d05e"
+  }
+ ],
+ "not_read": "metrics.json (stored per-presence point estimates)",
+ "events": [
+  {
+   "ts": "2026-10-25T07:37:03+00:00",
+   "event": "opened"
+  },
+  {
+   "ts": "2026-10-25T07:37:05+00:00",
+   "event": "reproduction_passed"
+  },
+  {
+   "ts": "2026-10-25T07:37:06+00:00",
+   "event": "completed",
+   "output": "presence_breakdown.json",
+   "output_sha256": "fb63e15eb3e864fc78ced351496ee79992c4c63f69d5936eb85540400dd7b0d7"
+  }
+ ],
+ "later_runs": [
+  {
+   "reason": "Rerun to store unrounded percentages: the first run rounded them to four decimals, which left one table value (0.4250) ambiguous at two decimals. Plan, inputs, bootstrap settings, and estimators are unchanged; the script also gained output-folder and rerun-reason arguments.",
+   "files": [
+    {
+     "model": "Pythia-1.4B",
+     "path": "runs/confirmatory_v1/pythia-1-4b__58c11a73c6/r0.3_e1/eval_probe_test/activation/predictions.parquet",
+     "sha256": "ec0154ac3a768bbcb8c475fa82d32293bda46d38cb786a47784956eef5c618df"
+    },
+    {
+     "model": "Pythia-1.4B",
+     "path": "runs/confirmatory_v1/pythia-1-4b__58c11a73c6/r0.3_e1/eval_probe_test/activation/pair_scores.parquet",
+     "sha256": "cc57377a3db4f7542c58676f778c49697a37aac964e2eda89d752df99abd374b"
+    },
+    {
+     "model": "Pythia-1.4B",
+     "path": "runs/confirmatory_v1/pythia-1-4b__58c11a73c6/r0.3_e1/eval_probe_test/activation/bootstrap.csv",
+     "sha256": "74c747c32f683e825fe0112b075a37c0cfc653496a625fc109f4677a9859d0fb"
+    },
+    {
+     "model": "OLMo-2",
+     "path": "reports/A1_olmo/eval_probe_test/activation/predictions.parquet",
+     "sha256": "65aaf6c1248e86eec202774260213cd1c4896c78ce02e547e0e73ccffe0f67f6"
+    },
+    {
+     "model": "OLMo-2",
+     "path": "reports/A1_olmo/eval_probe_test/activation/pair_scores.parquet",
+     "sha256": "b93d125ca15865e6348019c3121800e02f2f1ce59ad22ccaa504a7d3b1f57698"
+    },
+    {
+     "model": "OLMo-2",
+     "path": "reports/A1_olmo/eval_probe_test/activation/bootstrap.csv",
+     "sha256": "d9936e7eca0460579ef77f50abadfbce0cab8b6c43250364e8a9241da033b173"
+    },
+    {
+     "model": "Pythia-410M",
+     "path": "reports/A1b_pythia410m/eval_probe_test/activation/predictions.parquet",
+     "sha256": "102ded6affb2cb177657ede3f0241030d789f53402dc5d250daf196eff1be11f"
+    },
+    {
+     "model": "Pythia-410M",
+     "path": "reports/A1b_pythia410m/eval_probe_test/activation/pair_scores.parquet",
+     "sha256": "0ec59bd230a5b9f41c3b7084e54225cba1b37114f30c6f89f002a33c6c3ab180"
+    },
+    {
+     "model": "Pythia-410M",
+     "path": "reports/A1b_pythia410m/eval_probe_test/activation/bootstrap.csv",
+     "sha256": "e2c8f81d59301d0b3969bb1dd29c64dc61990870c4b950bd934a6847add6d05e"
+    }
+   ],
+   "events": [
+    {
+     "ts": "2026-10-25T07:40:48+00:00",
+     "event": "opened"
+    },
+    {
+     "ts": "2026-10-25T07:40:49+00:00",
+     "event": "reproduction_passed"
+    },
+    {
+     "ts": "2026-10-25T07:40:50+00:00",
+     "event": "completed",
+     "output": "presence_breakdown.json",
+     "output_sha256": "71d4133c3ca29e0755c42f6b95f5d711801dbc2ea86aa2519de3122afe931371"
+    }
+   ]
+  }
+ ]
+}

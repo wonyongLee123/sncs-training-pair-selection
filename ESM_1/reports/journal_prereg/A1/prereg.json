@@ -1,0 +1,126 @@
+{
+  "experiment": "A1",
+  "registered": "2026-10-18T20:57:17+00:00",
+  "spec": "journal_experiment_spec_A1-A4.md",
+  "spec_sha256": "93f6d2d16ae9a3d9138ce907cc9dad2ab3ce76c6d66eab963d2d84429646fc88",
+  "spec_section_sha256": {
+    "0.": "c8b2f583468672068b04bc4c0e8104cad1d97a322e84d6c3176db47d97aa2ed2",
+    "A1.": "ee50a541394660d6a925563860cf62ffa27a9fedeb6b4719d9e42f0e60345a24",
+    "5.": "6b97dc4cda533d11fc737fbdc705cbb962fb31deaf6abde9f68ad8e23bb18740",
+    "6.": "09be4d973f790f4f931f080f8f665985a05d5e8129898a67bec0c98e8bfe59d3",
+    "7.": "f45af1ab5877d23ce4925100fc063d57c38feb8dc1dc57476faf496992e7ac3b",
+    "8.": "ad2a41ab620698d975fe16f6352db3ec7e9f629d7bcb25f230ebf38d313e4972",
+    "Finalized": "695abbf98d5bbc6075a8387f47c302dd8aaf5a545d89e288c88bce2c944a462d"
+  },
+  "code_sha256": {
+    "scripts/journal/a1_evaluate.py": "c4816fd2b41770d4b0cb0cee2f70492ee7fe725080a9f8ed79c7861f421016b7",
+    "scripts/journal/a1_pool_check.py": "0d75e92db7effe5865b002092cfefe31be8af8d4f6148d7a5d8ab2accfd33e21",
+    "scripts/journal/a1_tokenizer_check.py": "f8b4bc8e806d23b23e02d468b67b07bdefe6b9c7136323a2ae643b27185e20f1",
+    "scripts/journal/a1_train_select.py": "5ccb8512d1583b1fbd37c4bfd9c205dad226898975ebcd453fe1601892e9bb3c",
+    "scripts/journal/a2_nested_cv.py": "3d0038497d73e26a0be02976dd8e91dad90befcb897f88e6752bc91f6bf1d637",
+    "src/memprobe_journal/__init__.py": "ea064bddadece66b6513f84af377c9f2a132f67cb46faca658b248e8d8f204a4",
+    "src/memprobe_journal/common.py": "62291236e87a1daec8bfbc892a92bb5e548430e5957bb610554cdfe1cb7955d2",
+    "src/memprobe_journal/decisions.py": "3790237a9c6d7a94391eba03e21f2a9b4e34168d5f85094d736f3d7c600911b1",
+    "src/memprobe_journal/lmrun.py": "13601d4eb06c971350f822475fd72a4401c675320f4a0c40655995474a36909a",
+    "src/memprobe_journal/logit_baseline.py": "292ddfe58e4a5bea8ca14de7e311a6ea33b09aa90a78d5264f3693cb7793031a",
+    "src/memprobe_journal/mlp.py": "78728f8ecb7a67e54545d273de1339c81fe54e51a72370839396ea9aa635dd6c",
+    "src/memprobe_journal/prereg.py": "967d3d85d8d5c7149bcdce7880e770b50ffcfca244ac68feb92615f232b6fce1",
+    "src/memprobe (package_source_hash)": "4f14c4e2ce3888fe0fba4b304518c434d08ca17926caa6028a602c14b0d0772c"
+  },
+  "criteria": {
+    "section5_decision": "See §5 table, §5-4 and §8. The basis is recorded in section5_inputs and plan."
+  },
+  "environment": {
+    "python": "3.11.16",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.1",
+    "scipy": "1.17.1",
+    "torch": "2.14.0+cu132",
+    "transformers": "5.17.0",
+    "peft": "0.21.0"
+  },
+  "note": "Re-registered. The initial registration (2026-10-18T20:33:19Z) is preserved under reports/journal_prereg/archive/A1_20261018T203319Z. ARCHIVE_REASON.json documents the change to resume interrupted test evaluation before A1 results were seen.",
+  "scripts": [
+    "scripts/journal/a1_tokenizer_check.py",
+    "scripts/journal/a1_train_select.py",
+    "scripts/journal/a1_pool_check.py",
+    "scripts/journal/a1_evaluate.py",
+    "scripts/journal/a2_nested_cv.py"
+  ],
+  "section5_inputs": {
+    "A3": {
+      "summary_sha256": "f16e20ccf7ad67eced17af24f76f9dc91bfc1c47d38d8befd55bc8fc23ecabf8",
+      "class": "M1",
+      "handling": "M1",
+      "S": null
+    },
+    "A2": {
+      "summary_sha256": "74b08d8af67eb9c055670bcedba206962d07cee02fcf7b101f4531871b328946",
+      "class": "G1",
+      "handling": "G1",
+      "S": false
+    }
+  },
+  "plan": {
+    "inputs": {
+      "A3": "M1",
+      "A2_handling": "G1",
+      "S": false
+    },
+    "A1": {
+      "mlp_role": "secondary",
+      "confirmatory": [
+        "H4a(linear)",
+        "H4b(linear)",
+        "H4c(nested CV, rho*-C)"
+      ],
+      "k": 3,
+      "ci_level": 0.9833333333333333,
+      "h4c_registered": true,
+      "nested_cv_role": "confirmatory (H4c)",
+      "extra_rho_secondary": [],
+      "secondary_ci_level": 0.95,
+      "pythia410m": "Secondary results without confirmatory hypotheses. Use OLMo criteria and interval levels."
+    },
+    "A4": {
+      "confirmatory": [
+        "H5a(linear)",
+        "H5b(linear)"
+      ],
+      "ci_level": 0.975,
+      "mlp": "secondary",
+      "extra_conditions": [
+        "rho_star"
+      ],
+      "secondary_ci_level": 0.95
+    }
+  },
+  "models": {
+    "journal_olmo2.yaml": {
+      "role": "independent_replication",
+      "config_sha256": "e6a6e5ceda3664af0c1aed3a9d9de4026385b6daa97780d2d5aa2276ffe97781",
+      "precheck_sha256": "7a0487449225372f0a2967f97d2cee692c6a484b1df9cbcc124cffa13e076925",
+      "precheck_decision": {
+        "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf",
+        "logit_baseline": "first_token",
+        "logit_baseline_reason": "M and G share the first token in 0 problems (color pairs: [])",
+        "technical_problems": [],
+        "fallback_rule": "For technical issues, switch to TinyLlama-1.1B (§A1-1) and repeat this check."
+      }
+    },
+    "journal_pythia410m.yaml": {
+      "role": "size_axis_secondary",
+      "config_sha256": "d142e6f88012c6d46d45ccacb47efce8d76be33fae6458c3bb166c88f9194360",
+      "precheck_sha256": "5ad41072e7a60322dcb8802eabdbadde2175083c0c46145ed17d87cdfdebb678",
+      "precheck_decision": {
+        "revision": "9879c9b5f8bea9051dcb0e68dff21493d67e9d4f",
+        "logit_baseline": "first_token",
+        "logit_baseline_reason": "M and G share the first token in 0 problems (color pairs: [])",
+        "technical_problems": [],
+        "fallback_rule": "For technical issues, switch to TinyLlama-1.1B (§A1-1) and repeat this check."
+      }
+    }
+  }
+}

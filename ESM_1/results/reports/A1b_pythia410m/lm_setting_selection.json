@@ -1,0 +1,52 @@
+{
+  "created": "2026-10-19T16:05:01+00:00",
+  "lm_seed": 11,
+  "model_key": "pythia-410m__ca8430380d",
+  "split": "lm_dev",
+  "rule": "M≥5%, G≥5%, O≤30%, at least one MM, GG and switching pair. Search by increasing epoch then r and stop at the first match.",
+  "order_checked": [
+    {
+      "epoch": 1,
+      "ratio": 0.1,
+      "train": "exists",
+      "elapsed_s": 13.5,
+      "M": 0.0025,
+      "G": 0.9915,
+      "O": 0.006,
+      "pair_types": {
+        "GG": 1966,
+        "OG": 16,
+        "GO": 8,
+        "GM": 5,
+        "MG": 5
+      },
+      "feasible": false
+    },
+    {
+      "epoch": 1,
+      "ratio": 0.3,
+      "train": "trained_and_stopped",
+      "elapsed_s": 3135.4,
+      "M": 0.091,
+      "G": 0.758,
+      "O": 0.151,
+      "pair_types": {
+        "GG": 1315,
+        "OO": 159,
+        "GO": 132,
+        "OG": 120,
+        "MM": 90,
+        "MG": 80,
+        "GM": 70,
+        "MO": 21,
+        "OM": 13
+      },
+      "feasible": true
+    }
+  ],
+  "selected": {
+    "selected_memory_target_ratio": 0.3,
+    "selected_epoch": 1
+  },
+  "note": "Selection excludes probe results. The lm_dev split was used for selection and cannot establish performance."
+}

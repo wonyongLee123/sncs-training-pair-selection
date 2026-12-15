@@ -1,0 +1,1749 @@
+{
+  "classification": "exploratory (pilot split; pilot was used earlier to set N and in the rho sweep)",
+  "eval_split": "pilot",
+  "n_eval_groups": 10,
+  "ci_level": 0.95,
+  "n_boot": 5000,
+  "units": "percent / percentage points; retained_pair_auroc as AUROC",
+  "a3_0_check": {
+    "listed_for_test": false,
+    "eval_split": "pilot",
+    "reason": "Primary probe logistic_l2, extension mlp_probe disabled and absent from planned_extensions. Evaluate the MLP as exploratory on the pilot split only."
+  },
+  "mlp_params": {
+    "n_hidden_layers": 2,
+    "hidden_multiplier": 2,
+    "activation": "relu",
+    "optimizer": "adam",
+    "learning_rate": 1e-05,
+    "batch_size": 32,
+    "max_epochs": 100,
+    "early_stopping": "validation accuracy",
+    "loss": "binary_cross_entropy",
+    "patience": 10,
+    "early_stopping_metric": "tune_balanced_accuracy_at_z0",
+    "weight_decay_grid": [
+      0.0,
+      0.0001,
+      0.001,
+      0.01
+    ],
+    "weight_decay_tie": "larger",
+    "init": "torch_default_kaiming_uniform",
+    "standardize": "selected_train_only",
+    "tie_tolerance": 1e-08
+  },
+  "per_condition": {
+    "linear:A": {
+      "mm_recall": {
+        "estimate": 8.1241,
+        "ci": [
+          6.5835,
+          9.4326
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 12.8659,
+        "ci": [
+          10.9251,
+          14.5903
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": -4.7418,
+        "ci": [
+          -6.9225,
+          -2.7445
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 4.0562,
+        "ci": [
+          3.7074,
+          4.4503
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 10.1671,
+        "ci": [
+          8.7113,
+          11.3332
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 1.881,
+        "ci": [
+          1.2863,
+          2.4399
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.6858,
+        "ci": [
+          0.6505,
+          0.7189
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "linear:B": {
+      "mm_recall": {
+        "estimate": 42.9682,
+        "ci": [
+          37.8913,
+          47.2667
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 23.3696,
+        "ci": [
+          20.0164,
+          26.202
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 19.5986,
+        "ci": [
+          13.2241,
+          25.3561
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 4.5955,
+        "ci": [
+          4.2347,
+          4.962
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 34.7438,
+        "ci": [
+          31.96,
+          37.3841
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 34.5903,
+        "ci": [
+          29.4981,
+          39.0141
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.8966,
+        "ci": [
+          0.8806,
+          0.9102
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "linear:C": {
+      "mm_recall": {
+        "estimate": 34.8473,
+        "ci": [
+          30.9746,
+          38.4214
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 22.4966,
+        "ci": [
+          19.2361,
+          25.3392
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 12.3507,
+        "ci": [
+          7.8045,
+          16.5253
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 4.4564,
+        "ci": [
+          4.1618,
+          4.746
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 29.5553,
+        "ci": [
+          26.9816,
+          32.2476
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 23.6083,
+        "ci": [
+          20.2109,
+          26.7139
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.8754,
+        "ci": [
+          0.86,
+          0.8903
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "linear:C_0.125": {
+      "mm_recall": {
+        "estimate": 16.0054,
+        "ci": [
+          13.9656,
+          17.8679
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 16.4494,
+        "ci": [
+          14.2239,
+          18.5523
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": -0.444,
+        "ci": [
+          -3.4087,
+          2.3814
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 4.2288,
+        "ci": [
+          3.9157,
+          4.5239
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 16.1917,
+        "ci": [
+          14.7115,
+          17.6318
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 6.0252,
+        "ci": [
+          4.653,
+          7.5688
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.7921,
+        "ci": [
+          0.7711,
+          0.812
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "linear:C_0.25": {
+      "mm_recall": {
+        "estimate": 24.8919,
+        "ci": [
+          21.806,
+          27.3069
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 19.8417,
+        "ci": [
+          17.1802,
+          22.1634
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 5.0502,
+        "ci": [
+          0.9697,
+          8.4153
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 4.2296,
+        "ci": [
+          3.7319,
+          4.6581
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 22.7417,
+        "ci": [
+          20.7696,
+          24.5154
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 13.6166,
+        "ci": [
+          11.0326,
+          16.0765
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.8279,
+        "ci": [
+          0.809,
+          0.8466
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "mlp:A": {
+      "mm_recall": {
+        "estimate": 10.3759,
+        "ci": [
+          8.367,
+          12.2467
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 14.4737,
+        "ci": [
+          12.5362,
+          16.2315
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": -4.0979,
+        "ci": [
+          -6.7163,
+          -1.4906
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 4.0017,
+        "ci": [
+          3.5801,
+          4.3786
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 12.1143,
+        "ci": [
+          10.6497,
+          13.3903
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 3.637,
+        "ci": [
+          2.0925,
+          5.2495
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.6984,
+        "ci": [
+          0.6676,
+          0.73
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "mlp:B": {
+      "mm_recall": {
+        "estimate": 52.912,
+        "ci": [
+          48.4565,
+          57.2825
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 27.321,
+        "ci": [
+          24.0782,
+          29.9849
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 25.591,
+        "ci": [
+          19.8035,
+          31.79
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 5.5481,
+        "ci": [
+          5.1187,
+          5.981
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 42.149,
+        "ci": [
+          39.6913,
+          44.4812
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 48.16,
+        "ci": [
+          43.7458,
+          52.7293
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.9036,
+        "ci": [
+          0.8886,
+          0.9178
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "mlp:C": {
+      "mm_recall": {
+        "estimate": 45.3466,
+        "ci": [
+          40.664,
+          49.6257
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 27.4525,
+        "ci": [
+          23.9474,
+          30.3851
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 17.8941,
+        "ci": [
+          12.8726,
+          23.0467
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 4.8177,
+        "ci": [
+          4.3826,
+          5.3444
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 37.76,
+        "ci": [
+          34.633,
+          40.7239
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 36.1779,
+        "ci": [
+          31.6814,
+          40.4408
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.8971,
+        "ci": [
+          0.8831,
+          0.9124
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "mlp:C_0.125": {
+      "mm_recall": {
+        "estimate": 28.046,
+        "ci": [
+          24.0743,
+          31.3534
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 23.1723,
+        "ci": [
+          19.9394,
+          26.1023
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 4.8737,
+        "ci": [
+          1.0561,
+          8.7021
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 4.5796,
+        "ci": [
+          4.0423,
+          5.0563
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 25.9916,
+        "ci": [
+          23.0665,
+          28.6963
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 17.4277,
+        "ci": [
+          13.8295,
+          20.5186
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.8271,
+        "ci": [
+          0.807,
+          0.85
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "mlp:C_0.25": {
+      "mm_recall": {
+        "estimate": 38.6217,
+        "ci": [
+          34.6127,
+          42.0892
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 25.2169,
+        "ci": [
+          21.6834,
+          28.0835
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 13.4047,
+        "ci": [
+          9.1725,
+          17.5993
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 4.5492,
+        "ci": [
+          4.1488,
+          4.9073
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 32.9567,
+        "ci": [
+          30.1223,
+          35.7593
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 30.2179,
+        "ci": [
+          25.9849,
+          33.7924
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.8635,
+        "ci": [
+          0.8488,
+          0.8808
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    }
+  },
+  "contrasts": {
+    "mlp:C-mlp:A": {
+      "mm_recall": {
+        "estimate": 34.9707,
+        "ci": [
+          31.0557,
+          38.8062
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 12.9788,
+        "ci": [
+          10.3821,
+          15.7491
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 21.9919,
+        "ci": [
+          17.121,
+          27.024
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 0.816,
+        "ci": [
+          0.3591,
+          1.3181
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 25.6458,
+        "ci": [
+          23.1636,
+          27.8994
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 32.541,
+        "ci": [
+          28.5955,
+          36.6888
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.1987,
+        "ci": [
+          0.1755,
+          0.2257
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "mlp:C_0.125-mlp:A": {
+      "mm_recall": {
+        "estimate": 17.6701,
+        "ci": [
+          14.6758,
+          20.639
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 8.6985,
+        "ci": [
+          6.7051,
+          10.7409
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 8.9716,
+        "ci": [
+          5.9644,
+          12.5713
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 0.5779,
+        "ci": [
+          0.1811,
+          0.9931
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 13.8773,
+        "ci": [
+          11.7684,
+          15.8635
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 13.7908,
+        "ci": [
+          10.8305,
+          16.8955
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.1287,
+        "ci": [
+          0.1141,
+          0.1478
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "mlp:C_0.25-mlp:A": {
+      "mm_recall": {
+        "estimate": 28.2458,
+        "ci": [
+          25.7686,
+          30.529
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 10.7432,
+        "ci": [
+          8.0631,
+          13.0221
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 17.5026,
+        "ci": [
+          14.2682,
+          21.1752
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 0.5475,
+        "ci": [
+          0.1904,
+          0.8942
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 20.8425,
+        "ci": [
+          18.9895,
+          22.6624
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 26.5809,
+        "ci": [
+          23.1948,
+          29.5401
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.1651,
+        "ci": [
+          0.1449,
+          0.1891
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "mlp:B-mlp:A": {
+      "mm_recall": {
+        "estimate": 42.5362,
+        "ci": [
+          38.6175,
+          47.2487
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 12.8473,
+        "ci": [
+          9.984,
+          15.4809
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 29.6889,
+        "ci": [
+          23.9131,
+          36.5008
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 1.5464,
+        "ci": [
+          0.9995,
+          2.1145
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 30.0347,
+        "ci": [
+          28.2619,
+          32.2632
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 44.523,
+        "ci": [
+          40.3778,
+          49.4534
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.2052,
+        "ci": [
+          0.1786,
+          0.2361
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "mlp:C-mlp:B": {
+      "mm_recall": {
+        "estimate": -7.5655,
+        "ci": [
+          -11.1282,
+          -4.4984
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 0.1315,
+        "ci": [
+          -1.6614,
+          1.6496
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": -7.6969,
+        "ci": [
+          -11.7803,
+          -4.1253
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": -0.7304,
+        "ci": [
+          -1.2075,
+          -0.3248
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": -4.389,
+        "ci": [
+          -6.4139,
+          -2.6302
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": -11.982,
+        "ci": [
+          -16.3079,
+          -8.5803
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": -0.0065,
+        "ci": [
+          -0.0152,
+          0.0008
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "linear:C-linear:A": {
+      "mm_recall": {
+        "estimate": 26.7233,
+        "ci": [
+          23.4441,
+          29.864
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 9.6308,
+        "ci": [
+          7.2349,
+          11.6075
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 17.0925,
+        "ci": [
+          13.116,
+          20.8454
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 0.4002,
+        "ci": [
+          -0.0331,
+          0.7989
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 19.3882,
+        "ci": [
+          17.216,
+          21.6846
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 21.7273,
+        "ci": [
+          18.6062,
+          24.6742
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.1897,
+        "ci": [
+          0.1637,
+          0.2193
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "linear:C_0.125-linear:A": {
+      "mm_recall": {
+        "estimate": 7.8813,
+        "ci": [
+          6.2482,
+          9.3847
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 3.5835,
+        "ci": [
+          2.2382,
+          5.0833
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 4.2978,
+        "ci": [
+          2.8643,
+          5.629
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 0.1726,
+        "ci": [
+          -0.0418,
+          0.3812
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 6.0246,
+        "ci": [
+          4.6282,
+          7.3766
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 4.1442,
+        "ci": [
+          2.9036,
+          5.5758
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.1063,
+        "ci": [
+          0.0878,
+          0.1298
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "linear:C_0.25-linear:A": {
+      "mm_recall": {
+        "estimate": 16.7678,
+        "ci": [
+          14.7071,
+          18.5066
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 6.9758,
+        "ci": [
+          4.8787,
+          8.8023
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 9.792,
+        "ci": [
+          6.9705,
+          12.2614
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 0.1734,
+        "ci": [
+          -0.1436,
+          0.5018
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 12.5746,
+        "ci": [
+          11.0574,
+          14.0319
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 11.7355,
+        "ci": [
+          9.4695,
+          13.9671
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.1422,
+        "ci": [
+          0.1206,
+          0.1628
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "linear:B-linear:A": {
+      "mm_recall": {
+        "estimate": 34.8441,
+        "ci": [
+          30.5411,
+          38.8325
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 10.5037,
+        "ci": [
+          7.3528,
+          13.0771
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 24.3404,
+        "ci": [
+          18.6756,
+          29.8277
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 0.5392,
+        "ci": [
+          -0.0434,
+          1.0587
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 24.5767,
+        "ci": [
+          22.0153,
+          27.2203
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 32.7093,
+        "ci": [
+          27.9058,
+          37.0653
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.2108,
+        "ci": [
+          0.1765,
+          0.2458
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "linear:C-linear:B": {
+      "mm_recall": {
+        "estimate": -8.1209,
+        "ci": [
+          -10.5689,
+          -5.829
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": -0.8729,
+        "ci": [
+          -2.6487,
+          0.8309
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": -7.248,
+        "ci": [
+          -10.1612,
+          -4.5702
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": -0.139,
+        "ci": [
+          -0.4533,
+          0.1295
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": -5.1885,
+        "ci": [
+          -6.8975,
+          -3.7275
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": -10.982,
+        "ci": [
+          -13.8112,
+          -8.3826
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": -0.0211,
+        "ci": [
+          -0.0327,
+          -0.0102
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "mlp:A-linear:A": {
+      "mm_recall": {
+        "estimate": 2.2518,
+        "ci": [
+          0.6747,
+          3.6805
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 1.6079,
+        "ci": [
+          0.5474,
+          2.7683
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 0.6439,
+        "ci": [
+          -1.0988,
+          2.1447
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": -0.0545,
+        "ci": [
+          -0.4464,
+          0.3568
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 1.9472,
+        "ci": [
+          0.8576,
+          3.06
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 1.7559,
+        "ci": [
+          0.4221,
+          3.1213
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.0126,
+        "ci": [
+          -0.005,
+          0.0281
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "mlp:C_0.125-linear:C_0.125": {
+      "mm_recall": {
+        "estimate": 12.0406,
+        "ci": [
+          9.754,
+          14.1822
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 6.7229,
+        "ci": [
+          4.6191,
+          8.7395
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 5.3177,
+        "ci": [
+          3.5447,
+          7.4724
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 0.3508,
+        "ci": [
+          0.0044,
+          0.6967
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 9.7999,
+        "ci": [
+          7.9454,
+          11.692
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 11.4025,
+        "ci": [
+          8.4296,
+          14.1824
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.035,
+        "ci": [
+          0.0243,
+          0.0462
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "mlp:C_0.25-linear:C_0.25": {
+      "mm_recall": {
+        "estimate": 13.7298,
+        "ci": [
+          11.1541,
+          16.2591
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 5.3752,
+        "ci": [
+          2.8481,
+          7.5209
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 8.3545,
+        "ci": [
+          6.1659,
+          11.325
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 0.3196,
+        "ci": [
+          -0.0545,
+          0.6628
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 10.215,
+        "ci": [
+          8.1534,
+          12.3318
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 16.6013,
+        "ci": [
+          12.9566,
+          20.0101
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.0356,
+        "ci": [
+          0.0262,
+          0.0468
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "mlp:C-linear:C": {
+      "mm_recall": {
+        "estimate": 10.4992,
+        "ci": [
+          8.4354,
+          13.1
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 4.9558,
+        "ci": [
+          3.0994,
+          6.8025
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 5.5434,
+        "ci": [
+          3.2241,
+          8.5619
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 0.3613,
+        "ci": [
+          0.0187,
+          0.7021
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 8.2047,
+        "ci": [
+          6.7467,
+          9.9482
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 12.5696,
+        "ci": [
+          9.3973,
+          16.0834
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.0216,
+        "ci": [
+          0.0176,
+          0.0265
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    },
+    "mlp:B-linear:B": {
+      "mm_recall": {
+        "estimate": 9.9438,
+        "ci": [
+          8.0985,
+          12.0426
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "transition_m_recall": {
+        "estimate": 3.9515,
+        "ci": [
+          2.4113,
+          5.4532
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "generalization_gap": {
+        "estimate": 5.9924,
+        "ci": [
+          3.4095,
+          9.1257
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "fpr_all": {
+        "estimate": 0.9527,
+        "ci": [
+          0.604,
+          1.2735
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "m_recall_all": {
+        "estimate": 7.4052,
+        "ci": [
+          6.3868,
+          8.3945
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "mm_both_recall": {
+        "estimate": 13.5697,
+        "ci": [
+          11.3032,
+          16.2284
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "retained_pair_auroc": {
+        "estimate": 0.007,
+        "ci": [
+          0.0008,
+          0.0139
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      }
+    }
+  },
+  "judgement": {
+    "mlp": {
+      "D_A": {
+        "estimate": -4.0979,
+        "ci": [
+          -6.7163,
+          -1.4906
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "Delta_C_minus_A": {
+        "estimate": 34.9707,
+        "ci": [
+          31.0557,
+          38.8062
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "FPR_diff_C_minus_A": {
+        "estimate": 0.816,
+        "ci": [
+          0.3591,
+          1.3181
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "gap_reproduced": true,
+      "composition_reproduced": true
+    },
+    "linear": {
+      "D_A": {
+        "estimate": -4.7418,
+        "ci": [
+          -6.9225,
+          -2.7445
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "Delta_C_minus_A": {
+        "estimate": 26.7233,
+        "ci": [
+          23.4441,
+          29.864
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "FPR_diff_C_minus_A": {
+        "estimate": 0.4002,
+        "ci": [
+          -0.0331,
+          0.7989
+        ],
+        "ci_status": "ok",
+        "ci_level": 0.95
+      },
+      "gap_reproduced": true,
+      "composition_reproduced": true
+    }
+  },
+  "tune_auroc_mean_by_condition_mlp": {
+    "A": 0.7167797727334464,
+    "B": 0.8376157009067211,
+    "C": 0.8471978938005054,
+    "C_0.125": 0.7875520528273834,
+    "C_0.25": 0.8118301117554267
+  },
+  "decision_rule_5_1": {
+    "class": "M1",
+    "m4_reasons": [],
+    "delta_point_estimate_pp": 34.9707,
+    "rule": "M4: fit failure (divergence or exception) or mean tuning AUROC ≤ 0.55 across 15 fits for any of five conditions / M1: both gap and composition effect replicated / M2: composition effect only / M3′: composition effect unconfirmed but Δ point estimate ≥ 5 pp (inconclusive) / M3: otherwise. Priority M4 → M1 → M2 → M3′ → M3."
+  },
+  "manuscript_label": "Report MLP results as exploratory pilot findings.",
+  "failures": [],
+  "init_variation": null,
+  "mlp_epochs": {
+    "best_epoch_mean": 16.85333333333333,
+    "hit_max_epochs": 0
+  }
+}

@@ -1,0 +1,10 @@
+-c constraints-cpu.txt
+numpy
+scipy
+pandas
+scikit-learn
+pyarrow
+pyyaml
+pydantic
+matplotlib
+pytest

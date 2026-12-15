@@ -1,0 +1,101 @@
+{
+  "experiment": "A3",
+  "registered": "2026-10-18T18:02:19+00:00",
+  "spec": "journal_experiment_spec_A1-A4.md",
+  "spec_sha256": "747cbe3eaa2013d77e4b789bf3fda5560ab77918260640cf470fb84da92c9049",
+  "spec_section_sha256": {
+    "0.": "c8b2f583468672068b04bc4c0e8104cad1d97a322e84d6c3176db47d97aa2ed2",
+    "A3.": "82a93d3e4c0979fd823594c6181fed7824d74c0a5a95e116802612d79582b129",
+    "5.": "6b97dc4cda533d11fc737fbdc705cbb962fb31deaf6abde9f68ad8e23bb18740",
+    "7.": "f45af1ab5877d23ce4925100fc063d57c38feb8dc1dc57476faf496992e7ac3b",
+    "Finalized": "695abbf98d5bbc6075a8387f47c302dd8aaf5a545d89e288c88bce2c944a462d"
+  },
+  "code_sha256": {
+    "scripts/journal/a3_mlp.py": "cb2314ee4c809892388cf873bbe86def0c51bd88fa7ed2166339b66fe72b5f9e",
+    "src/memprobe_journal/__init__.py": "ea064bddadece66b6513f84af377c9f2a132f67cb46faca658b248e8d8f204a4",
+    "src/memprobe_journal/common.py": "62291236e87a1daec8bfbc892a92bb5e548430e5957bb610554cdfe1cb7955d2",
+    "src/memprobe_journal/decisions.py": "3790237a9c6d7a94391eba03e21f2a9b4e34168d5f85094d736f3d7c600911b1",
+    "src/memprobe_journal/lmrun.py": "13601d4eb06c971350f822475fd72a4401c675320f4a0c40655995474a36909a",
+    "src/memprobe_journal/logit_baseline.py": "292ddfe58e4a5bea8ca14de7e311a6ea33b09aa90a78d5264f3693cb7793031a",
+    "src/memprobe_journal/mlp.py": "78728f8ecb7a67e54545d273de1339c81fe54e51a72370839396ea9aa635dd6c",
+    "src/memprobe_journal/prereg.py": "967d3d85d8d5c7149bcdce7880e770b50ffcfca244ac68feb92615f232b6fce1",
+    "src/memprobe (package_source_hash)": "4f14c4e2ce3888fe0fba4b304518c434d08ca17926caa6028a602c14b0d0772c"
+  },
+  "criteria": {
+    "eval_split": "§A3-0 check (a3_0_check.eval_split)",
+    "ci_level": 0.95,
+    "n_boot": 5000,
+    "probe": {
+      "n_hidden_layers": 2,
+      "hidden_multiplier": 2,
+      "activation": "relu",
+      "optimizer": "adam",
+      "learning_rate": 1e-05,
+      "batch_size": 32,
+      "max_epochs": 100,
+      "early_stopping": "validation accuracy",
+      "loss": "binary_cross_entropy",
+      "patience": 10,
+      "early_stopping_metric": "tune_balanced_accuracy_at_z0",
+      "weight_decay_grid": [
+        0.0,
+        0.0001,
+        0.001,
+        0.01
+      ],
+      "weight_decay_tie": "larger",
+      "init": "torch_default_kaiming_uniform",
+      "standardize": "selected_train_only",
+      "tie_tolerance": 1e-08
+    },
+    "gap_reproduced": "MLP D_A = MM recall(A) − switching M recall(A), upper 95% bound < 0",
+    "composition_reproduced": "MLP Δ = MM recall(C) − MM recall(A), lower 95% bound > 0 and upper 95% FPR(C − A) bound ≤ 2 pp",
+    "M4": "MLP fit failure (nonfinite loss or scores, or exception) or any of five conditions with mean tuning AUROC ≤ 0.55 over 15 MLPs (decision #9)",
+    "M3prime": "Composition effect unconfirmed and MLP Δ point estimate ≥ 5 pp → M3′ (inconclusive), below 5 pp → M3 (R1)",
+    "class": "Priority M4 → M1 (both) → M2 (composition only) → M3′ → M3",
+    "manuscript": "Label MLP results exploratory. Reference [1] leaves the validation split unspecified. We used tuning balanced accuracy for early stopping (R5). Training size 1,024 < [1], about 25.18 million parameters (R4)"
+  },
+  "environment": {
+    "python": "3.11.16",
+    "platform": "Windows-10-10.0.26200-SP0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.1",
+    "scipy": "1.17.1",
+    "torch": "2.14.0+cu132",
+    "transformers": "5.17.0",
+    "peft": "0.21.0"
+  },
+  "note": null,
+  "scripts": [
+    "scripts/journal/a3_mlp.py"
+  ],
+  "a3_0_check": {
+    "file": "docs/preregistration.json",
+    "terms": [
+      "mlp",
+      "MLP",
+      "probe type",
+      "classifier"
+    ],
+    "matches": [
+      {
+        "line": 340,
+        "terms": [
+          "mlp"
+        ],
+        "text": "\"mlp_probe\": {"
+      }
+    ],
+    "sha256": "30e5c06b3fd418e0bfc9b6efc996b228d819a876f489074f68d650dc23d9c24d",
+    "probe_type": "logistic_l2",
+    "planned_extensions": [
+      "common_scaler",
+      "affine_calibration"
+    ],
+    "extensions.mlp_probe.enabled": false,
+    "listed_for_test": false,
+    "eval_split": "pilot",
+    "reason": "Primary probe logistic_l2, extension mlp_probe disabled and absent from planned_extensions. Evaluate the MLP as exploratory on the pilot split only."
+  }
+}

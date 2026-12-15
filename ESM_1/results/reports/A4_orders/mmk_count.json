@@ -1,0 +1,17 @@
+{
+  "created": "2026-10-18T21:37:30+00:00",
+  "rule": "At least 60 across three seeds and at least 10 distinct groups with MM-K",
+  "mmk_per_seed": {
+    "11": 33,
+    "23": 104,
+    "47": 50
+  },
+  "mmk_total": 187,
+  "mmk_groups_union": 19,
+  "mixed_per_seed": {
+    "11": 220,
+    "23": 451,
+    "47": 402
+  },
+  "power_ok": true
+}

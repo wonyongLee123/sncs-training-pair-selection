@@ -1,0 +1,60 @@
+{
+  "created": "2026-10-18T20:32:56+00:00",
+  "spec": "§A4-2",
+  "data_key": "e71f84ab1056",
+  "K": 6,
+  "n_problems": 2000,
+  "n_rows": 12000,
+  "seed": 559743244,
+  "source_families": "probe_test",
+  "n_groups": 19,
+  "presence_counts": {
+    "absent": 1494,
+    "not_applicable": 506
+  },
+  "group_counts": {
+    "g_8571e67c8ee1": 87,
+    "g_5ff8aa2333d5": 105,
+    "g_791415504c41": 90,
+    "g_940daaae785b": 103,
+    "g_7fe0eef4a521": 152,
+    "g_7ecb2a7a5d7c": 99,
+    "g_c74f90bad1c3": 102,
+    "g_6e07efd42a0e": 181,
+    "g_e38df8793956": 102,
+    "g_70930c1b91f3": 92,
+    "g_1c7b643bcd5c": 89,
+    "g_538c1b5d0966": 80,
+    "g_87441393220f": 93,
+    "g_307fbce406bf": 173,
+    "g_78c9f881f251": 100,
+    "g_803e82720f4e": 98,
+    "g_d6c8bdb90ecc": 90,
+    "g_cf1efd2a2d9e": 78,
+    "g_e210a741aff7": 86
+  },
+  "num_facts_counts": {
+    "9": 790,
+    "6": 439,
+    "8": 470,
+    "7": 301
+  },
+  "min_pairwise_diff_fraction": {
+    "min": 0.5,
+    "mean": 0.6328829365079364
+  },
+  "required_diff_fraction": 0.5,
+  "q_not_applicable": 0.2533333333333334,
+  "existing_items_checked": {
+    "pair_id": 42000,
+    "origin_id": 24055,
+    "facts_query": 42000,
+    "prompt_sha256": 84000
+  },
+  "discards": {
+    "presence_coincidence": 9
+  },
+  "tries": 2000,
+  "file": "data/journal_A4/e71f84ab1056/problems.jsonl",
+  "file_sha256": "c5c3ba2a0b5bd61605657f222d6aff7edbdd53952bf478d43ba0ede3f18dc050"
+}

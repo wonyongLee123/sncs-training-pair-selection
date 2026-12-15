@@ -1,0 +1,67 @@
+{
+  "started": "2026-10-18T19:25:16+00:00",
+  "experiment": "A3",
+  "classification": "exploratory",
+  "eval_split": "pilot",
+  "a3_0_check": {
+    "file": "docs/preregistration.json",
+    "terms": [
+      "mlp",
+      "MLP",
+      "probe type",
+      "classifier"
+    ],
+    "matches": [
+      {
+        "line": 340,
+        "terms": [
+          "mlp"
+        ],
+        "text": "\"mlp_probe\": {"
+      }
+    ],
+    "sha256": "30e5c06b3fd418e0bfc9b6efc996b228d819a876f489074f68d650dc23d9c24d",
+    "probe_type": "logistic_l2",
+    "planned_extensions": [
+      "common_scaler",
+      "affine_calibration"
+    ],
+    "extensions.mlp_probe.enabled": false,
+    "listed_for_test": false,
+    "eval_split": "pilot",
+    "reason": "Primary probe logistic_l2, extension mlp_probe disabled and absent from planned_extensions. Evaluate the MLP as exploratory on the pilot split only."
+  },
+  "frozen_run": "C:\\research\\memprobe\\runs\\confirmatory_v1\\pythia-1-4b__58c11a73c6\\r0.3_e1",
+  "probe_out": "C:\\research\\memprobe\\runs\\journal_a3_mlp\\pythia-1-4b__58c11a73c6\\r0.3_e1",
+  "device": "cuda",
+  "mlp_params": {
+    "n_hidden_layers": 2,
+    "hidden_multiplier": 2,
+    "activation": "relu",
+    "optimizer": "adam",
+    "learning_rate": 1e-05,
+    "batch_size": 32,
+    "max_epochs": 100,
+    "early_stopping": "validation accuracy",
+    "loss": "binary_cross_entropy",
+    "patience": 10,
+    "early_stopping_metric": "tune_balanced_accuracy_at_z0",
+    "weight_decay_grid": [
+      0.0,
+      0.0001,
+      0.001,
+      0.01
+    ],
+    "weight_decay_tie": "larger",
+    "init": "torch_default_kaiming_uniform",
+    "standardize": "selected_train_only",
+    "tie_tolerance": 1e-08
+  },
+  "ci_level": 0.95,
+  "n_boot": 5000,
+  "prereg_registered": "2026-10-18T18:02:19+00:00",
+  "finished": "2026-10-18T20:28:11+00:00",
+  "elapsed_s": 3775.9,
+  "n_rows": 150,
+  "class": "M1"
+}

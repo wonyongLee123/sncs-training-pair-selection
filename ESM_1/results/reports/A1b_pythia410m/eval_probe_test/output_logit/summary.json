@@ -1,0 +1,284 @@
+{
+ "method": "first_token",
+ "per_seed": {
+  "11": {
+   "values": {
+    "mm_recall": 1.0,
+    "mm_both_recall": 1.0,
+    "fpr_all": 0.05366385181149551,
+    "fpr_G": 0.03740728797162206,
+    "fpr_O": 0.14210526315789473,
+    "fpr_GG_inputs": 0.03143712574850299,
+    "transition_m_recall": 1.0,
+    "generalization_gap": 0.0,
+    "m_recall_all": 1.0,
+    "auroc_all": 0.9942215292951657,
+    "auprc": 0.9039282094644258,
+    "positive_rate": 0.08225,
+    "retained_pair_auroc": 1.0,
+    "balanced_accuracy": 0.9731680740942523,
+    "f1": 0.7695906432748538,
+    "n_pairs": 2000,
+    "n_inputs": 4000,
+    "n_groups": 19,
+    "n_positive": 329,
+    "n_negative": 3671,
+    "n_O": 570,
+    "n_MM_pairs": 81,
+    "n_GG_pairs": 1336
+   },
+   "threshold": {
+    "threshold_kind": "finite",
+    "threshold_value": -0.49999999999999994,
+    "realized_fpr": 0.04962243797195254,
+    "n_negative": 927,
+    "n_ties": 899,
+    "target_fpr": 0.05,
+    "n_calibration": 1000,
+    "n_positive": 73,
+    "decision_operator": ">=",
+    "tie_policy": "nextafter_unique_negative_score",
+    "negative_score_sd": 1.7881259089069603,
+    "warnings": []
+   },
+   "tokenization": {
+    "audit": {
+     "row_uids": [
+      "p_0008465128e3c5f9_v0",
+      "p_009468c8143bf4c4_v0",
+      "p_764aaac37feeebcb_v0",
+      "p_ffff44c8ac619da6_v1"
+     ],
+     "max_hidden_abs_difference": 0.0,
+     "max_score_abs_difference": 0.0,
+     "tolerance": 0.25,
+     "passed": true
+    },
+    "same_first_token_fraction": 0.0,
+    "either_multi_token_fraction": 0.43
+   }
+  },
+  "23": {
+   "values": {
+    "mm_recall": 1.0,
+    "mm_both_recall": 1.0,
+    "fpr_all": 0.04049148282602625,
+    "fpr_G": 0.016293279022403257,
+    "fpr_O": 0.15275590551181104,
+    "fpr_GG_inputs": 0.009925558312655087,
+    "transition_m_recall": 1.0,
+    "generalization_gap": 0.0,
+    "m_recall_all": 1.0,
+    "auroc_all": 0.9929120743995591,
+    "auprc": 0.9145315291431554,
+    "positive_rate": 0.10475,
+    "retained_pair_auroc": 1.0,
+    "balanced_accuracy": 0.979754258586987,
+    "f1": 0.8524923702950152,
+    "n_pairs": 2000,
+    "n_inputs": 4000,
+    "n_groups": 19,
+    "n_positive": 419,
+    "n_negative": 3581,
+    "n_O": 635,
+    "n_MM_pairs": 94,
+    "n_GG_pairs": 1209
+   },
+   "threshold": {
+    "threshold_kind": "finite",
+    "threshold_value": -0.24999999999999997,
+    "realized_fpr": 0.04666666666666667,
+    "n_negative": 900,
+    "n_ties": 877,
+    "target_fpr": 0.05,
+    "n_calibration": 1000,
+    "n_positive": 100,
+    "decision_operator": ">=",
+    "tie_policy": "nextafter_unique_negative_score",
+    "negative_score_sd": 1.7544963311612465,
+    "warnings": []
+   },
+   "tokenization": {
+    "audit": {
+     "row_uids": [
+      "p_0008465128e3c5f9_v0",
+      "p_009468c8143bf4c4_v0",
+      "p_764aaac37feeebcb_v0",
+      "p_ffff44c8ac619da6_v1"
+     ],
+     "max_hidden_abs_difference": 0.0,
+     "max_score_abs_difference": 0.0,
+     "tolerance": 0.25,
+     "passed": true
+    },
+    "same_first_token_fraction": 0.0,
+    "either_multi_token_fraction": 0.43
+   }
+  },
+  "47": {
+   "values": {
+    "mm_recall": 1.0,
+    "mm_both_recall": 1.0,
+    "fpr_all": 0.03953823953823954,
+    "fpr_G": 0.00950020652622883,
+    "fpr_O": 0.10919540229885058,
+    "fpr_GG_inputs": 0.006959314775160599,
+    "transition_m_recall": 1.0,
+    "generalization_gap": 0.0,
+    "m_recall_all": 1.0,
+    "auroc_all": 0.989999865140052,
+    "auprc": 0.9029322970400133,
+    "positive_rate": 0.13375,
+    "retained_pair_auroc": 1.0,
+    "balanced_accuracy": 0.9802308802308802,
+    "f1": 0.8864954432477217,
+    "n_pairs": 2000,
+    "n_inputs": 4000,
+    "n_groups": 19,
+    "n_positive": 535,
+    "n_negative": 3465,
+    "n_O": 1044,
+    "n_MM_pairs": 156,
+    "n_GG_pairs": 934
+   },
+   "threshold": {
+    "threshold_kind": "finite",
+    "threshold_value": -0.12499999999999999,
+    "realized_fpr": 0.04783599088838269,
+    "n_negative": 878,
+    "n_ties": 863,
+    "target_fpr": 0.05,
+    "n_calibration": 1000,
+    "n_positive": 122,
+    "decision_operator": ">=",
+    "tie_policy": "nextafter_unique_negative_score",
+    "negative_score_sd": 1.636724370900215,
+    "warnings": []
+   },
+   "tokenization": {
+    "audit": {
+     "row_uids": [
+      "p_0008465128e3c5f9_v0",
+      "p_009468c8143bf4c4_v0",
+      "p_764aaac37feeebcb_v0",
+      "p_ffff44c8ac619da6_v1"
+     ],
+     "max_hidden_abs_difference": 0.0,
+     "max_score_abs_difference": 0.0,
+     "tolerance": 0.25,
+     "passed": true
+    },
+    "same_first_token_fraction": 0.0,
+    "either_multi_token_fraction": 0.43
+   }
+  }
+ },
+ "mean": {
+  "mm_recall": 1.0,
+  "transition_m_recall": 1.0,
+  "fpr_all": 0.04456452472525377,
+  "auroc_all": 0.9923778229449257
+ },
+ "condition_minus_baseline": {
+  "A-output_logit": {
+   "mm_recall": {
+    "estimate": -93.3656,
+    "ci": [
+     -95.4365,
+     -90.7378
+    ],
+    "ci_status": "ok",
+    "ci_level": 0.9833333333333333
+   },
+   "fpr_all": {
+    "estimate": -0.0283,
+    "ci": [
+     -1.9789,
+     1.4834
+    ],
+    "ci_status": "ok",
+    "ci_level": 0.9833333333333333
+   }
+  },
+  "B-output_logit": {
+   "mm_recall": {
+    "estimate": -84.6476,
+    "ci": [
+     -91.86,
+     -71.4866
+    ],
+    "ci_status": "ok",
+    "ci_level": 0.9833333333333333
+   },
+   "fpr_all": {
+    "estimate": 0.6649,
+    "ci": [
+     -0.5882,
+     2.3482
+    ],
+    "ci_status": "ok",
+    "ci_level": 0.9833333333333333
+   }
+  },
+  "C_0.125-output_logit": {
+   "mm_recall": {
+    "estimate": -91.4858,
+    "ci": [
+     -94.7262,
+     -85.7492
+    ],
+    "ci_status": "ok",
+    "ci_level": 0.9833333333333333
+   },
+   "fpr_all": {
+    "estimate": 0.2203,
+    "ci": [
+     -0.9486,
+     1.0892
+    ],
+    "ci_status": "ok",
+    "ci_level": 0.9833333333333333
+   }
+  },
+  "C_0.25-output_logit": {
+   "mm_recall": {
+    "estimate": -88.4613,
+    "ci": [
+     -92.6157,
+     -80.3493
+    ],
+    "ci_status": "ok",
+    "ci_level": 0.9833333333333333
+   },
+   "fpr_all": {
+    "estimate": 0.5621,
+    "ci": [
+     -0.3451,
+     1.2292
+    ],
+    "ci_status": "ok",
+    "ci_level": 0.9833333333333333
+   }
+  },
+  "C-output_logit": {
+   "mm_recall": {
+    "estimate": -86.7134,
+    "ci": [
+     -91.5783,
+     -77.222
+    ],
+    "ci_status": "ok",
+    "ci_level": 0.9833333333333333
+   },
+   "fpr_all": {
+    "estimate": 0.6274,
+    "ci": [
+     -0.1699,
+     1.2854
+    ],
+    "ci_status": "ok",
+    "ci_level": 0.9833333333333333
+   }
+  }
+ }
+}

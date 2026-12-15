@@ -1,0 +1,91 @@
+{
+  "status": "G9 main analysis/report/toy verified",
+  "main_tables": [
+    "table_data.csv",
+    "table_main.csv",
+    "table_rank.csv",
+    "table_seeds.csv",
+    "table_controls.csv",
+    "table_output_logit.csv"
+  ],
+  "figures": {
+    "fig1_recall_fpr": {
+      "size": [
+        2138,
+        901
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    "fig2_seed_delta": {
+      "size": [
+        1418,
+        877
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    "fig3_a_distribution": {
+      "size": [
+        2139,
+        901
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    "fig4_scatter": {
+      "size": [
+        2859,
+        841
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    },
+    "fig5_pair_types": {
+      "size": [
+        2138,
+        973
+      ],
+      "dpi": [
+        299.9994,
+        299.9994
+      ]
+    }
+  },
+  "visual_qa": {
+    "fig1_to_fig4": "readable",
+    "fig5_original": "overlapping split labels; separate layout version needed"
+  },
+  "weight_level_rows": 75,
+  "pair_loss_identity_max_abs_error": 3.552713678800501e-15,
+  "A_common_label_term_max_abs": 0.0,
+  "stationarity_residual_rel_range": [
+    3.3833610899543584e-05,
+    0.0003115806719033
+  ],
+  "toy_rows": 1440,
+  "toy_verdict": {
+    "failure_A_mm_recall": 0.10070000000000001,
+    "failure_C_mm_recall": 0.9339999999999999,
+    "success_A_mm_recall": 1.0,
+    "success_C_mm_recall": 1.0,
+    "noiseless_A_max_abs_w_axis1": 1.8380193188038958e-17,
+    "expected_direction": true,
+    "label": "Numerical toy simulation only. No LLM evidence (SRS §15.1)"
+  },
+  "planned_optional_extensions_unexecuted": [
+    "common_scaler",
+    "affine_calibration"
+  ],
+  "G8_files_unchanged": 50,
+  "test_access_log_unchanged": true,
+  "O_ci_withheld": true
+}

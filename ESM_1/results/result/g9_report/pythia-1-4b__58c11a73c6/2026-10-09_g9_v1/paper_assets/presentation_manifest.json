@@ -1,0 +1,20 @@
+{
+  "source": "reports\\confirmatory_v1\\pythia-1-4b__58c11a73c6\\r0.3_e1\\table_data.csv",
+  "source_sha256": "68016af982077d615f1ed1f353dd622ce8db083c3f06c4162943ee9bf623a552",
+  "groups": [
+    "MM",
+    "GG",
+    "Switching",
+    "O-containing"
+  ],
+  "grouping": "Switching=MG+GM; O-containing=all pairs with O",
+  "dev_note": "LM dev is available only for seed 11; seed 23/47 missing dev shown N/A",
+  "changes": "layout, abbreviated labels, and grouping for readability; no evaluated values or frozen code changed",
+  "pair_count_denominator": "each split and LM seed; totals retained",
+  "files": {
+    "fig5_grouped_data.csv": "896c556fd2401b6279589be4bcc3f6be2e12bf183f1facee35ce0bf62181cba8",
+    "fig5_pair_types_grouped.png": "2f9d2b55b896ee60272ea6bccda135b69f4fce0d403df17c96003eee11dc6b89",
+    "fig5_pair_types_grouped.svg": "d099d6f06b07238141f8765528d682eeb08a6c9bfff5be802c944662be04f452",
+    "primary_results.csv": "7975855c50920500e85d080aa29fe3fbec1b4af2870f826c765114737ad9d1aa"
+  }
+}

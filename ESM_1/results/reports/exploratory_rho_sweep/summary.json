@@ -1,0 +1,1695 @@
+{
+ "classification": "exploratory (pilot split; pilot was used earlier to set N and estimate CI widths)",
+ "eval_split": "pilot",
+ "n_pilot_groups": 10,
+ "ci_level": 0.95,
+ "n_boot": 5000,
+ "units": "percent / percentage points; retained_pair_auroc as AUROC",
+ "pool": {
+  "11": {
+   "pool_counts": {
+    "T": 720,
+    "MM": 512,
+    "GG": 8726
+   },
+   "feasible": {
+    "rho_0.000": true,
+    "rho_0.125": true,
+    "rho_0.250": true,
+    "rho_0.375": true,
+    "rho_0.500": true,
+    "rho_0.625": true,
+    "rho_0.750": true,
+    "rho_0.820": true,
+    "rho_0.875": true,
+    "rho_1.000": true
+   },
+   "val_MM_pairs": {
+    "tune": 15,
+    "calibration": 22
+   },
+   "val_M_inputs": {
+    "tune": 57,
+    "calibration": 63
+   }
+  },
+  "23": {
+   "pool_counts": {
+    "T": 1226,
+    "MM": 1116,
+    "GG": 7642
+   },
+   "feasible": {
+    "rho_0.000": true,
+    "rho_0.125": true,
+    "rho_0.250": true,
+    "rho_0.375": true,
+    "rho_0.500": true,
+    "rho_0.625": true,
+    "rho_0.750": true,
+    "rho_0.820": true,
+    "rho_0.875": true,
+    "rho_1.000": true
+   },
+   "val_MM_pairs": {
+    "tune": 72,
+    "calibration": 70
+   },
+   "val_M_inputs": {
+    "tune": 211,
+    "calibration": 196
+   }
+  },
+  "47": {
+   "pool_counts": {
+    "T": 1228,
+    "MM": 824,
+    "GG": 7931
+   },
+   "feasible": {
+    "rho_0.000": true,
+    "rho_0.125": true,
+    "rho_0.250": true,
+    "rho_0.375": true,
+    "rho_0.500": true,
+    "rho_0.625": true,
+    "rho_0.750": true,
+    "rho_0.820": true,
+    "rho_0.875": true,
+    "rho_1.000": true
+   },
+   "val_MM_pairs": {
+    "tune": 36,
+    "calibration": 31
+   },
+   "val_M_inputs": {
+    "tune": 119,
+    "calibration": 121
+   }
+  }
+ },
+ "E1_per_rho": {
+  "B": {
+   "mm_recall": {
+    "estimate": 42.97,
+    "ci": [
+     37.89,
+     47.27
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 23.37,
+    "ci": [
+     20.02,
+     26.2
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 4.6,
+    "ci": [
+     4.23,
+     4.96
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 34.74,
+    "ci": [
+     31.96,
+     37.38
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 34.59,
+    "ci": [
+     29.5,
+     39.01
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.8966,
+    "ci": [
+     0.8806,
+     0.9102
+    ],
+    "ci_status": "ok"
+   },
+   "auroc_M_vs_GO_mean": 0.8349
+  },
+  "rho_0.000": {
+   "mm_recall": {
+    "estimate": 8.12,
+    "ci": [
+     6.58,
+     9.43
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 12.87,
+    "ci": [
+     10.93,
+     14.59
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 4.06,
+    "ci": [
+     3.71,
+     4.45
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 10.17,
+    "ci": [
+     8.71,
+     11.33
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 1.88,
+    "ci": [
+     1.29,
+     2.44
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.6858,
+    "ci": [
+     0.6505,
+     0.7189
+    ],
+    "ci_status": "ok"
+   },
+   "auroc_M_vs_GO_mean": 0.6711
+  },
+  "rho_0.125": {
+   "mm_recall": {
+    "estimate": 16.01,
+    "ci": [
+     13.97,
+     17.87
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 16.45,
+    "ci": [
+     14.22,
+     18.55
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 4.23,
+    "ci": [
+     3.92,
+     4.52
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 16.19,
+    "ci": [
+     14.71,
+     17.63
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 6.03,
+    "ci": [
+     4.65,
+     7.57
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.7921,
+    "ci": [
+     0.7711,
+     0.812
+    ],
+    "ci_status": "ok"
+   },
+   "auroc_M_vs_GO_mean": 0.7506
+  },
+  "rho_0.250": {
+   "mm_recall": {
+    "estimate": 24.89,
+    "ci": [
+     21.81,
+     27.31
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 19.84,
+    "ci": [
+     17.18,
+     22.16
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 4.23,
+    "ci": [
+     3.73,
+     4.66
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 22.74,
+    "ci": [
+     20.77,
+     24.52
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 13.62,
+    "ci": [
+     11.03,
+     16.08
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.8279,
+    "ci": [
+     0.809,
+     0.8466
+    ],
+    "ci_status": "ok"
+   },
+   "auroc_M_vs_GO_mean": 0.7787
+  },
+  "rho_0.375": {
+   "mm_recall": {
+    "estimate": 31.36,
+    "ci": [
+     26.69,
+     35.09
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 21.98,
+    "ci": [
+     18.52,
+     25.03
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 4.65,
+    "ci": [
+     4.25,
+     5.12
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 27.43,
+    "ci": [
+     24.82,
+     29.81
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 20.44,
+    "ci": [
+     16.0,
+     24.06
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.8553,
+    "ci": [
+     0.839,
+     0.8712
+    ],
+    "ci_status": "ok"
+   },
+   "auroc_M_vs_GO_mean": 0.8052
+  },
+  "rho_0.500": {
+   "mm_recall": {
+    "estimate": 34.85,
+    "ci": [
+     30.97,
+     38.42
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 22.5,
+    "ci": [
+     19.24,
+     25.34
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 4.46,
+    "ci": [
+     4.16,
+     4.75
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 29.56,
+    "ci": [
+     26.98,
+     32.25
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 23.61,
+    "ci": [
+     20.21,
+     26.71
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.8754,
+    "ci": [
+     0.86,
+     0.8903
+    ],
+    "ci_status": "ok"
+   },
+   "auroc_M_vs_GO_mean": 0.822
+  },
+  "rho_0.625": {
+   "mm_recall": {
+    "estimate": 38.8,
+    "ci": [
+     34.84,
+     41.99
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 22.21,
+    "ci": [
+     19.3,
+     25.07
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 4.54,
+    "ci": [
+     4.19,
+     4.88
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 31.84,
+    "ci": [
+     29.51,
+     33.63
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 29.39,
+    "ci": [
+     25.79,
+     32.56
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.8807,
+    "ci": [
+     0.8646,
+     0.8952
+    ],
+    "ci_status": "ok"
+   },
+   "auroc_M_vs_GO_mean": 0.8259
+  },
+  "rho_0.750": {
+   "mm_recall": {
+    "estimate": 43.46,
+    "ci": [
+     39.28,
+     47.01
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 26.35,
+    "ci": [
+     23.98,
+     28.79
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 5.3,
+    "ci": [
+     4.9,
+     5.74
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 36.32,
+    "ci": [
+     34.12,
+     38.49
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 35.22,
+    "ci": [
+     30.82,
+     39.09
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.8851,
+    "ci": [
+     0.8689,
+     0.9001
+    ],
+    "ci_status": "ok"
+   },
+   "auroc_M_vs_GO_mean": 0.8313
+  },
+  "rho_0.820": {
+   "mm_recall": {
+    "estimate": 42.18,
+    "ci": [
+     38.49,
+     45.2
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 23.33,
+    "ci": [
+     20.3,
+     26.08
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 4.98,
+    "ci": [
+     4.53,
+     5.38
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 34.28,
+    "ci": [
+     31.83,
+     36.49
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 34.66,
+    "ci": [
+     30.75,
+     37.74
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.8889,
+    "ci": [
+     0.8754,
+     0.9009
+    ],
+    "ci_status": "ok"
+   },
+   "auroc_M_vs_GO_mean": 0.8313
+  },
+  "rho_0.875": {
+   "mm_recall": {
+    "estimate": 44.25,
+    "ci": [
+     40.56,
+     47.38
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 24.65,
+    "ci": [
+     22.47,
+     27.07
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 4.8,
+    "ci": [
+     4.39,
+     5.28
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 36.01,
+    "ci": [
+     34.2,
+     37.68
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 36.98,
+    "ci": [
+     33.05,
+     40.21
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.8914,
+    "ci": [
+     0.8773,
+     0.9042
+    ],
+    "ci_status": "ok"
+   },
+   "auroc_M_vs_GO_mean": 0.833
+  },
+  "rho_1.000": {
+   "mm_recall": {
+    "estimate": 45.68,
+    "ci": [
+     42.46,
+     48.68
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 23.14,
+    "ci": [
+     20.67,
+     25.17
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 5.14,
+    "ci": [
+     4.91,
+     5.5
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 36.15,
+    "ci": [
+     34.45,
+     37.93
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 39.77,
+    "ci": [
+     36.33,
+     42.96
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.8877,
+    "ci": [
+     0.8734,
+     0.9012
+    ],
+    "ci_status": "ok"
+   },
+   "auroc_M_vs_GO_mean": 0.826
+  },
+  "rho_star": {
+   "mm_recall": {
+    "estimate": 42.84,
+    "ci": [
+     39.3,
+     46.05
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 23.35,
+    "ci": [
+     20.54,
+     25.87
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 4.91,
+    "ci": [
+     4.48,
+     5.32
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 34.67,
+    "ci": [
+     32.43,
+     36.72
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 35.37,
+    "ci": [
+     31.75,
+     38.47
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.8876,
+    "ci": [
+     0.8726,
+     0.9008
+    ],
+    "ci_status": "ok"
+   },
+   "auroc_M_vs_GO_mean": null
+  }
+ },
+ "E1_vs_A": {
+  "rho_0.125-rho_0.000": {
+   "mm_recall": {
+    "estimate": 7.88,
+    "ci": [
+     6.25,
+     9.38
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 3.58,
+    "ci": [
+     2.24,
+     5.08
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 0.17,
+    "ci": [
+     -0.04,
+     0.38
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 6.02,
+    "ci": [
+     4.63,
+     7.38
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 4.14,
+    "ci": [
+     2.9,
+     5.58
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.1063,
+    "ci": [
+     0.0878,
+     0.1298
+    ],
+    "ci_status": "ok"
+   }
+  },
+  "rho_0.250-rho_0.000": {
+   "mm_recall": {
+    "estimate": 16.77,
+    "ci": [
+     14.71,
+     18.51
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 6.98,
+    "ci": [
+     4.88,
+     8.8
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 0.17,
+    "ci": [
+     -0.14,
+     0.5
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 12.57,
+    "ci": [
+     11.06,
+     14.03
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 11.74,
+    "ci": [
+     9.47,
+     13.97
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.1422,
+    "ci": [
+     0.1206,
+     0.1628
+    ],
+    "ci_status": "ok"
+   }
+  },
+  "rho_0.375-rho_0.000": {
+   "mm_recall": {
+    "estimate": 23.24,
+    "ci": [
+     19.44,
+     26.64
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 9.12,
+    "ci": [
+     6.37,
+     11.3
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 0.6,
+    "ci": [
+     0.12,
+     1.08
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 17.26,
+    "ci": [
+     15.09,
+     19.37
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 18.56,
+    "ci": [
+     14.44,
+     22.0
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.1695,
+    "ci": [
+     0.1445,
+     0.1952
+    ],
+    "ci_status": "ok"
+   }
+  },
+  "rho_0.500-rho_0.000": {
+   "mm_recall": {
+    "estimate": 26.72,
+    "ci": [
+     23.44,
+     29.86
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 9.63,
+    "ci": [
+     7.23,
+     11.61
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 0.4,
+    "ci": [
+     -0.03,
+     0.8
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 19.39,
+    "ci": [
+     17.22,
+     21.68
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 21.73,
+    "ci": [
+     18.61,
+     24.67
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.1897,
+    "ci": [
+     0.1637,
+     0.2193
+    ],
+    "ci_status": "ok"
+   }
+  },
+  "rho_0.625-rho_0.000": {
+   "mm_recall": {
+    "estimate": 30.68,
+    "ci": [
+     27.37,
+     33.54
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 9.34,
+    "ci": [
+     6.67,
+     12.26
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 0.48,
+    "ci": [
+     0.02,
+     0.98
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 21.67,
+    "ci": [
+     19.57,
+     23.44
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 27.51,
+    "ci": [
+     24.09,
+     30.6
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.1949,
+    "ci": [
+     0.1654,
+     0.228
+    ],
+    "ci_status": "ok"
+   }
+  },
+  "rho_0.750-rho_0.000": {
+   "mm_recall": {
+    "estimate": 35.33,
+    "ci": [
+     31.61,
+     38.85
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 13.48,
+    "ci": [
+     11.33,
+     15.71
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 1.25,
+    "ci": [
+     0.66,
+     1.84
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 26.15,
+    "ci": [
+     23.77,
+     28.79
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 33.34,
+    "ci": [
+     29.14,
+     37.19
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.1993,
+    "ci": [
+     0.1679,
+     0.2299
+    ],
+    "ci_status": "ok"
+   }
+  },
+  "rho_0.820-rho_0.000": {
+   "mm_recall": {
+    "estimate": 34.05,
+    "ci": [
+     31.27,
+     36.63
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 10.46,
+    "ci": [
+     7.35,
+     13.39
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 0.92,
+    "ci": [
+     0.36,
+     1.45
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 24.12,
+    "ci": [
+     21.89,
+     26.34
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 32.78,
+    "ci": [
+     29.23,
+     35.76
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.2031,
+    "ci": [
+     0.1732,
+     0.2358
+    ],
+    "ci_status": "ok"
+   }
+  },
+  "rho_0.875-rho_0.000": {
+   "mm_recall": {
+    "estimate": 36.12,
+    "ci": [
+     33.12,
+     38.96
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 11.78,
+    "ci": [
+     9.7,
+     14.06
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 0.74,
+    "ci": [
+     0.08,
+     1.44
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 25.85,
+    "ci": [
+     23.97,
+     27.78
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 35.09,
+    "ci": [
+     31.51,
+     38.19
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.2056,
+    "ci": [
+     0.1738,
+     0.2395
+    ],
+    "ci_status": "ok"
+   }
+  },
+  "rho_1.000-rho_0.000": {
+   "mm_recall": {
+    "estimate": 37.55,
+    "ci": [
+     34.61,
+     40.51
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 10.28,
+    "ci": [
+     8.44,
+     11.73
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 1.08,
+    "ci": [
+     0.61,
+     1.63
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 25.98,
+    "ci": [
+     24.33,
+     27.91
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 37.89,
+    "ci": [
+     34.52,
+     41.29
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.202,
+    "ci": [
+     0.17,
+     0.2346
+    ],
+    "ci_status": "ok"
+   }
+  },
+  "rho_star-rho_0.000": {
+   "mm_recall": {
+    "estimate": 34.72,
+    "ci": [
+     31.88,
+     37.76
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 10.49,
+    "ci": [
+     7.71,
+     13.23
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 0.85,
+    "ci": [
+     0.27,
+     1.44
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 24.5,
+    "ci": [
+     22.38,
+     26.65
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 33.49,
+    "ci": [
+     30.19,
+     36.53
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.2018,
+    "ci": [
+     0.1709,
+     0.2354
+    ],
+    "ci_status": "ok"
+   }
+  },
+  "B-rho_0.000": {
+   "mm_recall": {
+    "estimate": 34.84,
+    "ci": [
+     30.54,
+     38.83
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 10.5,
+    "ci": [
+     7.35,
+     13.08
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 0.54,
+    "ci": [
+     -0.04,
+     1.06
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 24.58,
+    "ci": [
+     22.02,
+     27.22
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 32.71,
+    "ci": [
+     27.91,
+     37.07
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.2108,
+    "ci": [
+     0.1765,
+     0.2458
+    ],
+    "ci_status": "ok"
+   }
+  }
+ },
+ "E2_rho0.82_minus_B": {
+  "mm_recall": {
+   "estimate": -0.79,
+   "ci": [
+    -2.69,
+    1.53
+   ],
+   "ci_status": "ok"
+  },
+  "transition_m_recall": {
+   "estimate": -0.04,
+   "ci": [
+    -2.1,
+    1.96
+   ],
+   "ci_status": "ok"
+  },
+  "fpr_all": {
+   "estimate": 0.38,
+   "ci": [
+    0.06,
+    0.66
+   ],
+   "ci_status": "ok"
+  },
+  "m_recall_all": {
+   "estimate": -0.46,
+   "ci": [
+    -1.85,
+    0.98
+   ],
+   "ci_status": "ok"
+  },
+  "mm_both_recall": {
+   "estimate": 0.07,
+   "ci": [
+    -2.24,
+    2.75
+   ],
+   "ci_status": "ok"
+  },
+  "retained_pair_auroc": {
+   "estimate": -0.0077,
+   "ci": [
+    -0.0149,
+    -0.0002
+   ],
+   "ci_status": "ok"
+  }
+ },
+ "E3_algorithm1": {
+  "11": {
+   "rho_star": 0.82,
+   "rho_star_condition": "rho_0.820",
+   "curve_val_recall_all": {
+    "rho_0.000": 0.21166666666666667,
+    "rho_0.125": 0.2566666666666667,
+    "rho_0.250": 0.33,
+    "rho_0.375": 0.3666666666666667,
+    "rho_0.500": 0.37,
+    "rho_0.625": 0.35833333333333334,
+    "rho_0.750": 0.37,
+    "rho_0.820": 0.38,
+    "rho_0.875": 0.37666666666666665,
+    "rho_1.000": 0.36333333333333334
+   },
+   "curve_val_mm_recall": {
+    "rho_0.000": 0.1810810810810811,
+    "rho_0.125": 0.23243243243243245,
+    "rho_0.250": 0.34324324324324323,
+    "rho_0.375": 0.38378378378378375,
+    "rho_0.500": 0.40540540540540543,
+    "rho_0.625": 0.40810810810810816,
+    "rho_0.750": 0.4243243243243244,
+    "rho_0.820": 0.427027027027027,
+    "rho_0.875": 0.4378378378378379,
+    "rho_1.000": 0.4243243243243243
+   },
+   "stability_rho_star_counts": {
+    "rho_0.125": 1,
+    "rho_0.250": 9,
+    "rho_0.375": 21,
+    "rho_0.500": 32,
+    "rho_0.625": 1,
+    "rho_0.750": 30,
+    "rho_0.820": 60,
+    "rho_0.875": 41,
+    "rho_1.000": 5
+   },
+   "val_counts": {
+    "MM_pairs": {
+     "tune": 15,
+     "calibration": 22
+    },
+    "M_inputs": {
+     "tune": 57,
+     "calibration": 63
+    }
+   }
+  },
+  "23": {
+   "rho_star": 0.82,
+   "rho_star_condition": "rho_0.820",
+   "curve_val_recall_all": {
+    "rho_0.000": 0.08648648648648649,
+    "rho_0.125": 0.17297297297297298,
+    "rho_0.250": 0.21277641277641277,
+    "rho_0.375": 0.2889434889434889,
+    "rho_0.500": 0.3199017199017199,
+    "rho_0.625": 0.39017199017199017,
+    "rho_0.750": 0.4481572481572481,
+    "rho_0.820": 0.45257985257985256,
+    "rho_0.875": 0.41719901719901725,
+    "rho_1.000": 0.4368550368550369
+   },
+   "curve_val_mm_recall": {
+    "rho_0.000": 0.08450704225352113,
+    "rho_0.125": 0.18169014084507043,
+    "rho_0.250": 0.2373239436619718,
+    "rho_0.375": 0.3295774647887324,
+    "rho_0.500": 0.37183098591549296,
+    "rho_0.625": 0.4647887323943662,
+    "rho_0.750": 0.5190140845070422,
+    "rho_0.820": 0.5197183098591549,
+    "rho_0.875": 0.4950704225352113,
+    "rho_1.000": 0.5035211267605634
+   },
+   "stability_rho_star_counts": {
+    "rho_0.750": 71,
+    "rho_0.820": 109,
+    "rho_1.000": 20
+   },
+   "val_counts": {
+    "MM_pairs": {
+     "tune": 72,
+     "calibration": 70
+    },
+    "M_inputs": {
+     "tune": 211,
+     "calibration": 196
+    }
+   }
+  },
+  "47": {
+   "rho_star": 0.875,
+   "rho_star_condition": "rho_0.875",
+   "curve_val_recall_all": {
+    "rho_0.000": 0.08499999999999999,
+    "rho_0.125": 0.13833333333333334,
+    "rho_0.250": 0.18083333333333335,
+    "rho_0.375": 0.2041666666666667,
+    "rho_0.500": 0.25083333333333335,
+    "rho_0.625": 0.24166666666666664,
+    "rho_0.750": 0.26083333333333336,
+    "rho_0.820": 0.23333333333333334,
+    "rho_0.875": 0.2633333333333333,
+    "rho_1.000": 0.22166666666666668
+   },
+   "curve_val_mm_recall": {
+    "rho_0.000": 0.07761194029850746,
+    "rho_0.125": 0.12238805970149254,
+    "rho_0.250": 0.1865671641791045,
+    "rho_0.375": 0.21343283582089553,
+    "rho_0.500": 0.28805970149253735,
+    "rho_0.625": 0.28507462686567164,
+    "rho_0.750": 0.308955223880597,
+    "rho_0.820": 0.28955223880597014,
+    "rho_0.875": 0.3268656716417911,
+    "rho_1.000": 0.2955223880597015
+   },
+   "stability_rho_star_counts": {
+    "rho_0.375": 3,
+    "rho_0.500": 38,
+    "rho_0.625": 6,
+    "rho_0.750": 56,
+    "rho_0.875": 95,
+    "rho_1.000": 2
+   },
+   "val_counts": {
+    "MM_pairs": {
+     "tune": 36,
+     "calibration": 31
+    },
+    "M_inputs": {
+     "tune": 119,
+     "calibration": 121
+    }
+   }
+  },
+  "rho_star_pilot": {
+   "mm_recall": {
+    "estimate": 42.84,
+    "ci": [
+     39.3,
+     46.05
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 23.35,
+    "ci": [
+     20.54,
+     25.87
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 4.91,
+    "ci": [
+     4.48,
+     5.32
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 34.67,
+    "ci": [
+     32.43,
+     36.72
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 35.37,
+    "ci": [
+     31.75,
+     38.47
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.8876,
+    "ci": [
+     0.8726,
+     0.9008
+    ],
+    "ci_status": "ok"
+   }
+  },
+  "rho_star_minus_A": {
+   "mm_recall": {
+    "estimate": 34.72,
+    "ci": [
+     31.88,
+     37.76
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 10.49,
+    "ci": [
+     7.71,
+     13.23
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 0.85,
+    "ci": [
+     0.27,
+     1.44
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 24.5,
+    "ci": [
+     22.38,
+     26.65
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 33.49,
+    "ci": [
+     30.19,
+     36.53
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.2018,
+    "ci": [
+     0.1709,
+     0.2354
+    ],
+    "ci_status": "ok"
+   }
+  },
+  "rho_star_minus_C": {
+   "mm_recall": {
+    "estimate": 8.0,
+    "ci": [
+     5.41,
+     10.86
+    ],
+    "ci_status": "ok"
+   },
+   "transition_m_recall": {
+    "estimate": 0.86,
+    "ci": [
+     -1.0,
+     2.73
+    ],
+    "ci_status": "ok"
+   },
+   "fpr_all": {
+    "estimate": 0.45,
+    "ci": [
+     0.09,
+     0.83
+    ],
+    "ci_status": "ok"
+   },
+   "m_recall_all": {
+    "estimate": 5.12,
+    "ci": [
+     3.29,
+     7.04
+    ],
+    "ci_status": "ok"
+   },
+   "mm_both_recall": {
+    "estimate": 11.76,
+    "ci": [
+     9.19,
+     14.73
+    ],
+    "ci_status": "ok"
+   },
+   "retained_pair_auroc": {
+    "estimate": 0.0122,
+    "ci": [
+     0.0037,
+     0.0222
+    ],
+    "ci_status": "ok"
+   }
+  }
+ },
+ "E4_retained_pair_auroc_by_rho": {
+  "B": {
+   "estimate": 0.8966,
+   "ci": [
+    0.8806,
+    0.9102
+   ],
+   "ci_status": "ok"
+  },
+  "rho_0.000": {
+   "estimate": 0.6858,
+   "ci": [
+    0.6505,
+    0.7189
+   ],
+   "ci_status": "ok"
+  },
+  "rho_0.125": {
+   "estimate": 0.7921,
+   "ci": [
+    0.7711,
+    0.812
+   ],
+   "ci_status": "ok"
+  },
+  "rho_0.250": {
+   "estimate": 0.8279,
+   "ci": [
+    0.809,
+    0.8466
+   ],
+   "ci_status": "ok"
+  },
+  "rho_0.375": {
+   "estimate": 0.8553,
+   "ci": [
+    0.839,
+    0.8712
+   ],
+   "ci_status": "ok"
+  },
+  "rho_0.500": {
+   "estimate": 0.8754,
+   "ci": [
+    0.86,
+    0.8903
+   ],
+   "ci_status": "ok"
+  },
+  "rho_0.625": {
+   "estimate": 0.8807,
+   "ci": [
+    0.8646,
+    0.8952
+   ],
+   "ci_status": "ok"
+  },
+  "rho_0.750": {
+   "estimate": 0.8851,
+   "ci": [
+    0.8689,
+    0.9001
+   ],
+   "ci_status": "ok"
+  },
+  "rho_0.820": {
+   "estimate": 0.8889,
+   "ci": [
+    0.8754,
+    0.9009
+   ],
+   "ci_status": "ok"
+  },
+  "rho_0.875": {
+   "estimate": 0.8914,
+   "ci": [
+    0.8773,
+    0.9042
+   ],
+   "ci_status": "ok"
+  },
+  "rho_1.000": {
+   "estimate": 0.8877,
+   "ci": [
+    0.8734,
+    0.9012
+   ],
+   "ci_status": "ok"
+  },
+  "rho_star": {
+   "estimate": 0.8876,
+   "ci": [
+    0.8726,
+    0.9008
+   ],
+   "ci_status": "ok"
+  }
+ }
+}

@@ -1,0 +1,261 @@
+{
+  "notes": "Descriptive statistics; LM seeds weighted equally. TVD = total variation distance; reference = mean TVD after randomly reassigning the pooled pairs to groups of the same sizes.",
+  "Pythia-1.4B": {
+    "pool_counts_by_seed": {
+      "11": {
+        "MM": 512,
+        "GG": 8726,
+        "S": 720
+      },
+      "23": {
+        "MM": 1116,
+        "GG": 7642,
+        "S": 1226
+      },
+      "47": {
+        "MM": 824,
+        "GG": 7931,
+        "S": 1228
+      }
+    },
+    "pool": {
+      "S": {
+        "n_pairs": 1058.0,
+        "present": 0.5654554366259497,
+        "absent": 0.33450199432924427,
+        "not_applicable": 0.10004256904480613,
+        "mean_num_facts": 7.786888202824671,
+        "mean_chain_span": 0.6478232866013939,
+        "effective_target_names": 21.261010488707154
+      },
+      "MM": {
+        "n_pairs": 817.3333333333334,
+        "present": 0.5763766550962174,
+        "absent": 0.32012926497198735,
+        "not_applicable": 0.10349407993179525,
+        "mean_num_facts": 7.751228680577305,
+        "mean_chain_span": 0.6449856581948537,
+        "effective_target_names": 14.501105745865972,
+        "tvd_vs_switching_target_name": 0.26332212166377,
+        "tvd_reference_target_name": 0.0876739270847585,
+        "tvd_vs_switching_memorized_answer": 0.2513979606092676,
+        "tvd_reference_memorized_answer": 0.08285241642661989,
+        "tvd_vs_switching_context_answer": 0.24733658638048586,
+        "tvd_reference_context_answer": 0.08642169624711886,
+        "tvd_vs_switching_group_id": 0.1199802690563196,
+        "tvd_reference_group_id": 0.10622609258926598
+      },
+      "GG": {
+        "n_pairs": 8099.666666666667,
+        "present": 0.3973367952785421,
+        "absent": 0.44850522040527613,
+        "not_applicable": 0.15415798431618175,
+        "mean_num_facts": 7.674856352248894,
+        "mean_chain_span": 0.6556586902240249,
+        "effective_target_names": 25.342643654204483,
+        "tvd_vs_switching_target_name": 0.34114348203689665,
+        "tvd_reference_target_name": 0.06638780448515184,
+        "tvd_vs_switching_memorized_answer": 0.3406081512672088,
+        "tvd_reference_memorized_answer": 0.06363307399626339,
+        "tvd_vs_switching_context_answer": 0.23719043895746997,
+        "tvd_reference_context_answer": 0.06342517597871447,
+        "tvd_vs_switching_group_id": 0.10188050329565564,
+        "tvd_reference_group_id": 0.07399254635015738
+      }
+    },
+    "training_sets": {
+      "A": {
+        "n_pairs": 512.0,
+        "present": 0.5748697916666666,
+        "absent": 0.32734375,
+        "not_applicable": 0.09778645833333334,
+        "mean_num_facts": 7.774739583333333,
+        "mean_chain_span": 0.6495784505208334,
+        "effective_target_names": 20.940550715415707
+      },
+      "C": {
+        "n_pairs": 512.0,
+        "present": 0.5204427083333333,
+        "absent": 0.36302083333333335,
+        "not_applicable": 0.11653645833333333,
+        "mean_num_facts": 7.719270833333334,
+        "mean_chain_span": 0.6522012958829364,
+        "effective_target_names": 22.31100439673828
+      }
+    },
+    "training_target_name_tvd_A_vs_C": 0.13880208333333333,
+    "training_target_name_tvd_A_vs_A": 0.08313802083333334
+  },
+  "OLMo-2": {
+    "pool_counts_by_seed": {
+      "11": {
+        "MM": 264,
+        "GG": 9090,
+        "S": 625
+      },
+      "23": {
+        "MM": 1637,
+        "GG": 6761,
+        "S": 1593
+      },
+      "47": {
+        "MM": 353,
+        "GG": 8749,
+        "S": 886
+      }
+    },
+    "pool": {
+      "S": {
+        "n_pairs": 1034.6666666666667,
+        "present": 0.6145139541551473,
+        "absent": 0.3016790440872572,
+        "not_applicable": 0.08380700175759544,
+        "mean_num_facts": 7.850704420250938,
+        "mean_chain_span": 0.6449318337711633,
+        "effective_target_names": 21.56264516343823
+      },
+      "MM": {
+        "n_pairs": 751.3333333333334,
+        "present": 0.651051804793362,
+        "absent": 0.26017808815964427,
+        "not_applicable": 0.08877010704699369,
+        "mean_num_facts": 7.803017094705537,
+        "mean_chain_span": 0.6381183560009058,
+        "effective_target_names": 14.585603942495192,
+        "tvd_vs_switching_target_name": 0.24760333044525865,
+        "tvd_reference_target_name": 0.10440163815900222,
+        "tvd_vs_switching_memorized_answer": 0.22959983652837698,
+        "tvd_reference_memorized_answer": 0.1005427035245381,
+        "tvd_vs_switching_context_answer": 0.21848580993259534,
+        "tvd_reference_context_answer": 0.10478603462959014,
+        "tvd_vs_switching_group_id": 0.15041376733481088,
+        "tvd_reference_group_id": 0.12528338130352243
+      },
+      "GG": {
+        "n_pairs": 8200.0,
+        "present": 0.3899121084583487,
+        "absent": 0.4553647434627481,
+        "not_applicable": 0.15472314807890322,
+        "mean_num_facts": 7.674244230405452,
+        "mean_chain_span": 0.6555979397403919,
+        "effective_target_names": 25.473036041714625,
+        "tvd_vs_switching_target_name": 0.30995097318561593,
+        "tvd_reference_target_name": 0.06938081885303161,
+        "tvd_vs_switching_memorized_answer": 0.2991367819025998,
+        "tvd_reference_memorized_answer": 0.06639754432381408,
+        "tvd_vs_switching_context_answer": 0.23018638150193169,
+        "tvd_reference_context_answer": 0.06694435585414964,
+        "tvd_vs_switching_group_id": 0.13063168383202026,
+        "tvd_reference_group_id": 0.07759866635528023
+      }
+    },
+    "training_sets": {
+      "A": {
+        "n_pairs": 512.0,
+        "present": 0.61484375,
+        "absent": 0.29778645833333334,
+        "not_applicable": 0.08736979166666667,
+        "mean_num_facts": 7.842708333333333,
+        "mean_chain_span": 0.6457365296378968,
+        "effective_target_names": 21.310733391211386
+      },
+      "C": {
+        "n_pairs": 512.0,
+        "present": 0.5705729166666667,
+        "absent": 0.33229166666666665,
+        "not_applicable": 0.09713541666666667,
+        "mean_num_facts": 7.801171875,
+        "mean_chain_span": 0.6462438771081349,
+        "effective_target_names": 22.31340307350774
+      }
+    },
+    "training_target_name_tvd_A_vs_C": 0.11158854166666667,
+    "training_target_name_tvd_A_vs_A": 0.0826171875
+  },
+  "Pythia-410M": {
+    "pool_counts_by_seed": {
+      "11": {
+        "MM": 313,
+        "GG": 6995,
+        "S": 619
+      },
+      "23": {
+        "MM": 385,
+        "GG": 6619,
+        "S": 845
+      },
+      "47": {
+        "MM": 529,
+        "GG": 4988,
+        "S": 758
+      }
+    },
+    "pool": {
+      "S": {
+        "n_pairs": 740.6666666666666,
+        "present": 0.9942956922949467,
+        "absent": 0.003982372790624313,
+        "not_applicable": 0.0017219349144290115,
+        "mean_num_facts": 7.727165365422532,
+        "mean_chain_span": 0.6457628974108878,
+        "effective_target_names": 24.165400324089344
+      },
+      "MM": {
+        "n_pairs": 409.0,
+        "present": 0.9991341991341991,
+        "absent": 0.0008658008658008658,
+        "not_applicable": 0.0,
+        "mean_num_facts": 7.668329193409368,
+        "mean_chain_span": 0.6443234501244586,
+        "effective_target_names": 19.931124459179056,
+        "tvd_vs_switching_target_name": 0.2143497543383539,
+        "tvd_reference_target_name": 0.12163728686712981,
+        "tvd_vs_switching_memorized_answer": 0.21219015303703018,
+        "tvd_reference_memorized_answer": 0.11628424656831747,
+        "tvd_vs_switching_context_answer": 0.20842570992394802,
+        "tvd_reference_context_answer": 0.11829349157083476,
+        "tvd_vs_switching_group_id": 0.2716607992335858,
+        "tvd_reference_group_id": 0.12385246634861351
+      },
+      "GG": {
+        "n_pairs": 6200.666666666667,
+        "present": 0.35575770207321783,
+        "absent": 0.40705195247848197,
+        "not_applicable": 0.23719034544830023,
+        "mean_num_facts": 7.45791665112635,
+        "mean_chain_span": 0.6636727883871384,
+        "effective_target_names": 25.83907939600573,
+        "tvd_vs_switching_target_name": 0.16863601578571805,
+        "tvd_reference_target_name": 0.07808540207849057,
+        "tvd_vs_switching_memorized_answer": 0.16740811205572959,
+        "tvd_reference_memorized_answer": 0.07464525775923614,
+        "tvd_vs_switching_context_answer": 0.1622889428418481,
+        "tvd_reference_context_answer": 0.07471810218870796,
+        "tvd_vs_switching_group_id": 0.3223780065626995,
+        "tvd_reference_group_id": 0.0861851885918674
+      }
+    },
+    "training_sets": {
+      "A": {
+        "n_pairs": 512.0,
+        "present": 0.99453125,
+        "absent": 0.00390625,
+        "not_applicable": 0.0015625,
+        "mean_num_facts": 7.727734375,
+        "mean_chain_span": 0.6463343253968253,
+        "effective_target_names": 23.843935553292525
+      },
+      "C": {
+        "n_pairs": 512.0,
+        "present": 0.836328125,
+        "absent": 0.10872395833333333,
+        "not_applicable": 0.054947916666666666,
+        "mean_num_facts": 7.649869791666666,
+        "mean_chain_span": 0.6501613653273809,
+        "effective_target_names": 24.238404972327675
+      }
+    },
+    "training_target_name_tvd_A_vs_C": 0.105859375,
+    "training_target_name_tvd_A_vs_A": 0.06393229166666667
+  }
+}

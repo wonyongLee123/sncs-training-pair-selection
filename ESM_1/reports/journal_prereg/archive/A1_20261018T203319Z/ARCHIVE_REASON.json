@@ -1,0 +1,22 @@
+{
+  "archived": "2026-10-18T20:57:15+00:00",
+  "experiment": "A1",
+  "original_registered": "2026-10-18T20:33:19+00:00",
+  "original_prereg_sha256": "33f3ad8b7a75541114fdb83d052e21105bacd6f1dedc1274c37191a957ee5b71",
+  "reason": "On 2026-10-18T20:35:43Z, two minutes after registration, scripts/journal/a1_evaluate.py was revised to distinguish interrupted first evaluations from exploratory reopening. Write probe_test_completed after all results and log a continuation without a completion record as probe_test_resumed. Decision rules, plan and specification sections did not change.",
+  "changed_code": {
+    "scripts/journal/a1_evaluate.py": {
+      "registered": "dea7339096273179c1a2d1bc32102ca76f614becdf48d636b8e5a53b4a5841f2",
+      "current": "c4816fd2b41770d4b0cb0cee2f70492ee7fe725080a9f8ed79c7861f421016b7"
+    }
+  },
+  "spec_sections_unchanged": true,
+  "a1_state_at_archive": {
+    "outputs": [
+      "reports/A1_olmo/precheck_tokenizer.json",
+      "reports/A1b_pythia410m/precheck_tokenizer.json"
+    ],
+    "runs": "None",
+    "note": "A1 training, collection, probing and testing had not begun. Only A1-2 checks were available."
+  }
+}

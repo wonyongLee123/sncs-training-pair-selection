@@ -1,0 +1,19 @@
+/.release_build
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.venv/
+/dist/
+# produced at the repository root when the experiments are rerun (results/ is not affected)
+/artifacts/
+/runs/
+/data/
+/reports/*
+!/reports/journal_prereg/
+/reports/journal_prereg/access_log.jsonl
+/docs/test_access_log.jsonl
+/docs/freeze_snippet.yaml
+*.parquet
+*.npz
+*.safetensors

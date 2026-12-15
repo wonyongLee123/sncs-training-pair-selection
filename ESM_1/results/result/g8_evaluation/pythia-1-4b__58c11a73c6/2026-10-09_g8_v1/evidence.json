@@ -1,0 +1,25 @@
+{
+  "status": "G8 verified",
+  "files": {
+    "result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/alignment.csv": "02376b6752651d3ad42317ca6454f27748a527ae613ec29db70e0859fd330732",
+    "result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/alignment_meta.json": "a36f5bef4393b96bceb473a3ba4f11cf1cf87a3aec47f0d031b322187a6f7e4b",
+    "result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/bootstrap.csv": "74c747c32f683e825fe0112b075a37c0cfc653496a625fc109f4677a9859d0fb",
+    "result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/claims.json": "3936399ebd3570bdb65a05891fdecc843fb4b512ff0c906912e644b8d2c5d6ee",
+    "result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/label_permutation.csv": "55ebd42f460393e74c8eb6d81e6f3b917f3e7d7e9b230319d074ec04e116d2a2",
+    "result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/label_permutation.parquet": "f4ccab11efc43a03a7b7264ba24e22f45bbd29ca47237aca5d6e533d1e6bfbd6",
+    "result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/label_permutation_summary.csv": "0076b072e3f4afc6cfb712faebcd51c285132e7b526c6ab5acc3e230c09a4e71",
+    "result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/metrics_table.csv": "0442ff9e82d2b2d70009aa3e3c2644c4fbc1c1f8d3261e73847be4bed140808b",
+    "result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/output_logit_bootstrap.csv": "c5d0cf18612a96d6aa2a578f8f16a89cce4bc3795be46ca7d057a3ed9808f02d",
+    "result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/output_logit_summary.json": "ed06d50b3ff8a052b11ddf81ed0be1f28bbf1380b941c2cd777787d56cb08249",
+    "result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/per_seed_contrasts.csv": "ba937b54bbaa2f3154d4d6914d6fd962869ff0d6cb12a91ff471d4f835750e27",
+    "result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/REPORT.md": "3a862b779d85296384bdaafab571b25bf6eebb75cb485e177ef51c7ca7cf560a",
+    "result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/test_access_log_snapshot.jsonl": "dc137031ed2dd4bd0c50a843f288165151eebb5fcbb75529ae7c5562e3b23175",
+    "result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/verification.json": "9d42e756a0e38d62ff7a912d396631729899c314d29d6ae297b7cd3e9ce5136e",
+    "result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/before/docs/MANUAL.md": "b4c37df890f2ac8a2fc75c0d2fdb5e3ad99f0f30e30479961182d1f1736a0cf9",
+    "result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/before/result/CHANGELOG.md": "69033bdd98abf309e5583e95c8caec713973c76e27fe6714318dd42a3d116dd6",
+    "result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/before/result/README.md": "3c4d310e173fc6cc3528392a9aa2c4639ced87a36af785f3821ad05b90df7c2e"
+  },
+  "original_evaluation_files_verified_unchanged": 50,
+  "test_access_log_unchanged": true,
+  "G9_executed": false
+}

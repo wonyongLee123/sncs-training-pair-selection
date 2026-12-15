@@ -1,0 +1,8 @@
+-c constraints-lm.txt
+-r requirements-cpu.txt
+torch
+transformers
+peft
+safetensors
+tokenizers
+accelerate

@@ -1,0 +1,392 @@
+{
+  "split": "probe_test",
+  "exploratory": false,
+  "protocol": {
+    "version": "1.0",
+    "score": "logit(first token of ' '+memorized_answer) - logit(first token of ' '+context_answer)",
+    "multi_token": "Keep all inputs; use the first token, and report answer/row token counts.",
+    "same_first_token": "Keep inputs with score zero; report their frequency.",
+    "O": "Negative in calibration and evaluation; no claim of detecting formatting failure.",
+    "threshold": "Calibration G+O only, same FPR target and tie rule as the probes.",
+    "selection": "No fitting or tuning; one baseline per LM seed, not per selection condition.",
+    "audit_tolerance": {
+      "float32": 0.0001,
+      "float16": 0.03125,
+      "bfloat16": 0.25
+    },
+    "head_batch_size": 64
+  },
+  "n_unique_baselines": 3,
+  "n_groups": 19,
+  "per_seed": {
+    "11": {
+      "values": {
+        "mm_recall": 1.0,
+        "mm_both_recall": 1.0,
+        "fpr_all": 0.04324177318466141,
+        "fpr_G": 0.04141689373297003,
+        "fpr_O": 1.0,
+        "fpr_GG_inputs": 0.03114382785956965,
+        "transition_m_recall": 1.0,
+        "generalization_gap": 0.0,
+        "m_recall_all": 1.0,
+        "auroc_all": 0.9979110376526833,
+        "auprc": 0.9333841582347767,
+        "positive_rate": 0.08075,
+        "retained_pair_auroc": 1.0,
+        "balanced_accuracy": 0.9783791134076694,
+        "f1": 0.8024844720496894,
+        "n_pairs": 2000,
+        "n_inputs": 4000,
+        "n_groups": 19,
+        "n_positive": 323,
+        "n_negative": 3677,
+        "n_O": 7,
+        "n_MM_pairs": 95,
+        "n_GG_pairs": 1766
+      },
+      "na_reasons": {},
+      "threshold": {
+        "threshold_kind": "finite",
+        "threshold_value": -0.37499999999999994,
+        "realized_fpr": 0.042689434364994665,
+        "n_negative": 937,
+        "n_ties": 933,
+        "target_fpr": 0.05,
+        "n_calibration": 1000,
+        "n_positive": 63,
+        "decision_operator": ">=",
+        "tie_policy": "nextafter_unique_negative_score",
+        "negative_score_sd": 1.0894538014055999,
+        "warnings": []
+      },
+      "by_presence": {
+        "absent": {
+          "mm_recall": 1.0,
+          "fpr_all": 0.04361179361179361,
+          "auroc_all": 0.9965529225397647,
+          "retained_pair_auroc": 1.0,
+          "transition_m_recall": 1.0,
+          "n_pairs": 852,
+          "n_MM_pairs": 18,
+          "na": {}
+        },
+        "not_applicable": {
+          "mm_recall": 1.0,
+          "fpr_all": 0.023297491039426525,
+          "auroc_all": 1.0,
+          "retained_pair_auroc": 1.0,
+          "transition_m_recall": 1.0,
+          "n_pairs": 296,
+          "n_MM_pairs": 13,
+          "na": {
+            "fpr_O": "No O inputs"
+          }
+        },
+        "present": {
+          "mm_recall": 1.0,
+          "fpr_all": 0.05030181086519115,
+          "auroc_all": 0.9984933072614088,
+          "retained_pair_auroc": 1.0,
+          "transition_m_recall": 1.0,
+          "n_pairs": 852,
+          "n_MM_pairs": 64,
+          "na": {}
+        }
+      }
+    },
+    "23": {
+      "values": {
+        "mm_recall": 1.0,
+        "mm_both_recall": 1.0,
+        "fpr_all": 0.05790917403230722,
+        "fpr_G": 0.0576219512195122,
+        "fpr_O": 1.0,
+        "fpr_GG_inputs": 0.04133333333333333,
+        "transition_m_recall": 1.0,
+        "generalization_gap": 0.0,
+        "m_recall_all": 1.0,
+        "auroc_all": 0.9988624605188808,
+        "auprc": 0.9863120496173646,
+        "positive_rate": 0.17975,
+        "retained_pair_auroc": 1.0,
+        "balanced_accuracy": 0.9710454129838464,
+        "f1": 0.8832923832923832,
+        "n_pairs": 2000,
+        "n_inputs": 4000,
+        "n_groups": 19,
+        "n_positive": 719,
+        "n_negative": 3281,
+        "n_O": 1,
+        "n_MM_pairs": 220,
+        "n_GG_pairs": 1500
+      },
+      "na_reasons": {},
+      "threshold": {
+        "threshold_kind": "finite",
+        "threshold_value": -0.24999999999999997,
+        "realized_fpr": 0.033582089552238806,
+        "n_negative": 804,
+        "n_ties": 800,
+        "target_fpr": 0.05,
+        "n_calibration": 1000,
+        "n_positive": 196,
+        "decision_operator": ">=",
+        "tie_policy": "nextafter_unique_negative_score",
+        "negative_score_sd": 1.0287022770376164,
+        "warnings": []
+      },
+      "by_presence": {
+        "absent": {
+          "mm_recall": 1.0,
+          "fpr_all": 0.05190311418685121,
+          "auroc_all": 0.9984743022805307,
+          "retained_pair_auroc": 1.0,
+          "transition_m_recall": 1.0,
+          "n_pairs": 852,
+          "n_MM_pairs": 77,
+          "na": {}
+        },
+        "not_applicable": {
+          "mm_recall": 1.0,
+          "fpr_all": 0.03125,
+          "auroc_all": 0.999560546875,
+          "retained_pair_auroc": 1.0,
+          "transition_m_recall": 1.0,
+          "n_pairs": 296,
+          "n_MM_pairs": 23,
+          "na": {
+            "fpr_O": "No O inputs"
+          }
+        },
+        "present": {
+          "mm_recall": 1.0,
+          "fpr_all": 0.07477341389728097,
+          "auroc_all": 0.99900719510256,
+          "retained_pair_auroc": 1.0,
+          "transition_m_recall": 1.0,
+          "n_pairs": 852,
+          "n_MM_pairs": 120,
+          "na": {
+            "fpr_O": "No O inputs"
+          }
+        }
+      }
+    },
+    "47": {
+      "values": {
+        "mm_recall": 1.0,
+        "mm_both_recall": 1.0,
+        "fpr_all": 0.013734658094681473,
+        "fpr_G": 0.012873025160912814,
+        "fpr_O": 0.75,
+        "fpr_GG_inputs": 0.008227848101265823,
+        "transition_m_recall": 1.0,
+        "generalization_gap": 0.0,
+        "m_recall_all": 1.0,
+        "auroc_all": 0.9986235512529349,
+        "auprc": 0.9774885072042345,
+        "positive_rate": 0.1445,
+        "retained_pair_auroc": 1.0,
+        "balanced_accuracy": 0.9931326709526593,
+        "f1": 0.9609310058187863,
+        "n_pairs": 2000,
+        "n_inputs": 4000,
+        "n_groups": 19,
+        "n_positive": 578,
+        "n_negative": 3422,
+        "n_O": 4,
+        "n_MM_pairs": 161,
+        "n_GG_pairs": 1580
+      },
+      "na_reasons": {},
+      "threshold": {
+        "threshold_kind": "finite",
+        "threshold_value": -0.12499999999999999,
+        "realized_fpr": 0.015927189988623434,
+        "n_negative": 879,
+        "n_ties": 877,
+        "target_fpr": 0.05,
+        "n_calibration": 1000,
+        "n_positive": 121,
+        "decision_operator": ">=",
+        "tie_policy": "nextafter_unique_negative_score",
+        "negative_score_sd": 0.9954522131736266,
+        "warnings": []
+      },
+      "by_presence": {
+        "absent": {
+          "mm_recall": 1.0,
+          "fpr_all": 0.014473684210526316,
+          "auroc_all": 0.9978260869565218,
+          "retained_pair_auroc": 1.0,
+          "transition_m_recall": 1.0,
+          "n_pairs": 852,
+          "n_MM_pairs": 51,
+          "na": {}
+        },
+        "not_applicable": {
+          "mm_recall": 1.0,
+          "fpr_all": 0.0038461538461538464,
+          "auroc_all": 0.9999732905982905,
+          "retained_pair_auroc": 1.0,
+          "transition_m_recall": 1.0,
+          "n_pairs": 296,
+          "n_MM_pairs": 23,
+          "na": {
+            "fpr_O": "No O inputs"
+          }
+        },
+        "present": {
+          "mm_recall": 1.0,
+          "fpr_all": 0.016642547033285094,
+          "auroc_all": 0.9987168654663778,
+          "retained_pair_auroc": 1.0,
+          "transition_m_recall": 1.0,
+          "n_pairs": 852,
+          "n_MM_pairs": 87,
+          "na": {}
+        }
+      }
+    }
+  },
+  "mean_metrics": {
+    "mm_recall": 1.0,
+    "transition_m_recall": 1.0,
+    "generalization_gap": 0.0,
+    "fpr_all": 0.038295201770550034,
+    "fpr_G": 0.03730395670446501,
+    "fpr_O": 0.9166666666666666,
+    "m_recall_all": 1.0,
+    "auroc_all": 0.9984656831414996,
+    "retained_pair_auroc": 1.0
+  },
+  "audits": {
+    "11:probe_calibration": {
+      "row_uids": [
+        "p_002f04a24469a53d_v0",
+        "p_7fe87727f2dc3a58_v0",
+        "p_fffa2c2d1d2438df_v1"
+      ],
+      "max_hidden_abs_difference": 0.0,
+      "max_score_abs_difference": 0.0,
+      "tolerance": 0.25,
+      "passed": true
+    },
+    "11:probe_test": {
+      "row_uids": [
+        "p_0008465128e3c5f9_v0",
+        "p_009468c8143bf4c4_v0",
+        "p_764aaac37feeebcb_v0",
+        "p_ffff44c8ac619da6_v1"
+      ],
+      "max_hidden_abs_difference": 0.0,
+      "max_score_abs_difference": 0.0,
+      "tolerance": 0.25,
+      "passed": true
+    },
+    "23:probe_calibration": {
+      "row_uids": [
+        "p_002f04a24469a53d_v0",
+        "p_7fe87727f2dc3a58_v0",
+        "p_fffa2c2d1d2438df_v1"
+      ],
+      "max_hidden_abs_difference": 0.0,
+      "max_score_abs_difference": 0.0,
+      "tolerance": 0.25,
+      "passed": true
+    },
+    "23:probe_test": {
+      "row_uids": [
+        "p_0008465128e3c5f9_v0",
+        "p_009468c8143bf4c4_v0",
+        "p_764aaac37feeebcb_v0",
+        "p_ffff44c8ac619da6_v1"
+      ],
+      "max_hidden_abs_difference": 0.0,
+      "max_score_abs_difference": 0.0,
+      "tolerance": 0.25,
+      "passed": true
+    },
+    "47:probe_calibration": {
+      "row_uids": [
+        "p_002f04a24469a53d_v0",
+        "p_7fe87727f2dc3a58_v0",
+        "p_fffa2c2d1d2438df_v1"
+      ],
+      "max_hidden_abs_difference": 0.0,
+      "max_score_abs_difference": 0.0,
+      "tolerance": 0.25,
+      "passed": true
+    },
+    "47:probe_test": {
+      "row_uids": [
+        "p_0008465128e3c5f9_v0",
+        "p_009468c8143bf4c4_v0",
+        "p_764aaac37feeebcb_v0",
+        "p_ffff44c8ac619da6_v1"
+      ],
+      "max_hidden_abs_difference": 0.0,
+      "max_score_abs_difference": 0.0,
+      "tolerance": 0.25,
+      "passed": true
+    }
+  },
+  "tokenization": [
+    {
+      "lm_seed": 11,
+      "split": "probe_calibration",
+      "n_inputs": 1000,
+      "M_multi_token_fraction": 0.26,
+      "G_multi_token_fraction": 0.23,
+      "either_multi_token_fraction": 0.438,
+      "same_first_token_fraction": 0.0
+    },
+    {
+      "lm_seed": 11,
+      "split": "probe_test",
+      "n_inputs": 4000,
+      "M_multi_token_fraction": 0.261,
+      "G_multi_token_fraction": 0.217,
+      "either_multi_token_fraction": 0.43,
+      "same_first_token_fraction": 0.0
+    },
+    {
+      "lm_seed": 23,
+      "split": "probe_calibration",
+      "n_inputs": 1000,
+      "M_multi_token_fraction": 0.26,
+      "G_multi_token_fraction": 0.23,
+      "either_multi_token_fraction": 0.438,
+      "same_first_token_fraction": 0.0
+    },
+    {
+      "lm_seed": 23,
+      "split": "probe_test",
+      "n_inputs": 4000,
+      "M_multi_token_fraction": 0.261,
+      "G_multi_token_fraction": 0.217,
+      "either_multi_token_fraction": 0.43,
+      "same_first_token_fraction": 0.0
+    },
+    {
+      "lm_seed": 47,
+      "split": "probe_calibration",
+      "n_inputs": 1000,
+      "M_multi_token_fraction": 0.26,
+      "G_multi_token_fraction": 0.23,
+      "either_multi_token_fraction": 0.438,
+      "same_first_token_fraction": 0.0
+    },
+    {
+      "lm_seed": 47,
+      "split": "probe_test",
+      "n_inputs": 4000,
+      "M_multi_token_fraction": 0.261,
+      "G_multi_token_fraction": 0.217,
+      "either_multi_token_fraction": 0.43,
+      "same_first_token_fraction": 0.0
+    }
+  ],
+  "comparison": "condition minus output_logit; identical paired group resamples, selection means then equal LM seed means"
+}

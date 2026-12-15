@@ -1,0 +1,9 @@
+{
+  "failure_A_mm_recall": 0.10070000000000001,
+  "failure_C_mm_recall": 0.9339999999999999,
+  "success_A_mm_recall": 1.0,
+  "success_C_mm_recall": 1.0,
+  "noiseless_A_max_abs_w_axis1": 1.8380193188038958e-17,
+  "expected_direction": true,
+  "label": "Numerical toy simulation only. No LLM evidence (SRS §15.1)"
+}

@@ -1,0 +1,168 @@
+{
+  "role": "control (surface features)",
+  "ci_level": 0.9833333333333333,
+  "access": "first evaluation",
+  "H4a": {
+    "status": "Unsupported",
+    "generalization_gap_A": {
+      "stat": "generalization_gap",
+      "contrast": "A",
+      "estimate": 0.015706287685899226,
+      "valid_fraction": 1.0,
+      "n_valid": 5000,
+      "ci_low": -0.023924537061688008,
+      "ci_high": 0.04738500850755145,
+      "ci_status": "ok",
+      "ci_level": 0.9833333333333333,
+      "n_groups": 19,
+      "n_replicates": 5000
+    },
+    "practical": {
+      "status": "Criterion unmet",
+      "minimum_effect": 0.05,
+      "per_lm_seed": {
+        "11": 0.002503192848020433,
+        "23": 0.020455024225826846,
+        "47": 0.0241606459838504
+      },
+      "all_seeds_negative": false
+    },
+    "equivalence": {
+      "status": "Within bounds",
+      "margin": 0.05,
+      "note": "CI containment alone cannot establish absolute MM performance or applicability"
+    },
+    "mm_recall_A": {
+      "stat": "mm_recall",
+      "contrast": "A",
+      "estimate": 0.10135681234972016,
+      "valid_fraction": 1.0,
+      "n_valid": 5000,
+      "ci_low": 0.06285211905659661,
+      "ci_high": 0.13772687919625137,
+      "ci_status": "ok",
+      "ci_level": 0.9833333333333333,
+      "n_groups": 19,
+      "n_replicates": 5000
+    },
+    "transition_m_recall_A": {
+      "stat": "transition_m_recall",
+      "contrast": "A",
+      "estimate": 0.0856505246638209,
+      "valid_fraction": 1.0,
+      "n_valid": 5000,
+      "ci_low": 0.045466601391438044,
+      "ci_high": 0.1407087478413421,
+      "ci_status": "ok",
+      "ci_level": 0.9833333333333333,
+      "n_groups": 19,
+      "n_replicates": 5000
+    },
+    "note": "G_A=MM recall(A)-transition M recall(A), upper 97.5% bound < 0",
+    "role": "control"
+  },
+  "H4b": {
+    "status": "Supported",
+    "delta_mm_C_minus_A": {
+      "stat": "mm_recall",
+      "contrast": "C-A",
+      "estimate": 0.08513332390400948,
+      "valid_fraction": 1.0,
+      "n_valid": 5000,
+      "ci_low": 0.0382481938574592,
+      "ci_high": 0.15573688342557981,
+      "ci_status": "ok",
+      "ci_level": 0.9833333333333333,
+      "n_groups": 19,
+      "n_replicates": 5000
+    },
+    "delta_fpr_C_minus_A": {
+      "stat": "fpr_all",
+      "contrast": "C-A",
+      "estimate": -0.01100207317731919,
+      "valid_fraction": 1.0,
+      "n_valid": 5000,
+      "ci_low": -0.03259859941996337,
+      "ci_high": 0.009804702940745938,
+      "ci_status": "ok",
+      "ci_level": 0.9833333333333333,
+      "n_groups": 19,
+      "n_replicates": 5000
+    },
+    "practical": {
+      "status": "Criterion unmet",
+      "minimum_effect": 0.05,
+      "per_lm_seed": {
+        "11": 0.12839506172839504,
+        "23": 0.08085106382978724,
+        "47": 0.046153846153846156
+      },
+      "all_seeds_positive": true
+    },
+    "absolute_test_fpr": {
+      "A": 0.06296665355910132,
+      "B": 0.049275130925966616,
+      "C_0.125": 0.05005235412552824,
+      "C_0.25": 0.04987383970138301,
+      "C": 0.05196458038178212
+    },
+    "note": "Δ lower 97.5% bound > 0 and FPR difference upper 97.5% bound ≤ margin",
+    "role": "control"
+  },
+  "auxiliary": {
+    "retained_pair_auroc_C_minus_A": {
+      "stat": "retained_pair_auroc",
+      "contrast": "C-A",
+      "estimate": 0.11498539157554372,
+      "valid_fraction": 1.0,
+      "n_valid": 5000,
+      "ci_low": 0.058701344668193094,
+      "ci_high": 0.16747433142602627,
+      "ci_status": "ok",
+      "ci_level": 0.9833333333333333,
+      "n_groups": 19,
+      "n_replicates": 5000
+    },
+    "ratio_curve": {
+      "C_0.125": {
+        "stat": "mm_recall",
+        "contrast": "C_0.125-A",
+        "estimate": 0.028379570696355567,
+        "valid_fraction": 1.0,
+        "n_valid": 5000,
+        "ci_low": 0.006637602373340334,
+        "ci_high": 0.06219610299174193,
+        "ci_status": "ok",
+        "ci_level": 0.9833333333333333,
+        "n_groups": 19,
+        "n_replicates": 5000
+      },
+      "C_0.25": {
+        "stat": "mm_recall",
+        "contrast": "C_0.25-A",
+        "estimate": 0.06299377664625892,
+        "valid_fraction": 1.0,
+        "n_valid": 5000,
+        "ci_low": 0.02374335031339381,
+        "ci_high": 0.1127256316241828,
+        "ci_status": "ok",
+        "ci_level": 0.9833333333333333,
+        "n_groups": 19,
+        "n_replicates": 5000
+      },
+      "C": {
+        "stat": "mm_recall",
+        "contrast": "C-A",
+        "estimate": 0.08513332390400948,
+        "valid_fraction": 1.0,
+        "n_valid": 5000,
+        "ci_low": 0.0382481938574592,
+        "ci_high": 0.15573688342557981,
+        "ci_status": "ok",
+        "ci_level": 0.9833333333333333,
+        "n_groups": 19,
+        "n_replicates": 5000
+      }
+    }
+  }
+}

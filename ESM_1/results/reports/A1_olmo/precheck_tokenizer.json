@@ -1,0 +1,429 @@
+{
+  "created": "2026-10-18T20:31:10+00:00",
+  "spec": "§A1-2",
+  "model": {
+    "model_id": "allenai/OLMo-2-0425-1B",
+    "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf",
+    "tokenizer_revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf"
+  },
+  "tokenizer": {
+    "tokenizer_class": "TokenizersBackend",
+    "vocab_size": 100278,
+    "special_tokens": {
+      "bos": "<|endoftext|>",
+      "eos": "<|endoftext|>",
+      "pad": "<|pad|>",
+      "bos_id": 100257,
+      "eos_id": 100257,
+      "pad_id": 100277,
+      "add_bos_token": false,
+      "default_call_adds_special_tokens": false
+    },
+    "name_token_counts": {
+      "with_space": {
+        "2": 1,
+        "1": 25
+      },
+      "line_start": {
+        "2": 18,
+        "1": 8
+      },
+      "per_name": {
+        "Mina": {
+          "with_space": 2,
+          "line_start": 2
+        },
+        "Rose": {
+          "with_space": 1,
+          "line_start": 1
+        },
+        "Oscar": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Liam": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Nora": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Ethan": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Chloe": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Victor": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Hazel": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Owen": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Iris": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Felix": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Ruby": {
+          "with_space": 1,
+          "line_start": 1
+        },
+        "Hugo": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Stella": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Leo": {
+          "with_space": 1,
+          "line_start": 1
+        },
+        "Clara": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Adam": {
+          "with_space": 1,
+          "line_start": 1
+        },
+        "Lucy": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Simon": {
+          "with_space": 1,
+          "line_start": 1
+        },
+        "Alice": {
+          "with_space": 1,
+          "line_start": 1
+        },
+        "Ivan": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Paula": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Mark": {
+          "with_space": 1,
+          "line_start": 1
+        },
+        "Diana": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Tom": {
+          "with_space": 1,
+          "line_start": 1
+        }
+      }
+    },
+    "color_token_counts": {
+      "1": 23,
+      "2": 1
+    },
+    "per_color_tokens": {
+      "red": 1,
+      "blue": 1,
+      "green": 1,
+      "yellow": 1,
+      "purple": 1,
+      "orange": 1,
+      "pink": 1,
+      "brown": 1,
+      "black": 1,
+      "white": 1,
+      "gray": 1,
+      "silver": 1,
+      "gold": 1,
+      "cyan": 1,
+      "violet": 1,
+      "maroon": 2,
+      "navy": 1,
+      "olive": 1,
+      "teal": 1,
+      "beige": 1,
+      "amber": 1,
+      "ivory": 1,
+      "coral": 1,
+      "crimson": 1
+    },
+    "multitoken_colors": [
+      "maroon"
+    ],
+    "same_first_token_color_pairs": [],
+    "per_split": {
+      "lm_train": {
+        "n_rows": 50000,
+        "n_problems": 25000,
+        "rows_with_multitoken_answer_fraction": 0.08096,
+        "problems_same_first_token": 0
+      },
+      "lm_dev": {
+        "n_rows": 4000,
+        "n_problems": 2000,
+        "rows_with_multitoken_answer_fraction": 0.08,
+        "problems_same_first_token": 0
+      },
+      "pilot": {
+        "n_rows": 4000,
+        "n_problems": 2000,
+        "rows_with_multitoken_answer_fraction": 0.0735,
+        "problems_same_first_token": 0
+      },
+      "probe_pool": {
+        "n_rows": 20000,
+        "n_problems": 10000,
+        "rows_with_multitoken_answer_fraction": 0.0766,
+        "problems_same_first_token": 0
+      },
+      "probe_tune": {
+        "n_rows": 1000,
+        "n_problems": 500,
+        "rows_with_multitoken_answer_fraction": 0.066,
+        "problems_same_first_token": 0
+      },
+      "probe_calibration": {
+        "n_rows": 1000,
+        "n_problems": 500,
+        "rows_with_multitoken_answer_fraction": 0.064,
+        "problems_same_first_token": 0
+      },
+      "probe_test": {
+        "n_rows": 4000,
+        "n_problems": 2000,
+        "rows_with_multitoken_answer_fraction": 0.0755,
+        "problems_same_first_token": 0
+      }
+    },
+    "problems_same_first_token_total": 0,
+    "max_prompt_plus_answer_tokens": 61,
+    "max_len_row_uid": "p_6fc8555be5eea762_v0"
+  },
+  "architecture": {
+    "model_type": "olmo2",
+    "hidden_size": 2048,
+    "n_layers": 16,
+    "n_heads": 16,
+    "n_kv_heads": 16,
+    "tie_word_embeddings": false,
+    "vocab_size": 100352,
+    "profile_architecture": "llama",
+    "blocks_path": "model.layers",
+    "norm_path": "model.norm",
+    "n_blocks": 16,
+    "lora_targets": [
+      "k_proj",
+      "q_proj",
+      "v_proj"
+    ],
+    "n_lora_target_modules": 48,
+    "lora_trainable_params": 1572864,
+    "lora_target_shapes": [
+      [
+        2048,
+        2048
+      ]
+    ],
+    "hidden_size_equals_pythia_1p4b": true
+  },
+  "reference_pythia_1p4b": {
+    "tokenizer_class": "GPTNeoXTokenizer",
+    "vocab_size": 50277,
+    "special_tokens": {
+      "bos": "<|endoftext|>",
+      "eos": "<|endoftext|>",
+      "pad": "<|padding|>",
+      "bos_id": 0,
+      "eos_id": 0,
+      "pad_id": 1,
+      "add_bos_token": false,
+      "default_call_adds_special_tokens": false
+    },
+    "name_token_counts": {
+      "with_space": {
+        "2": 5,
+        "1": 21
+      },
+      "line_start": {
+        "2": 18,
+        "1": 7,
+        "3": 1
+      },
+      "per_name": {
+        "Mina": {
+          "with_space": 2,
+          "line_start": 2
+        },
+        "Rose": {
+          "with_space": 1,
+          "line_start": 1
+        },
+        "Oscar": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Liam": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Nora": {
+          "with_space": 2,
+          "line_start": 2
+        },
+        "Ethan": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Chloe": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Victor": {
+          "with_space": 1,
+          "line_start": 1
+        },
+        "Hazel": {
+          "with_space": 2,
+          "line_start": 3
+        },
+        "Owen": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Iris": {
+          "with_space": 2,
+          "line_start": 2
+        },
+        "Felix": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Ruby": {
+          "with_space": 1,
+          "line_start": 1
+        },
+        "Hugo": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Stella": {
+          "with_space": 2,
+          "line_start": 2
+        },
+        "Leo": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Clara": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Adam": {
+          "with_space": 1,
+          "line_start": 1
+        },
+        "Lucy": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Simon": {
+          "with_space": 1,
+          "line_start": 1
+        },
+        "Alice": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Ivan": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Paula": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Mark": {
+          "with_space": 1,
+          "line_start": 1
+        },
+        "Diana": {
+          "with_space": 1,
+          "line_start": 2
+        },
+        "Tom": {
+          "with_space": 1,
+          "line_start": 1
+        }
+      }
+    },
+    "color_token_counts": {
+      "1": 18,
+      "2": 6
+    },
+    "per_color_tokens": {
+      "red": 1,
+      "blue": 1,
+      "green": 1,
+      "yellow": 1,
+      "purple": 1,
+      "orange": 1,
+      "pink": 1,
+      "brown": 1,
+      "black": 1,
+      "white": 1,
+      "gray": 1,
+      "silver": 1,
+      "gold": 1,
+      "cyan": 1,
+      "violet": 1,
+      "maroon": 2,
+      "navy": 1,
+      "olive": 1,
+      "teal": 2,
+      "beige": 2,
+      "amber": 2,
+      "ivory": 2,
+      "coral": 1,
+      "crimson": 2
+    },
+    "multitoken_colors": [
+      "amber",
+      "beige",
+      "crimson",
+      "ivory",
+      "maroon",
+      "teal"
+    ],
+    "same_first_token_color_pairs": [],
+    "problems_same_first_token_total": 0,
+    "max_prompt_plus_answer_tokens": 75,
+    "max_len_row_uid": "p_313b436667ec37b0_v0",
+    "lora_trainable_params": 1572864
+  },
+  "decision": {
+    "revision": "a1847dff35000b4271fa70afc5db10fd29fedbdf",
+    "logit_baseline": "first_token",
+    "logit_baseline_reason": "M and G share the first token in 0 problems (color pairs: [])",
+    "technical_problems": [],
+    "fallback_rule": "For technical issues, switch to TinyLlama-1.1B (§A1-1) and repeat this check."
+  },
+  "trial": false
+}

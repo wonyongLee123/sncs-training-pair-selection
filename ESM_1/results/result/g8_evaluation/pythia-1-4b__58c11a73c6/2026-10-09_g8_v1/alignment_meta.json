@@ -1,0 +1,10 @@
+{
+  "null_random_direction_95": [
+    -0.04330503874473057,
+    0.043305038744730684
+  ],
+  "dimension": 2048,
+  "resampling_unit": "probe_tune group_id",
+  "conditional_on": "fixed LM/probe fits and common pool scaler",
+  "note": "Directional alignment diagnoses consistency with an explanation and does not establish causal mediation"
+}

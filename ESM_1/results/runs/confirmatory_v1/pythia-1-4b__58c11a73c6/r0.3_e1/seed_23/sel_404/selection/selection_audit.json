@@ -1,0 +1,89 @@
+{
+  "pool": {
+    "pool_counts": {
+      "T": 1226,
+      "MM": 1116,
+      "GG": 7642
+    },
+    "n_pairs_total": 10000,
+    "o_excluded_pairs": 16,
+    "o_excluded_fraction": 0.0016
+  },
+  "condition_A": {
+    "n_pairs": 512,
+    "n_inputs": 1024,
+    "n_M_inputs": 512,
+    "type_counts": {
+      "GM": 271,
+      "MG": 241
+    }
+  },
+  "condition_B": {
+    "k": 215,
+    "expected_retained_fraction": 0.8205179726031728,
+    "n_pairs": 512,
+    "n_inputs": 1024,
+    "n_M_inputs": 512,
+    "type_counts": {
+      "MM": 215,
+      "GG": 215,
+      "MG": 50,
+      "GM": 32
+    }
+  },
+  "condition_C_0.125": {
+    "retained_fraction": 0.125,
+    "n_pairs": 512,
+    "n_inputs": 1024,
+    "n_M_inputs": 512,
+    "type_counts": {
+      "GM": 233,
+      "MG": 215,
+      "GG": 32,
+      "MM": 32
+    }
+  },
+  "condition_C_0.25": {
+    "retained_fraction": 0.25,
+    "n_pairs": 512,
+    "n_inputs": 1024,
+    "n_M_inputs": 512,
+    "type_counts": {
+      "MG": 192,
+      "GM": 192,
+      "GG": 64,
+      "MM": 64
+    }
+  },
+  "condition_C": {
+    "retained_fraction": 0.5,
+    "n_pairs": 512,
+    "n_inputs": 1024,
+    "n_M_inputs": 512,
+    "type_counts": {
+      "GM": 131,
+      "MM": 128,
+      "GG": 128,
+      "MG": 125
+    }
+  },
+  "overlap_A_B_C_0.125_C_0.25_C": {
+    "A&B": 35,
+    "A&C_0.125": 206,
+    "A&C_0.25": 150,
+    "A&C": 102,
+    "B&C_0.125": 43,
+    "B&C_0.25": 47,
+    "B&C": 51,
+    "C_0.125&C_0.25": 152,
+    "C_0.125&C": 91,
+    "C_0.25&C": 96
+  },
+  "presence_twins_A_B_C_0.125_C_0.25_C": {
+    "A": 59,
+    "B": 18,
+    "C_0.125": 36,
+    "C_0.25": 43,
+    "C": 26
+  }
+}

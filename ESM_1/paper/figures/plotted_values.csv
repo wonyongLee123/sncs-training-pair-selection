@@ -1,0 +1,108 @@
+figure,series,condition,stat,estimate,ci_low,ci_high,ci_level,source
+4,"Pythia-1.4B, two orders",A,mm_recall,8.4247,6.9495,10.0473,0.975,result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/bootstrap.csv
+4,"Pythia-1.4B, two orders",C_0.125,mm_recall,17.8282,15.0777,20.4417,0.975,result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/bootstrap.csv
+4,"Pythia-1.4B, two orders",C_0.25,mm_recall,27.2489,22.6608,31.2964,0.975,result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/bootstrap.csv
+4,"Pythia-1.4B, two orders",C,mm_recall,36.2087,31.658,40.1526,0.975,result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/bootstrap.csv
+4,"Pythia-1.4B, two orders",B,mm_recall,44.3841,39.3039,49.3072,0.975,result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/bootstrap.csv
+4,"Pythia-1.4B, two orders",A,fpr_all,4.0787,3.6194,4.5593,0.975,result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/bootstrap.csv
+4,"Pythia-1.4B, two orders",C_0.125,fpr_all,4.0419,3.5701,4.5702,0.975,result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/bootstrap.csv
+4,"Pythia-1.4B, two orders",C_0.25,fpr_all,4.3399,3.7842,5.0113,0.975,result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/bootstrap.csv
+4,"Pythia-1.4B, two orders",C,fpr_all,4.5829,3.8432,5.3814,0.975,result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/bootstrap.csv
+4,"Pythia-1.4B, two orders",B,fpr_all,4.7871,4.0776,5.5566,0.975,result/g8_evaluation/pythia-1-4b__58c11a73c6/2026-10-09_g8_v1/bootstrap.csv
+4,"Pythia-1.4B, six orders (MM-6)",A,mm_recall,10.0476,7.9238,12.5631,0.975,reports/A4_orders/summary.json
+4,"Pythia-1.4B, six orders (MM-6)",C_0.125,mm_recall,20.5434,16.9481,24.4448,0.975,reports/A4_orders/summary.json
+4,"Pythia-1.4B, six orders (MM-6)",C_0.25,mm_recall,34.2646,30.5744,39.0273,0.975,reports/A4_orders/summary.json
+4,"Pythia-1.4B, six orders (MM-6)",C,mm_recall,51.8745,46.962,57.1396,0.975,reports/A4_orders/summary.json
+4,"Pythia-1.4B, six orders (MM-6)",B,mm_recall,61.7155,56.4425,67.4803,0.975,reports/A4_orders/summary.json
+4,"Pythia-1.4B, six orders (MM-6)",A,fpr_all,4.3173,4.0198,4.6332,0.975,reports/A4_orders/summary.json
+4,"Pythia-1.4B, six orders (MM-6)",C_0.125,fpr_all,4.3219,4.0067,4.625,0.975,reports/A4_orders/summary.json
+4,"Pythia-1.4B, six orders (MM-6)",C_0.25,fpr_all,4.5329,4.2701,4.7986,0.975,reports/A4_orders/summary.json
+4,"Pythia-1.4B, six orders (MM-6)",C,fpr_all,4.7252,4.3746,5.1354,0.975,reports/A4_orders/summary.json
+4,"Pythia-1.4B, six orders (MM-6)",B,fpr_all,5.0665,4.7189,5.4931,0.975,reports/A4_orders/summary.json
+4,"OLMo-2-1B, two orders",A,mm_recall,14.9695,10.428,19.8993,0.9833,reports/A1_olmo/summary.json
+4,"OLMo-2-1B, two orders",C_0.125,mm_recall,21.7161,17.1169,26.0904,0.9833,reports/A1_olmo/summary.json
+4,"OLMo-2-1B, two orders",C_0.25,mm_recall,27.8534,23.2924,32.8477,0.9833,reports/A1_olmo/summary.json
+4,"OLMo-2-1B, two orders",C,mm_recall,36.1341,31.6562,41.8756,0.9833,reports/A1_olmo/summary.json
+4,"OLMo-2-1B, two orders",B,mm_recall,39.0462,34.5227,45.6056,0.9833,reports/A1_olmo/summary.json
+4,"OLMo-2-1B, two orders",A,fpr_all,4.4216,3.6819,5.263,0.9833,reports/A1_olmo/summary.json
+4,"OLMo-2-1B, two orders",C_0.125,fpr_all,4.9193,4.2164,5.7053,0.9833,reports/A1_olmo/summary.json
+4,"OLMo-2-1B, two orders",C_0.25,fpr_all,4.6901,4.136,5.2525,0.9833,reports/A1_olmo/summary.json
+4,"OLMo-2-1B, two orders",C,fpr_all,5.0159,4.4182,5.6002,0.9833,reports/A1_olmo/summary.json
+4,"OLMo-2-1B, two orders",B,fpr_all,4.877,4.261,5.4856,0.9833,reports/A1_olmo/summary.json
+4,"Pythia-410M, two orders",A,mm_recall,6.6344,4.5635,9.2622,0.9833,reports/A1b_pythia410m/summary.json
+4,"Pythia-410M, two orders",C_0.125,mm_recall,8.5142,5.2738,14.2508,0.9833,reports/A1b_pythia410m/summary.json
+4,"Pythia-410M, two orders",C_0.25,mm_recall,11.5387,7.3843,19.6507,0.9833,reports/A1b_pythia410m/summary.json
+4,"Pythia-410M, two orders",C,mm_recall,13.2866,8.4217,22.778,0.9833,reports/A1b_pythia410m/summary.json
+4,"Pythia-410M, two orders",B,mm_recall,15.3524,8.14,28.5134,0.9833,reports/A1b_pythia410m/summary.json
+4,"Pythia-410M, two orders",A,fpr_all,4.4282,3.6527,5.1738,0.9833,reports/A1b_pythia410m/summary.json
+4,"Pythia-410M, two orders",C_0.125,fpr_all,4.6767,3.4828,6.0358,0.9833,reports/A1b_pythia410m/summary.json
+4,"Pythia-410M, two orders",C_0.25,fpr_all,5.0186,3.5864,6.8015,0.9833,reports/A1b_pythia410m/summary.json
+4,"Pythia-410M, two orders",C,fpr_all,5.0839,3.2985,7.5725,0.9833,reports/A1b_pythia410m/summary.json
+4,"Pythia-410M, two orders",B,fpr_all,5.1214,2.8385,8.6236,0.9833,reports/A1b_pythia410m/summary.json
+5,Pythia-1.4B,rho_0.000,mm_recall,10.7041,8.5078,13.2015,0.95,reports/A2_nested_cv/bootstrap.csv
+5,Pythia-1.4B,rho_0.125,mm_recall,19.5158,16.935,22.2175,0.95,reports/A2_nested_cv/bootstrap.csv
+5,Pythia-1.4B,rho_0.250,mm_recall,27.6514,24.8627,30.2427,0.95,reports/A2_nested_cv/bootstrap.csv
+5,Pythia-1.4B,rho_0.375,mm_recall,32.6398,29.0279,35.831,0.95,reports/A2_nested_cv/bootstrap.csv
+5,Pythia-1.4B,rho_0.500,mm_recall,37.5513,34.2278,40.7996,0.95,reports/A2_nested_cv/bootstrap.csv
+5,Pythia-1.4B,rho_0.625,mm_recall,40.6561,37.5748,43.5031,0.95,reports/A2_nested_cv/bootstrap.csv
+5,Pythia-1.4B,rho_0.750,mm_recall,43.2927,39.7875,46.5715,0.95,reports/A2_nested_cv/bootstrap.csv
+5,Pythia-1.4B,rho_0.875,mm_recall,44.7447,40.9038,48.1497,0.95,reports/A2_nested_cv/bootstrap.csv
+5,Pythia-1.4B,rho_1.000,mm_recall,44.2961,40.7053,47.6087,0.95,reports/A2_nested_cv/bootstrap.csv
+5,Pythia-1.4B,rho_star,mm_recall,44.4659,40.7852,47.8307,0.95,reports/A2_nested_cv/bootstrap.csv
+5,Pythia-1.4B,B,mm_recall,45.589,42.1154,49.0061,0.95,reports/A2_nested_cv/bootstrap.csv
+5,OLMo-2-1B,rho_0.000,mm_recall,13.7848,10.7261,17.2522,0.9833,reports/A1_olmo/nested_cv/bootstrap.csv
+5,OLMo-2-1B,rho_0.125,mm_recall,21.89,18.6451,25.2913,0.9833,reports/A1_olmo/nested_cv/bootstrap.csv
+5,OLMo-2-1B,rho_0.250,mm_recall,28.6808,24.3061,33.5822,0.9833,reports/A1_olmo/nested_cv/bootstrap.csv
+5,OLMo-2-1B,rho_0.375,mm_recall,31.7159,28.1184,34.9812,0.9833,reports/A1_olmo/nested_cv/bootstrap.csv
+5,OLMo-2-1B,rho_0.500,mm_recall,37.614,33.1901,41.4649,0.9833,reports/A1_olmo/nested_cv/bootstrap.csv
+5,OLMo-2-1B,rho_0.625,mm_recall,42.2416,38.3913,45.469,0.9833,reports/A1_olmo/nested_cv/bootstrap.csv
+5,OLMo-2-1B,rho_0.750,mm_recall,43.6655,39.7935,46.655,0.9833,reports/A1_olmo/nested_cv/bootstrap.csv
+5,OLMo-2-1B,rho_0.875,mm_recall,44.0779,39.8618,47.5311,0.9833,reports/A1_olmo/nested_cv/bootstrap.csv
+5,OLMo-2-1B,rho_1.000,mm_recall,44.1272,39.082,49.0729,0.9833,reports/A1_olmo/nested_cv/bootstrap.csv
+5,OLMo-2-1B,rho_star,mm_recall,45.0242,41.132,48.4621,0.9833,reports/A1_olmo/nested_cv/bootstrap.csv
+5,OLMo-2-1B,B,mm_recall,45.057,39.9532,49.5611,0.9833,reports/A1_olmo/nested_cv/bootstrap.csv
+5,Pythia-410M,rho_0.000,mm_recall,6.7817,5.1478,8.916,0.9833,reports/A1b_pythia410m/nested_cv/bootstrap.csv
+5,Pythia-410M,rho_0.125,mm_recall,10.8016,8.8093,13.4857,0.9833,reports/A1b_pythia410m/nested_cv/bootstrap.csv
+5,Pythia-410M,rho_0.250,mm_recall,11.959,9.4578,15.0011,0.9833,reports/A1b_pythia410m/nested_cv/bootstrap.csv
+5,Pythia-410M,rho_0.375,mm_recall,15.9881,12.8577,20.0633,0.9833,reports/A1b_pythia410m/nested_cv/bootstrap.csv
+5,Pythia-410M,rho_0.500,mm_recall,15.406,11.874,20.4841,0.9833,reports/A1b_pythia410m/nested_cv/bootstrap.csv
+5,Pythia-410M,rho_0.625,mm_recall,17.1794,12.9883,22.7124,0.9833,reports/A1b_pythia410m/nested_cv/bootstrap.csv
+5,Pythia-410M,rho_0.750,mm_recall,19.0447,14.1533,25.6196,0.9833,reports/A1b_pythia410m/nested_cv/bootstrap.csv
+5,Pythia-410M,rho_0.875,mm_recall,20.0422,15.7494,26.0722,0.9833,reports/A1b_pythia410m/nested_cv/bootstrap.csv
+5,Pythia-410M,rho_1.000,mm_recall,18.9292,13.5137,26.0943,0.9833,reports/A1b_pythia410m/nested_cv/bootstrap.csv
+5,Pythia-410M,rho_star,mm_recall,19.5328,15.4853,25.4861,0.9833,reports/A1b_pythia410m/nested_cv/bootstrap.csv
+5,Pythia-410M,B,mm_recall,18.3642,13.4433,25.3651,0.9833,reports/A1b_pythia410m/nested_cv/bootstrap.csv
+D1,Pythia-1.4B,rho_star_count_0.000,count,0,,,,reports/A2_nested_cv/summary.json
+D1,Pythia-1.4B,rho_star_count_0.125,count,0,,,,reports/A2_nested_cv/summary.json
+D1,Pythia-1.4B,rho_star_count_0.250,count,0,,,,reports/A2_nested_cv/summary.json
+D1,Pythia-1.4B,rho_star_count_0.375,count,0,,,,reports/A2_nested_cv/summary.json
+D1,Pythia-1.4B,rho_star_count_0.500,count,0,,,,reports/A2_nested_cv/summary.json
+D1,Pythia-1.4B,rho_star_count_0.625,count,0,,,,reports/A2_nested_cv/summary.json
+D1,Pythia-1.4B,rho_star_count_0.750,count,4,,,,reports/A2_nested_cv/summary.json
+D1,Pythia-1.4B,rho_star_count_0.875,count,9,,,,reports/A2_nested_cv/summary.json
+D1,Pythia-1.4B,rho_star_count_1.000,count,2,,,,reports/A2_nested_cv/summary.json
+D1,OLMo-2-1B,rho_star_count_0.000,count,0,,,,reports/A1_olmo/nested_cv/summary.json
+D1,OLMo-2-1B,rho_star_count_0.125,count,0,,,,reports/A1_olmo/nested_cv/summary.json
+D1,OLMo-2-1B,rho_star_count_0.250,count,0,,,,reports/A1_olmo/nested_cv/summary.json
+D1,OLMo-2-1B,rho_star_count_0.375,count,0,,,,reports/A1_olmo/nested_cv/summary.json
+D1,OLMo-2-1B,rho_star_count_0.500,count,0,,,,reports/A1_olmo/nested_cv/summary.json
+D1,OLMo-2-1B,rho_star_count_0.625,count,2,,,,reports/A1_olmo/nested_cv/summary.json
+D1,OLMo-2-1B,rho_star_count_0.750,count,4,,,,reports/A1_olmo/nested_cv/summary.json
+D1,OLMo-2-1B,rho_star_count_0.875,count,4,,,,reports/A1_olmo/nested_cv/summary.json
+D1,OLMo-2-1B,rho_star_count_1.000,count,5,,,,reports/A1_olmo/nested_cv/summary.json
+D1,Pythia-410M,rho_star_count_0.000,count,0,,,,reports/A1b_pythia410m/nested_cv/summary.json
+D1,Pythia-410M,rho_star_count_0.125,count,0,,,,reports/A1b_pythia410m/nested_cv/summary.json
+D1,Pythia-410M,rho_star_count_0.250,count,0,,,,reports/A1b_pythia410m/nested_cv/summary.json
+D1,Pythia-410M,rho_star_count_0.375,count,1,,,,reports/A1b_pythia410m/nested_cv/summary.json
+D1,Pythia-410M,rho_star_count_0.500,count,1,,,,reports/A1b_pythia410m/nested_cv/summary.json
+D1,Pythia-410M,rho_star_count_0.625,count,2,,,,reports/A1b_pythia410m/nested_cv/summary.json
+D1,Pythia-410M,rho_star_count_0.750,count,2,,,,reports/A1b_pythia410m/nested_cv/summary.json
+D1,Pythia-410M,rho_star_count_0.875,count,9,,,,reports/A1b_pythia410m/nested_cv/summary.json
+D1,Pythia-410M,rho_star_count_1.000,count,0,,,,reports/A1b_pythia410m/nested_cv/summary.json
+3,"toy, failure",A,mm_recall_mean_10_reps,10.07,,,,reports/toy/toy_summary.csv
+3,"toy, failure",C,mm_recall_mean_10_reps,93.4,,,,reports/toy/toy_summary.csv
+3,"toy, success",A,mm_recall_mean_10_reps,100.0,,,,reports/toy/toy_summary.csv
+3,"toy, success",C,mm_recall_mean_10_reps,100.0,,,,reports/toy/toy_summary.csv
+"1,4",Pythia-1.4B,B,retained_share_pct,82.0312,76.1719,85.9375,min/max over 15 sets,runs/confirmatory_v1/pythia-1-4b__58c11a73c6/r0.3_e1/**/selection_audit.json
+"1,4",OLMo-2-1B,B,retained_share_pct,77.5521,72.2656,82.4219,min/max over 15 sets,runs/journal_olmo2_v1/olmo2-1b__7c187bc2f5/r0.3_e1/**/selection_audit.json
+"1,4",Pythia-410M,B,retained_share_pct,77.8646,73.8281,82.4219,min/max over 15 sets,runs/journal_pythia410m_v1/pythia-410m__ca8430380d/r0.3_e1/**/selection_audit.json

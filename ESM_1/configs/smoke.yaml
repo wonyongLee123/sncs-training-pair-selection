@@ -1,0 +1,72 @@
+# CPU smoke test with tiny random GPT-NeoX. Exclude from research results.
+schema_version: "1.0"
+project: memprobe
+phase: smoke
+run_name: smoke_v1
+active_model: tiny-random
+model_profiles:
+  tiny-random:
+    id: tiny-random-gpt-neox
+    source: local_random
+    dtype: float32
+    max_sequence_length: 256
+    architecture: gpt_neox
+    lora_target_modules: [query_key_value]
+    tiny: {hidden_size: 64, num_hidden_layers: 2, num_attention_heads: 4, intermediate_size: 128}
+    extraction: {layer: last, stage: block_output_pre_final_norm, batch_size: 4, padding_side: left, extra_layers: [0], shard_rows: 64}
+  tiny-random-b:
+    id: tiny-random-gpt-neox-b
+    source: local_random
+    dtype: float32
+    max_sequence_length: 256
+    architecture: gpt_neox
+    lora_target_modules: [query_key_value]
+    tiny: {hidden_size: 32, num_hidden_layers: 3, num_attention_heads: 4, intermediate_size: 64}
+    extraction: {layer: last, batch_size: 4, shard_rows: 64}
+  sim-failure:
+    id: simulated-failure
+    source: simulated
+    dtype: float32
+    simulation: {hidden_dim: 24, condition: failure, noise: 0.3}
+  sim-success:
+    id: simulated-success
+    source: simulated
+    dtype: float32
+    simulation: {hidden_dim: 24, condition: success, noise: 0.3}
+training:
+  gradient_accumulation_steps: 2
+  gradient_checkpointing: false
+  learning_rate: 0.001
+  epoch_candidates: [1]
+  memory_target_ratio_candidates: [0.5]
+  selected_memory_target_ratio: 0.5
+  selected_epoch: 1
+generation: {max_new_tokens: 4}
+data:
+  sizes:
+    lm_train_prompts: 200
+    lm_dev_pairs: 40
+    pilot_pairs: 160
+    probe_pool_pairs: 400
+    probe_tune_pairs: 120
+    probe_calibration_pairs: 160
+    probe_test_pairs: 160
+selection:
+  n_pairs: 16
+probe:
+  c_grid: [0.1, 1.0]
+evaluation:
+  bootstrap_replicates: 200
+controls:
+  label_permutations: 3
+seeds:
+  lm: [11, 23]
+  selection: [101, 202]
+extensions:
+  retention_sweep: {enabled: true, params: {retained_fractions: [0.0, 0.5]}}
+  mlp_probe: {enabled: true, params: {hidden_layer_sizes: [16], alpha_grid: [0.001], max_iter: 300}}
+  common_scaler: {enabled: true}
+  affine_calibration: {enabled: true}
+  layer_sweep: {enabled: true}
+  activation_decomposition: {enabled: true}
+  cross_model_summary: {enabled: true}

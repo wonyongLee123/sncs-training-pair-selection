@@ -1,0 +1,2 @@
+{"ts": "2026-10-13T06:53:09+00:00", "event": "pilot_evaluation_started", "spec_sha256": "2a9b09ee0815221d38585d4e9c1ad4cff5721db7d238a9f265750d422bed6fe8", "script_sha256": "656eb69372b282f9329e4d25a6909cfd7839d1c7b95929009ac7fba10c7de9fe"}
+{"ts": "2026-10-13T06:55:25+00:00", "event": "pilot_evaluation_finished", "n_probes": 165}

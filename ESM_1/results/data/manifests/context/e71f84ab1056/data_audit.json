@@ -1,0 +1,68 @@
+{
+  "discards": {
+    "lm_train": {
+      "presence_coincidence": 49
+    },
+    "lm_dev": {
+      "presence_coincidence": 5
+    },
+    "pilot": {
+      "presence_coincidence": 5
+    },
+    "probe_pool": {
+      "presence_coincidence": 31
+    },
+    "probe_tune": {},
+    "probe_calibration": {
+      "presence_coincidence": 1
+    },
+    "probe_test": {
+      "presence_coincidence": 3
+    }
+  },
+  "splits": {},
+  "near_duplicate": {
+    "lm_train": {
+      "n_groups": 39,
+      "largest_group_problems": 728,
+      "n_coarse_text_clusters": 20,
+      "largest_coarse_cluster": 3904
+    },
+    "lm_dev": {
+      "n_groups": 11,
+      "largest_group_problems": 208,
+      "n_coarse_text_clusters": 10,
+      "largest_coarse_cluster": 368
+    },
+    "pilot": {
+      "n_groups": 10,
+      "largest_group_problems": 298,
+      "n_coarse_text_clusters": 6,
+      "largest_coarse_cluster": 426
+    },
+    "probe_pool": {
+      "n_groups": 32,
+      "largest_group_problems": 358,
+      "n_coarse_text_clusters": 18,
+      "largest_coarse_cluster": 1562
+    },
+    "probe_tune": {
+      "n_groups": 10,
+      "largest_group_problems": 72,
+      "n_coarse_text_clusters": 9,
+      "largest_coarse_cluster": 102
+    },
+    "probe_calibration": {
+      "n_groups": 10,
+      "largest_group_problems": 66,
+      "n_coarse_text_clusters": 7,
+      "largest_coarse_cluster": 156
+    },
+    "probe_test": {
+      "n_groups": 19,
+      "largest_group_problems": 132,
+      "n_coarse_text_clusters": 12,
+      "largest_coarse_cluster": 346
+    }
+  }
+}
